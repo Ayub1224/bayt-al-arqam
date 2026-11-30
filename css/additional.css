@@ -577,6 +577,11 @@ button,
     box-shadow: none !important;
 }
 
+.page-id-741 .services-section .service-card .at-block-icon__icon {
+    height: 100%;
+    background-color: inherit;
+}
+
 /* Icon graphic */
 
 .services-section .service-card :is(.service-icon, [class~=".service-icon"]) svg {
