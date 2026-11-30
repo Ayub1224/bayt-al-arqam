@@ -10,8 +10,8 @@ Severity: Critical = demonstrated site-wide or comparably severe failure; High =
 
 | ID | Severity | Finding | Status |
 |---|---|---|---|
-| CSS-01 | High | Literal .service-icon class does not match CSS | Open; recommendation only |
-| CSS-02 | High | Who We Serve selectors target the wrong hierarchy | Open; recommendation only |
+| CSS-01 | High | Literal .service-icon class does not match CSS | Resolved locally |
+| CSS-02 | High | Who We Serve selectors target the wrong hierarchy | Resolved locally |
 | CSS-03 | High | Homepage hero is missing the inner styling contract | Open; recommendation only |
 | CSS-04 | High | Inline styles override responsive section and heading rules | Open; recommendation only |
 | CSS-05 | High | Two service-card designs share unscoped selectors | Open; recommendation only |
@@ -37,9 +37,10 @@ Severity: Critical = demonstrated site-wide or comparably severe failure; High =
 
 **Affected components / consequences:** Custom circle/graphic rules cannot select that literal token. Plugin attributes separately specify a 50px wrapper and 18px icon. Actual DOM is dynamic and absent from saved HTML.
 
-**Recommendation (not implemented):** After approval correct the Additional CSS Class to service-icon in all four blocks, preserving every plugin attribute. Do not work around the typo by globally targeting icons.
+**Resolution:** The existing icon rules now accept the exported literal `.service-icon` token and the conventional `service-icon` token. All declarations and selector specificity are preserved.
 
-**Acceptance check:** Verify generated DOM class, 44px circle/20px graphic, all four icons, hover/mobile and reduced motion. Check the ineffective 42px rule after correcting the token.
+**Verification:** Verified four exported block attributes and all three selector occurrences. Staging should confirm the plugin emits a matching class on the icon wrapper.
+
 
 ### CSS-02 — High — Who We Serve selectors target the wrong hierarchy
 
@@ -49,9 +50,10 @@ Severity: Critical = demonstrated site-wide or comparably severe failure; High =
 
 **Affected components / consequences:** Outer chain and direct-child image/content rules fail. Inner grid rules still match; four rows can remain usable. Outer spacing/borders/hover may differ from the intended design.
 
-**Recommendation (not implemented):** Preserve the one-column/four-inner-row structure. Apply row presentation/spacing to who-we-serve-card-inner and scope image/content to it. Do not simply turn the single outer Column into the old two-track card grid.
+**Resolution:** Removed the obsolete nested-card and direct-child rules. The existing `.who-we-serve-card-inner` grids and mobile child rules style the four exported rows.
 
-**Acceptance check:** Verify four rows at 1440/1024/768/767/380/320px, correct children, gutters, no double shells and no overflow.
+**Verification:** Verified the exported hierarchy and retained desktop, tablet, mobile and reduced-motion row rules. Visual verification on staging remains pending.
+
 
 ### CSS-03 — High — Homepage hero is missing the inner styling contract
 
