@@ -1,0 +1,17 @@
+cd ~/bayt-al-arqam
+
+cat >> .gitignore <<'EOF'
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Original WordPress exports
+wordpress/exports/
+
+# Export metadata contains original WordPress content
+wordpress/pages/export-metadata.json
+
+# Trashed WordPress content
+wordpress/pages/__trashed.html
+EOF
