@@ -1,0 +1,3844 @@
+
+/* ============================================================
+   BAYT AL ARQAM — MASTER WEBSITE STYLESHEET
+   Theme       : Sydney
+   Editor      : Gutenberg
+   Typography  : Inter
+   Version     : 4.0 — Consolidated mobile refinement
+
+   Sections:
+   01. Design tokens & global styles
+   02. Header
+   03. Full-width layout foundation
+   04. Hero section
+   05. About section
+   06. What We Offer section
+   07. General Sydney theme customisations
+   08. Image utilities
+   09. Tablet responsive styles
+   10. Mobile responsive styles
+   11. Accessibility
+   ============================================================ */
+
+
+/* ============================================================
+   01. DESIGN TOKENS & GLOBAL STYLES
+   ============================================================ */
+
+:root {
+    --baa-navy: #102744;
+    --baa-navy-light: #17365D;
+    --baa-yellow: #FFCC00;
+
+    --baa-background: #F4F6F8;
+    --baa-white: #FFFFFF;
+
+    --baa-text: #172B4D;
+    --baa-text-muted: #64748B;
+    --baa-border: #E2E8F0;
+
+    --baa-font: "Inter", sans-serif;
+
+    --baa-container: 1140px;
+    --baa-radius: 8px;
+
+    --baa-transition: 200ms ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--baa-font);
+    color: var(--baa-text);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+button,
+.wp-block-button__link {
+    letter-spacing: normal;
+}
+
+
+/* ============================================================
+   02. HEADER — SYDNEY THEME
+   ============================================================ */
+
+/* Homepage transparent header */
+
+.home .shfb-main_header_row {
+    background-color: transparent;
+}
+
+/* Sticky header */
+
+.sticky-header-active .has-sticky-header
+.shfb-main_header_row {
+    background-color: var(--sydney-global-color-6);
+}
+
+/* Header search */
+
+.shfb .header-search-form {
+    background-color: var(--sydney-global-color-6);
+}
+
+
+/* ============================================================
+   03. FULL-WIDTH LAYOUT FOUNDATION
+   ============================================================ */
+
+/*
+   Gutenberg alignment:
+   Apply Full Width alignment to the outer blocks.
+
+   Sections:
+   - Hero
+   - About
+   - Services
+*/
+
+.hero-section,
+.about-section,
+.services-section {
+    box-sizing: border-box;
+}
+
+.hero-section.alignfull,
+.about-section.alignfull,
+.services-section.alignfull {
+    width: 100vw;
+    max-width: 100vw;
+
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+}
+
+
+/* ============================================================
+   04. HERO SECTION
+
+   Gutenberg:
+   Cover              hero-section hero-video-overlay
+   Inner Group        hero-container
+   Eyebrow            hero-eyebrow
+   Heading H1         hero-title
+   Description        hero-description
+   Buttons Group      hero-actions
+   Button             hero-button
+   ============================================================ */
+
+/* Main Cover */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    min-height: 680px;
+
+    padding: 80px 32px;
+    margin: 0;
+
+    overflow: hidden;
+}
+
+/* Inner content */
+
+.hero-section .hero-container,
+.hero-section .hero-content {
+    width: 100%;
+    max-width: 680px;
+
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* Background overlay */
+
+.hero-video-overlay .wp-block-cover__background {
+    background: linear-gradient(
+        90deg,
+        rgba(16, 39, 68, 0.95) 0%,
+        rgba(16, 39, 68, 0.82) 30%,
+        rgba(16, 39, 68, 0.55) 50%,
+        rgba(16, 39, 68, 0.18) 75%,
+        rgba(16, 39, 68, 0) 100%
+    ) !important;
+
+    opacity: 1 !important;
+}
+
+/* Eyebrow */
+
+.hero-section .hero-eyebrow {
+    color: var(--baa-yellow);
+    font-family: var(--baa-font);
+
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    margin: 0 0 20px;
+}
+
+/* Main heading */
+
+.hero-section .hero-title,
+.hero-section .hero-content h1 {
+    color: var(--baa-white);
+    font-family: var(--baa-font);
+
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -1px;
+
+    max-width: 680px;
+    margin: 0 0 22px;
+}
+
+/* Description */
+
+.hero-section .hero-description,
+.hero-section .hero-content > p {
+    color: var(--baa-white);
+    font-family: var(--baa-font);
+
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    max-width: 650px;
+    margin: 0 0 28px;
+}
+
+/* CTA buttons container */
+
+.hero-section .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin: 0;
+}
+
+/* Hero button */
+
+.hero-section .hero-button {
+    font-family: var(--baa-font);
+
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 1px;
+}
+
+
+/* ============================================================
+   05. ABOUT BAYT AL ARQAM
+
+   Gutenberg:
+   Outer Group        about-section
+   Columns            about-layout
+   Left Column        about-content
+   Eyebrow            about-eyebrow
+   Heading H2         about-title
+   Paragraph          about-description
+   Second Paragraph   about-description-secondary
+   Right Column       about-image-column
+   Image              about-image
+   ============================================================ */
+
+/* Main section */
+
+.about-section {
+    width: 100%;
+
+    background-color: var(--baa-background);
+
+    padding: 88px 32px;
+    margin: 0;
+}
+
+/* Inner Columns layout */
+
+.about-section .about-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.95fr)
+        minmax(0, 1.05fr);
+
+    align-items: center;
+    gap: 72px;
+
+    width: 100%;
+    max-width: var(--baa-container);
+
+    margin: 0 auto;
+}
+
+/* Gutenberg columns */
+
+.about-section .about-layout > .wp-block-column {
+    width: auto;
+    min-width: 0;
+
+    flex-basis: auto;
+
+    margin: 0;
+}
+
+/* Text column */
+
+.about-section .about-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-width: 0;
+}
+
+/* Eyebrow */
+
+.about-section .about-eyebrow {
+    color: var(--baa-navy-light);
+    font-family: var(--baa-font);
+
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+
+    margin: 0 0 24px;
+}
+
+/* Heading */
+
+.about-section .about-title {
+    color: var(--baa-navy);
+    font-family: var(--baa-font);
+
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+
+    margin: 0;
+}
+
+/* Description */
+
+.about-section .about-description {
+    color: var(--baa-text);
+    font-family: var(--baa-font);
+
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+
+    margin: 20px 0 0;
+}
+
+/* Second paragraph */
+
+.about-section .about-description-secondary {
+    margin-top: 24px;
+}
+
+/* Image column */
+
+.about-section .about-image-column {
+    width: 100%;
+    min-width: 0;
+}
+
+/* Image block */
+
+.about-section .about-image {
+    width: 100%;
+    margin: 0;
+}
+
+/* Actual image */
+
+.about-section .about-image img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+
+    border-radius: 5px;
+}
+
+
+/* ============================================================
+   06. WHAT WE OFFER — SERVICES SECTION
+
+   ACTUAL GUTENBERG STRUCTURE:
+
+   Outer Group       services-section
+   |
+   |-- Group         services-header
+   |   |-- Paragraph services-eyebrow
+   |   |-- Heading   services-title
+   |   |-- Paragraph services-intro
+   |
+   |-- Columns       services-grid
+       |
+       |-- Column
+       |   |-- Group service-card
+       |   |   |-- Icon      service-icon
+       |   |   |-- Heading   service-card-title
+       |   |   |-- Paragraph service-card-description
+       |   |   |-- Paragraph service-card-link
+       |   |
+       |   |-- Group service-card (second card)
+       |
+       |-- Column
+           |-- Group service-card
+           |
+           |-- Group service-card (fourth card)
+
+   IMPORTANT:
+   Each Column contains two service-card Groups.
+   ============================================================ */
+
+
+/* ---------- MAIN SECTION ---------- */
+
+.services-section {
+    width: 100%;
+
+    background-color: var(--baa-white);
+
+    padding: 88px 32px;
+    margin: 0;
+}
+
+
+/* ---------- SECTION HEADER ---------- */
+
+.services-section .services-header {
+    width: 100%;
+    max-width: var(--baa-container);
+
+    margin: 0 auto 40px;
+}
+
+/* Eyebrow */
+
+.services-section .services-eyebrow {
+    color: #B58A00;
+    font-family: var(--baa-font);
+
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    margin: 0 0 12px;
+}
+
+/* Heading */
+
+.services-section .services-title {
+    color: var(--baa-navy);
+    font-family: var(--baa-font);
+
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.2;
+
+    max-width: 760px;
+
+    margin: 0 0 16px;
+}
+
+/* Introduction */
+
+.services-section .services-intro {
+    color: var(--baa-text-muted);
+    font-family: var(--baa-font);
+
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    max-width: 720px;
+
+    margin: 0;
+}
+
+
+/* ---------- SERVICES COLUMNS ---------- */
+
+/*
+   Two Gutenberg Columns.
+   Each Column contains two service cards.
+*/
+
+/* ============================================================
+   BAYT AL ARQAM — SERVICE CARDS ONLY
+   ============================================================ */
+
+/* CARD CONTAINER */
+
+.services-section .service-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+
+    height: 280px !important;
+    min-height: 280px !important;
+    max-height: 280px !important;
+
+    flex: 0 0 280px !important;
+
+    box-sizing: border-box !important;
+    padding: 24px 28px !important;
+
+    gap: 10px;
+
+    text-align: center !important;
+
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+
+    box-shadow: 0 1px 3px rgba(16, 39, 68, 0.04);
+
+    transition:
+        transform 200ms ease,
+        border-color 200ms ease,
+        box-shadow 200ms ease;
+}
+
+/* Remove default Gutenberg child spacing */
+
+.services-section .service-card > * {
+    margin-block: 0 !important;
+    text-align: center !important;
+}
+
+/* ICON CIRCLE — accept the literal dotted class saved by the icon blocks. */
+
+.services-section .service-card :is(.service-icon, [class~=".service-icon"]) {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 44px !important;
+    height: 44px !important;
+
+    min-width: 44px !important;
+    min-height: 44px !important;
+
+    flex: 0 0 44px !important;
+
+    padding: 0 !important;
+    margin: 0 auto !important;
+
+    background: #FFCC00 !important;
+    color: #102744 !important;
+
+    border: none !important;
+    border-radius: 50% !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Icon graphic */
+
+.services-section .service-card :is(.service-icon, [class~=".service-icon"]) svg {
+    display: block !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* SERVICE TITLE */
+
+.services-section .service-card-title {
+    width: 100% !important;
+
+    color: #102744 !important;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 21px !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+
+    margin: 0 !important;
+    text-align: center !important;
+}
+
+/* SERVICE DESCRIPTION */
+
+.services-section .service-card-description {
+    width: 100% !important;
+
+    color: #64748B !important;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.6 !important;
+
+    margin: 0 !important;
+    text-align: center !important;
+}
+
+/* EXPLORE SERVICE LINK */
+
+.services-section .service-card-link {
+    width: 100% !important;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 1.5 !important;
+
+    margin: 0 !important;
+    text-align: center !important;
+}
+
+.services-section .service-card-link a {
+    display: inline-block;
+
+    color: #102744 !important;
+    text-decoration: none;
+
+    transition: color 200ms ease;
+}
+
+.services-section .service-card-link a:hover {
+    color: #B58A00 !important;
+    text-decoration: underline;
+}
+
+/* CARD HOVER EFFECT */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .services-section .service-card:hover {
+        transform: translateY(-4px);
+
+        border-color: #FFCC00;
+
+        box-shadow:
+            0 10px 24px rgba(16, 39, 68, 0.09);
+    }
+
+}
+
+/* ============================================================
+   TABLET
+   ============================================================ */
+
+@media (max-width: 1024px) {
+
+    .services-section .service-card {
+        height: 270px !important;
+        min-height: 270px !important;
+        max-height: 270px !important;
+
+        flex-basis: 270px !important;
+
+        padding: 22px !important;
+    }
+
+    .services-section .service-card-title {
+        font-size: 19px !important;
+    }
+
+}
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (max-width: 767px) {
+
+    .services-section .service-card {
+        height: 260px !important;
+        min-height: 260px !important;
+        max-height: 260px !important;
+
+        flex-basis: 260px !important;
+
+        padding: 22px 20px !important;
+    }
+
+    .services-section .service-card-title {
+        font-size: 19px !important;
+    }
+
+    .services-section .service-card-description {
+        font-size: 15px !important;
+    }
+
+}
+
+
+
+/* ==========================================================
+   BAYT AL ARQAM — WHO WE SERVE
+   Refined visual design
+   Excludes: .who-we-serve-section
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   1. SECTION HEADER
+   ---------------------------------------------------------- */
+
+.who-we-serve-header {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto 38px;
+    text-align: left;
+}
+
+.who-we-serve-eyebrow {
+    margin: 0 0 12px;
+    color: #B58B00;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.who-we-serve-title {
+    margin: 0 0 12px;
+    color: #102744;
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+}
+
+.who-we-serve-subtitle {
+    margin: 0 0 12px;
+    color: #17365D;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.65;
+}
+
+.who-we-serve-intro {
+    max-width: 1000px;
+    margin: 0;
+    color: #64748B;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+
+/* ----------------------------------------------------------
+   2. AUDIENCE LIST
+   Actual Gutenberg structure:
+   Columns > Column > 4 nested Columns
+   ---------------------------------------------------------- */
+
+.who-we-serve-list {
+    display: block !important;
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto !important;
+}
+
+.who-we-serve-list > .wp-block-column {
+    display: block;
+    flex-basis: 100% !important;
+    width: 100% !important;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 !important;
+}
+
+/* ----------------------------------------------------------
+   4. IMAGE COLUMN
+   ---------------------------------------------------------- */
+
+.who-we-serve-image figure,
+.who-we-serve-img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    margin: 0 !important;
+    overflow: hidden;
+}
+
+.who-we-serve-image img,
+.who-we-serve-img img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    max-width: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 5px;
+}
+
+/* Gutenberg image alignment reset */
+
+.who-we-serve-image .wp-block-image {
+    margin: 0 !important;
+}
+
+
+/* ----------------------------------------------------------
+   5. CONTENT COLUMN
+   ---------------------------------------------------------- */
+
+/* Optional card numbering */
+
+.who-we-serve-number {
+    margin: 0 0 8px;
+    color: #B58B00;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 1px;
+}
+
+/* Audience heading */
+
+.who-we-serve-card-title {
+    margin: 0 0 10px;
+    color: #102744;
+    font-family: 'Inter', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.35px;
+}
+
+/* Audience description */
+
+.who-we-serve-card-description {
+    margin: 0;
+    color: #64748B;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.8;
+    max-width: 680px;
+}
+
+
+/* ----------------------------------------------------------
+   6. TABLET
+   ---------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+
+    .who-we-serve-header {
+        margin-bottom: 32px;
+    }
+
+    .who-we-serve-title {
+        font-size: 32px;
+    }
+
+    .who-we-serve-image figure,
+    .who-we-serve-img,
+    .who-we-serve-image img,
+    .who-we-serve-img img {
+        height: 180px;
+    }
+
+    .who-we-serve-card-title {
+        font-size: 21px;
+    }
+
+}
+
+
+/* ----------------------------------------------------------
+   7. MOBILE
+   ---------------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .who-we-serve-header {
+        margin-bottom: 26px;
+    }
+
+    .who-we-serve-eyebrow {
+        margin-bottom: 9px;
+        font-size: 11px;
+    }
+
+    .who-we-serve-title {
+        margin-bottom: 10px;
+        font-size: 27px;
+        line-height: 1.3;
+        letter-spacing: -0.4px;
+    }
+
+    .who-we-serve-subtitle {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .who-we-serve-intro {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .who-we-serve-image figure,
+    .who-we-serve-img,
+    .who-we-serve-image img,
+    .who-we-serve-img img {
+        width: 100%;
+        height: 190px;
+    }
+
+
+
+    .who-we-serve-card-title {
+        margin-bottom: 8px;
+        font-size: 20px;
+        line-height: 1.35;
+    }
+
+    .who-we-serve-card-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* Each inner Columns block is an audience row within the single outer Column. */
+
+.who-we-serve-card-inner {
+    display: grid !important;
+    grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+    align-items: center;
+    column-gap: 28px;
+
+    width: calc(100% - 12px);
+    margin: 6px !important;
+    padding: 18px;
+
+    box-sizing: border-box;
+
+    background: #F8FAFC;
+    border: 1px solid #E8EDF3;
+    border-radius: 8px;
+
+    box-shadow: 0 2px 6px rgba(16, 39, 68, 0.025);
+
+    transition:
+        background-color 220ms ease,
+        border-color 220ms ease,
+        box-shadow 220ms ease;
+}
+
+/* Subtle premium hover */
+@media (hover: hover) and (pointer: fine) {
+
+    .who-we-serve-card-inner:hover {
+        background: #FFFFFF;
+        border-color: rgba(255, 204, 0, 0.75);
+        box-shadow: 0 6px 18px rgba(16, 39, 68, 0.07);
+    }
+
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .who-we-serve-card-inner {
+        column-gap: 20px;
+        padding: 14px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .who-we-serve-card-inner {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+        width: 100%;
+        margin: 0 !important;
+        padding: 12px;
+    }
+}
+
+
+
+/* ==========================================================
+   BAYT AL ARQAM — HOW WE WORK
+   Excludes:
+   .how-we-work-section
+   .how-we-work-container
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   1. SECTION HEADER
+   ---------------------------------------------------------- */
+
+.how-we-work-header {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 0 48px;
+    text-align: left;
+}
+
+.how-we-work-eyebrow {
+    margin: 0 0 12px;
+    color: #B58B00;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.how-we-work-title {
+    margin: 0 0 14px;
+    color: #102744;
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+}
+
+.how-we-work-intro {
+    margin: 0;
+    color: #64748B;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+
+/* ----------------------------------------------------------
+   2. THREE-STEP LAYOUT
+   ---------------------------------------------------------- */
+
+.how-we-work-steps {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 0;
+
+    width: 100%;
+    margin: 0 !important;
+}
+
+.how-we-work-steps > .wp-block-column {
+    width: auto !important;
+    min-width: 0;
+    max-width: 100%;
+    flex-basis: auto !important;
+    margin: 0 !important;
+}
+
+
+/* ----------------------------------------------------------
+   3. INDIVIDUAL STEP
+   ---------------------------------------------------------- */
+
+.how-we-work-step {
+    position: relative;
+    min-width: 0;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+/* Vertical separators */
+
+.how-we-work-step:not(:first-child) {
+    border-left: 1px solid #E2E8F0;
+}
+
+
+/* ----------------------------------------------------------
+   4. STEP NUMBER
+   ---------------------------------------------------------- */
+
+.how-we-work-number {
+    display: block;
+    width: 100%;
+
+    margin: 0 0 22px;
+    padding: 0 0 18px;
+
+    color: #B58B00;
+    border-bottom: 2px solid #E2E8F0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+
+/* ----------------------------------------------------------
+   5. STEP HEADING
+   ---------------------------------------------------------- */
+
+.how-we-work-step-title {
+    margin: 0 0 12px;
+    color: #102744;
+    font-family: 'Inter', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.3px;
+}
+
+
+/* ----------------------------------------------------------
+   6. STEP DESCRIPTION
+   ---------------------------------------------------------- */
+
+.how-we-work-step-description {
+    max-width: 300px;
+    margin: 0;
+
+    color: #64748B;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+
+/* ----------------------------------------------------------
+   7. TABLET
+   ---------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+
+    .how-we-work-header {
+        margin-bottom: 38px;
+    }
+
+    .how-we-work-title {
+        font-size: 32px;
+    }
+
+    .how-we-work-step {
+        padding: 0 18px;
+    }
+
+    .how-we-work-number {
+        font-size: 32px;
+        margin-bottom: 18px;
+    }
+
+    .how-we-work-step-title {
+        font-size: 19px;
+    }
+
+    .how-we-work-step-description {
+        font-size: 14px;
+    }
+}
+
+
+
+
+/* =====================================================
+   HOW WE WORK — FINAL MOBILE DESIGN
+   Number left | Content right
+   Desktop and tablet remain unchanged
+===================================================== */
+
+@media (max-width: 767px) {
+
+    /* Steps container */
+    .how-we-work-steps {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 0 !important;
+        width: 100%;
+        margin: 28px 0 0 !important;
+    }
+
+    /* Individual step */
+    .how-we-work-step {
+        display: grid !important;
+        grid-template-columns: 48px minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        column-gap: 14px;
+        row-gap: 5px;
+
+        width: 100%;
+        min-width: 0;
+        padding: 20px 0 !important;
+        margin: 0 !important;
+
+        border: 0 !important;
+        border-bottom: 1px solid #DCE4ED !important;
+        box-sizing: border-box;
+    }
+
+    /* Step number */
+    .how-we-work-step .how-we-work-number {
+        grid-column: 1;
+        grid-row: 1 / 3;
+
+        align-self: start;
+        margin: 0 !important;
+        padding: 0 !important;
+
+        border: none !important;
+
+        color: #B58B00;
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 1.3;
+        letter-spacing: -0.5px;
+    }
+
+    /* Step heading */
+    .how-we-work-step .how-we-work-step-title {
+        grid-column: 2;
+        grid-row: 1;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        color: #172B4D;
+        font-size: 17px;
+        font-weight: 700;
+        line-height: 1.4;
+        letter-spacing: -0.2px;
+    }
+
+    /* Step description */
+    .how-we-work-step .how-we-work-step-description {
+        grid-column: 2;
+        grid-row: 2;
+
+        max-width: 100%;
+        margin: 0 !important;
+        padding: 0 !important;
+
+        color: #64748B;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.65;
+    }
+
+    /* Final step — no bottom separator */
+    .how-we-work-step:last-child {
+        border-bottom: none !important;
+        padding-bottom: 20px !important;
+    }
+}
+
+
+/* Small mobile refinement */
+@media (max-width: 380px) {
+
+    .how-we-work-step {
+        grid-template-columns: 44px minmax(0, 1fr);
+        column-gap: 12px;
+    }
+
+    .how-we-work-step .how-we-work-number {
+        font-size: 24px;
+    }
+
+    .how-we-work-step .how-we-work-step-title {
+        font-size: 16px;
+    }
+
+    .how-we-work-step .how-we-work-step-description {
+        font-size: 14px;
+    }
+
+}
+
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+    .how-we-work-steps,
+    .how-we-work-step {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+
+
+
+/* ==========================================================
+   BAYT AL ARQAM — FAQ SECTION
+   Two-column layout | Native Gutenberg Accordion
+   Desktop | Tablet | Mobile
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   1. OUTER SECTION
+   ---------------------------------------------------------- */
+
+.faq-section {
+    width: 100%;
+    padding: 80px 24px;
+    background: #F5F7FA;
+    box-sizing: border-box;
+}
+
+.faq-section.alignfull {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+
+/* ----------------------------------------------------------
+   2. MAIN TWO-COLUMN LAYOUT
+   Left: 38%
+   Right: 62%
+   ---------------------------------------------------------- */
+
+.faq-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    align-items: start;
+    gap: 64px;
+
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto !important;
+    box-sizing: border-box;
+}
+
+.faq-layout > .wp-block-column {
+    width: auto !important;
+    min-width: 0;
+    max-width: 100%;
+    flex-basis: auto !important;
+    margin: 0 !important;
+}
+
+
+/* ----------------------------------------------------------
+   3. LEFT INTRODUCTION COLUMN
+   ---------------------------------------------------------- */
+
+.faq-intro-column {
+    width: 100%;
+    min-width: 0;
+}
+
+.faq-eyebrow {
+    margin: 0 0 12px;
+
+    color: #B58B00;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.faq-title {
+    margin: 0 0 16px;
+
+    color: #102744;
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+}
+
+.faq-description {
+    margin: 0;
+
+    color: #64748B;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+
+/* ----------------------------------------------------------
+   4. CONTACT BOX
+   ---------------------------------------------------------- */
+
+.faq-contact-box {
+    margin-top: 30px;
+    padding: 22px;
+
+    background: #FFF5CC;
+    border: 1px solid rgba(181, 139, 0, 0.12);
+    border-radius: 6px;
+
+    box-sizing: border-box;
+}
+
+.faq-contact-title {
+    margin: 0 0 8px;
+
+    color: #102744;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.faq-contact-description {
+    margin: 0 0 16px;
+
+    color: #64748B;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+
+/* Contact button */
+
+.faq-contact-button {
+    margin: 0;
+}
+
+.faq-contact-button .wp-block-button__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 20px;
+
+    background: #FFCC00;
+    color: #102744;
+
+    border: none;
+    border-radius: 3px;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.faq-contact-button .wp-block-button__link:hover {
+    background: #EAB900;
+    color: #102744;
+    transform: translateY(-1px);
+}
+
+
+/* ----------------------------------------------------------
+   5. RIGHT FAQ QUESTIONS COLUMN
+   ---------------------------------------------------------- */
+
+.faq-questions-column {
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* ----------------------------------------------------------
+   6. INDIVIDUAL FAQ ACCORDION
+   Native Gutenberg Details block
+   ---------------------------------------------------------- */
+
+.faq-item {
+    display: block;
+    width: 100%;
+
+    margin: 0 !important;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+
+/* Question / Summary */
+
+.faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+
+    width: 100%;
+    padding: 20px 0;
+
+    color: #17365D;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    cursor: pointer;
+    list-style: none;
+}
+
+
+/* Remove default browser marker */
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::marker {
+    content: "";
+}
+
+
+/* Custom plus indicator */
+
+.faq-item summary::after {
+    content: "+";
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 26px;
+    height: 26px;
+
+    color: #B58B00;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1;
+
+    transition: transform 0.2s ease;
+}
+
+
+/* Minus indicator when expanded */
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+
+/* Answer content */
+
+.faq-item > p,
+.faq-item > div,
+.faq-item > .wp-block-paragraph {
+    margin: 0;
+    padding: 0 38px 20px 0;
+
+    color: #64748B;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+
+/* Focus accessibility */
+
+.faq-item summary:focus-visible {
+    outline: 2px solid #B58B00;
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+
+/* ----------------------------------------------------------
+   7. TABLET
+   ---------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+
+    .faq-section {
+        padding: 64px 24px;
+    }
+
+    .faq-layout {
+        grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+        gap: 36px;
+    }
+
+    .faq-title {
+        font-size: 32px;
+    }
+
+    .faq-contact-box {
+        padding: 18px;
+    }
+
+    .faq-item summary {
+        font-size: 15px;
+        padding: 18px 0;
+    }
+}
+
+
+/* ----------------------------------------------------------
+   8. MOBILE
+   ---------------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .faq-section {
+        padding: 48px 18px;
+    }
+
+    /* Stack introduction above questions */
+
+    .faq-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .faq-eyebrow {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    .faq-title {
+        font-size: 27px;
+        line-height: 1.3;
+        letter-spacing: -0.4px;
+        margin-bottom: 12px;
+    }
+
+    .faq-description {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .faq-contact-box {
+        margin-top: 22px;
+        padding: 18px;
+    }
+
+    .faq-contact-title {
+        font-size: 17px;
+    }
+
+    .faq-item summary {
+        padding: 17px 0;
+        font-size: 15px;
+        gap: 12px;
+    }
+
+    .faq-item summary::after {
+        width: 24px;
+        height: 24px;
+        font-size: 21px;
+    }
+
+    .faq-item > p,
+    .faq-item > div,
+    .faq-item > .wp-block-paragraph {
+        padding: 0 30px 17px 0;
+        font-size: 14px;
+        line-height: 1.75;
+    }
+}
+
+
+/* ----------------------------------------------------------
+   9. SMALL MOBILE
+   ---------------------------------------------------------- */
+
+@media (max-width: 380px) {
+
+    .faq-section {
+        padding: 40px 14px;
+    }
+
+    .faq-title {
+        font-size: 25px;
+    }
+
+    .faq-contact-box {
+        padding: 15px;
+    }
+
+    .faq-item summary {
+        font-size: 14px;
+    }
+}
+
+
+/* ----------------------------------------------------------
+   10. ACCESSIBILITY
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .faq-item summary::after,
+    .faq-contact-button .wp-block-button__link {
+        transition: none;
+    }
+}
+
+
+
+/* ----------------------------------------------------------
+   10. ACCESSIBILITY
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .how-we-work-steps,
+    .how-we-work-step {
+        scroll-behavior: auto;
+    }
+}
+
+
+/* ----------------------------------------------------------
+   8. SMALL MOBILE
+   ---------------------------------------------------------- */
+
+@media (max-width: 380px) {
+
+    .who-we-serve-title {
+        font-size: 25px;
+    }
+
+    .who-we-serve-image figure,
+    .who-we-serve-img,
+    .who-we-serve-image img,
+    .who-we-serve-img img {
+        height: 170px;
+    }
+
+}
+
+
+/* ----------------------------------------------------------
+   9. ACCESSIBILITY
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .who-we-serve-card {
+        transition: none;
+    }
+
+    .who-we-serve-card:hover {
+        transform: none;
+    }
+}
+
+
+
+/* ============================================================
+   07. GENERAL SYDNEY THEME CUSTOMISATIONS
+   ============================================================ */
+
+/* Contact form submit button */
+
+.syd-contact div.wpforms-container-full
+.wpforms-form button[type="submit"] {
+    display: block;
+    width: 100%;
+
+    color: #00102E;
+    background: var(--sydney-global-color-1);
+
+    border: 0;
+}
+
+/* reCAPTCHA badge */
+
+.grecaptcha-badge {
+    visibility: hidden;
+}
+
+/* Contact form spacing */
+
+.s-contact-form p,
+.s-contact-form .row {
+    margin-bottom: 40px;
+}
+
+/* Footer lists */
+
+.footer-widget ul {
+    padding: 0;
+    list-style: none;
+}
+
+/* Footer titles */
+
+.footer-widget .widget-title {
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+/* aThemes image overlay */
+
+.at-block-flex-container.has-background-image-overlay::before {
+    opacity: 0.9;
+}
+
+/* Outline button */
+
+.is-style-outline a {
+    background-color: transparent;
+}
+
+/* Outline button hover */
+
+.wp-block-button.is-style-outline a:hover {
+    background-color: var(--baa-white);
+    color: #00102E !important;
+}
+
+/* Z-index utility */
+
+.zindex10 {
+    overflow: visible;
+}
+
+
+/* ============================================================
+   08. IMAGE LAYOUT UTILITIES
+   ============================================================ */
+
+@media (min-width: 1199px) {
+
+    .stretch-right .wp-block-image {
+        margin-right: calc((100vw - 1140px) / -2) !important;
+
+        width: calc(
+            100% + ((100vw - 1140px) / 2)
+        );
+    }
+
+    .stretch-left .wp-block-image {
+        margin-left: calc((100vw - 1140px) / -2);
+
+        width: calc(
+            100% + ((100vw - 1140px) / 2)
+        );
+    }
+
+}
+
+
+
+/* =========================================
+   CONTACT CTA — LIGHT THEME
+========================================= */
+
+.contact-cta-section {
+    background: #F5F7FA;
+    padding: 76px 24px;
+    color: #172B4D;
+    text-align: center;
+}
+
+.contact-cta-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Eyebrow */
+.contact-cta-eyebrow {
+    color: #A77A00;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    margin: 0 0 18px;
+}
+
+/* Heading */
+.contact-cta-title {
+    color: #102744;
+    font-family: 'Inter', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+    max-width: 760px;
+    margin: 0 auto 20px;
+}
+
+/* Description */
+.contact-cta-description {
+    color: #64748B;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.75;
+    max-width: 680px;
+    margin: 0 auto 32px;
+}
+
+/* Buttons */
+.contact-cta-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Primary Button */
+.contact-cta-primary .wp-block-button__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 13px 28px;
+    background: #FFCC00;
+    color: #102744;
+    border: 1px solid #FFCC00;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.contact-cta-primary .wp-block-button__link:hover {
+    background: #EAB900;
+    border-color: #EAB900;
+    color: #102744;
+    transform: translateY(-2px);
+}
+
+/* Secondary Button */
+.contact-cta-secondary .wp-block-button__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 13px 28px;
+    background: transparent;
+    color: #102744;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.contact-cta-secondary .wp-block-button__link:hover {
+    background: #102744;
+    color: #FFFFFF;
+    border-color: #102744;
+    transform: translateY(-2px);
+}
+
+/* Accessibility */
+.contact-cta-section a:focus-visible {
+    outline: 3px solid #A77A00;
+    outline-offset: 4px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .contact-cta-section {
+        padding: 64px 24px;
+    }
+
+    .contact-cta-title {
+        font-size: 34px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .contact-cta-section {
+        padding: 52px 20px;
+    }
+
+    .contact-cta-eyebrow {
+        font-size: 12px;
+        margin-bottom: 14px;
+    }
+
+    .contact-cta-title {
+        font-size: 28px;
+        line-height: 1.3;
+        letter-spacing: -0.4px;
+        margin-bottom: 16px;
+    }
+
+    .contact-cta-description {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 26px;
+    }
+
+    .contact-cta-buttons {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .contact-cta-primary,
+    .contact-cta-secondary {
+        width: 100%;
+    }
+
+    .contact-cta-primary .wp-block-button__link,
+    .contact-cta-secondary .wp-block-button__link {
+        width: 100%;
+        min-height: 46px;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-cta-section *,
+    .contact-cta-section *::before,
+    .contact-cta-section *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+/* ============================================================
+   09. TABLET RESPONSIVE STYLES
+   Breakpoint: 768px – 1024px
+   ============================================================ */
+
+@media (max-width: 1024px) {
+
+    /* ---------- HERO ---------- */
+
+    .hero-section {
+        min-height: 620px;
+        padding: 72px 28px;
+    }
+
+    .hero-section .hero-container,
+    .hero-section .hero-content {
+        max-width: 600px;
+    }
+
+    .hero-section .hero-title,
+    .hero-section .hero-content h1 {
+        font-size: 46px;
+        max-width: 600px;
+    }
+
+    .hero-section .hero-description,
+    .hero-section .hero-content > p {
+        font-size: 16px;
+        max-width: 560px;
+    }
+
+
+    /* ---------- ABOUT ---------- */
+
+    .about-section {
+        padding: 72px 28px;
+    }
+
+    .about-section .about-layout {
+        gap: 40px;
+    }
+
+    .about-section .about-title {
+        font-size: 34px;
+        line-height: 1.18;
+    }
+
+    .about-section .about-description {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+
+    /* ---------- SERVICES ---------- */
+
+    .services-section {
+        padding: 72px 28px;
+    }
+
+    .services-section .services-title {
+        font-size: 34px;
+    }
+
+    .services-section .services-header {
+        margin-bottom: 32px;
+    }
+
+    .services-section .services-grid {
+        gap: 20px;
+    }
+
+    .services-section .services-grid > .wp-block-column,
+    .services-section .service-column {
+        gap: 20px;
+    }
+
+    .services-section .service-card {
+        height: 250px;
+        min-height: 250px;
+
+        flex-basis: 250px;
+
+        padding: 22px;
+    }
+
+    .services-section .service-card-title {
+        font-size: 19px;
+    }
+
+}
+
+
+/* ============================================================
+   10. MOBILE RESPONSIVE STYLES
+   Breakpoint: 767px and below
+   ============================================================ */
+
+@media (max-width: 767px) {
+
+    /* ---------- HERO ---------- */
+
+    .hero-section {
+        min-height: 620px;
+        padding: 64px 22px;
+    }
+
+    .hero-section .hero-container,
+    .hero-section .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-section .hero-title,
+    .hero-section .hero-content h1 {
+        font-size: 36px;
+        line-height: 1.15;
+        letter-spacing: -0.5px;
+    }
+
+    .hero-section .hero-description,
+    .hero-section .hero-content > p {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .hero-section .hero-eyebrow {
+        font-size: 12px;
+        margin-bottom: 16px;
+    }
+
+    .hero-section .hero-button {
+        font-size: 13px;
+    }
+
+
+    /* ---------- ABOUT ---------- */
+
+    .about-section {
+        padding: 52px 22px;
+    }
+
+    .about-section .about-layout {
+        display: grid;
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 30px;
+    }
+
+    .about-section .about-content,
+    .about-section .about-image-column {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .about-section .about-eyebrow {
+        font-size: 11px;
+        margin-bottom: 18px;
+        letter-spacing: 1.1px;
+    }
+
+    .about-section .about-title {
+        font-size: 30px;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+
+    .about-section .about-description {
+        font-size: 15px;
+        line-height: 1.65;
+        margin-top: 18px;
+    }
+
+    .about-section .about-description-secondary {
+        margin-top: 18px;
+    }
+
+    .about-section .about-image img {
+        width: 100%;
+        aspect-ratio: 3 / 2;
+
+        object-fit: cover;
+        border-radius: 5px;
+    }
+
+
+    /* ---------- SERVICES ---------- */
+
+    .services-section {
+        padding: 52px 22px;
+    }
+
+    .services-section .services-header {
+        margin-bottom: 28px;
+    }
+
+    .services-section .services-title {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .services-section .services-intro {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    /* Stack the two Gutenberg columns */
+
+    .services-section .services-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .services-section .services-grid > .wp-block-column,
+    .services-section .service-column {
+        width: 100%;
+        gap: 18px;
+    }
+
+    /* Consistent mobile card height */
+
+    .services-section .service-card {
+        width: 100%;
+
+        height: 230px;
+        min-height: 230px;
+
+        flex-basis: 230px;
+
+        padding: 22px 20px;
+    }
+
+    .services-section .service-card-title {
+        font-size: 19px;
+    }
+
+    .services-section .service-card-description {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .services-section :is(.service-icon, [class~=".service-icon"]) {
+        width: 42px;
+        height: 42px;
+
+        min-width: 42px;
+        min-height: 42px;
+    }
+
+
+    /* ---------- MOBILE UTILITIES ---------- */
+
+    .center-mobile {
+        text-align: center;
+        justify-content: center !important;
+    }
+
+}
+
+
+/* =====================================================
+   BAYT AL ARQAM — PREMIUM SERVICES DROPDOWN
+   Sydney WordPress Theme
+===================================================== */
+
+@media (min-width: 1025px) {
+
+    /* Dropdown panel */
+    #mainnav ul ul,
+    #mainnav .sub-menu,
+    .main-header-menu .sub-menu,
+    .main-navigation ul ul {
+
+        min-width: 290px;
+        padding: 9px;
+        margin-top: 12px;
+
+        background: #FFFFFF !important;
+
+        border: 1px solid #E2E8F0;
+        border-top: 3px solid #FFCC00;
+        border-radius: 9px;
+
+        box-shadow: 0 14px 35px rgba(16, 39, 68, 0.14);
+
+        z-index: 9999;
+    }
+
+
+    /* Dropdown items */
+    #mainnav ul ul li a,
+    #mainnav .sub-menu li a,
+    .main-header-menu .sub-menu li a,
+    .main-navigation ul ul li a {
+
+        display: flex;
+        align-items: center;
+
+        min-height: 46px;
+        padding: 12px 15px;
+
+        color: #000000 !important;
+        background: transparent !important;
+
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 1.5;
+
+        text-decoration: none;
+
+        border: none;
+        border-radius: 6px;
+
+        transition:
+            background-color 180ms ease,
+            color 180ms ease,
+            padding-left 180ms ease;
+    }
+
+
+    /* Remove default item separators */
+    #mainnav ul ul li,
+    #mainnav .sub-menu li,
+    .main-header-menu .sub-menu li,
+    .main-navigation ul ul li {
+
+        border: none !important;
+    }
+
+
+    /* Hover effect */
+    #mainnav ul ul li a:hover,
+    #mainnav .sub-menu li a:hover,
+    .main-header-menu .sub-menu li a:hover,
+    .main-navigation ul ul li a:hover {
+
+        color: #000000 !important;
+        background: #FFF7D6 !important;
+
+        padding-left: 20px;
+    }
+
+
+    /* Keyboard focus */
+    #mainnav ul ul li a:focus-visible,
+    #mainnav .sub-menu li a:focus-visible,
+    .main-header-menu .sub-menu li a:focus-visible,
+    .main-navigation ul ul li a:focus-visible {
+
+        color: #000000 !important;
+        background: #FFF7D6 !important;
+
+        outline: 2px solid #B58B00;
+        outline-offset: -2px;
+    }
+
+
+    /* Active/current page */
+    #mainnav ul ul li.current-menu-item > a,
+    #mainnav .sub-menu li.current-menu-item > a,
+    .main-header-menu .sub-menu li.current-menu-item > a,
+    .main-navigation ul ul li.current-menu-item > a {
+
+        color: #000000 !important;
+        background: #FFF7D6 !important;
+        font-weight: 700;
+    }
+
+
+    /* Dropdown arrow animation */
+    #mainnav .menu-item-has-children > a:after {
+
+        transition: transform 180ms ease;
+    }
+
+    #mainnav .menu-item-has-children:hover > a:after {
+
+        transform: rotate(180deg);
+    }
+}
+
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+    #mainnav .sub-menu *,
+    #mainnav .menu-item-has-children > a:after {
+
+        transition: none !important;
+    }
+}
+
+
+/* ============================================================
+   11. SMALL TABLET UTILITIES
+   ============================================================ */
+
+@media (max-width: 780px) {
+
+    .center-mobile {
+        text-align: center;
+        justify-content: center !important;
+    }
+
+}
+
+
+/* ============================================================
+   12. SMALL SCREEN PAGE TITLES
+   ============================================================ */
+
+@media (max-width: 991px) {
+
+    .main-page-title {
+        font-size: 42px !important;
+    }
+
+}
+
+
+/* ============================================================
+   13. ACCESSIBILITY
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .services-section .service-card,
+    .services-section .service-card a {
+        transition: none;
+    }
+
+}
+
+
+/* ============================================================
+   END — BAYT AL ARQAM MASTER STYLESHEET
+   ============================================================ */
+
+/* ============================================================
+   14. FINAL HERO REFINEMENT
+   Intentional final overrides for the homepage hero only.
+   Does not alter other homepage sections.
+   ============================================================ */
+
+.hero-section .hero-container {
+    width: 100%;
+    max-width: 640px;
+}
+
+.hero-section .hero-title {
+    max-width: 600px;
+    margin-bottom: 22px;
+    line-height: 1.12;
+    letter-spacing: -0.8px;
+}
+
+.hero-section .hero-description {
+    max-width: 590px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.hero-section .hero-actions {
+    gap: 14px;
+}
+
+@media (max-width: 1024px) {
+    .hero-section .hero-container {
+        max-width: 560px;
+    }
+
+    .hero-section .hero-title {
+        max-width: 540px;
+    }
+
+    .hero-section .hero-description {
+        max-width: 520px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-section .hero-container {
+        max-width: 100%;
+    }
+
+    .hero-section .hero-title {
+        max-width: 100%;
+        margin-bottom: 18px;
+    }
+
+    .hero-section .hero-description {
+        max-width: 100%;
+        line-height: 1.65;
+        margin-bottom: 20px;
+    }
+
+    .hero-section .hero-actions {
+        gap: 12px;
+    }
+}
+
+
+
+/* ============================================================
+   15. FINAL MOBILE REFINEMENTS — FULL HOMEPAGE
+   Added after reviewing the full-page mobile layout.
+   Existing desktop and tablet styling is preserved.
+   ============================================================ */
+
+@media (max-width: 767px) {
+
+    /* ---------- GLOBAL MOBILE SAFETY ---------- */
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Keep full-width sections inside the viewport */
+    .hero-section,
+    .about-section,
+    .services-section,
+    .faq-section,
+    .contact-cta-section {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* ---------- HERO ---------- */
+
+    .hero-section {
+        min-height: 580px;
+        padding: 64px 22px;
+    }
+
+    .hero-section .hero-container,
+    .hero-section .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-section .hero-eyebrow {
+        font-size: 11px;
+        line-height: 1.5;
+        letter-spacing: 1.2px;
+        margin-bottom: 14px;
+    }
+
+    .hero-section .hero-title,
+    .hero-section .hero-content h1 {
+        max-width: 100%;
+        font-size: clamp(30px, 8vw, 36px);
+        line-height: 1.15;
+        letter-spacing: -0.6px;
+        margin-bottom: 18px;
+    }
+
+    .hero-section .hero-description,
+    .hero-section .hero-content > p {
+        max-width: 100%;
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+    .hero-section .hero-actions {
+        gap: 10px;
+    }
+
+    .hero-section .hero-button {
+        min-height: 44px;
+        font-size: 12px;
+        letter-spacing: 0.4px;
+    }
+
+    /* ---------- ABOUT ---------- */
+
+    .about-section {
+        padding: 48px 20px;
+    }
+
+    .about-section .about-layout {
+        gap: 24px;
+    }
+
+    .about-section .about-eyebrow {
+        margin-bottom: 12px;
+    }
+
+    .about-section .about-title {
+        font-size: 28px;
+        line-height: 1.22;
+    }
+
+    .about-section .about-description,
+    .about-section .about-description-secondary {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-top: 14px;
+    }
+
+    /* ---------- WHAT WE OFFER ---------- */
+
+    .services-section {
+        padding: 48px 20px;
+    }
+
+    .services-section .services-header {
+        margin-bottom: 24px;
+    }
+
+    .services-section .services-eyebrow {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    .services-section .services-title {
+        font-size: 28px;
+        line-height: 1.25;
+        margin-bottom: 12px;
+    }
+
+    .services-section .services-intro {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .services-section .services-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 14px !important;
+    }
+
+    .services-section .services-grid > .wp-block-column,
+    .services-section .service-column {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .services-section .service-card {
+        width: 100% !important;
+        min-height: 220px !important;
+        height: auto !important;
+        max-height: none !important;
+        flex: initial !important;
+        padding: 22px 18px !important;
+        gap: 9px;
+    }
+
+    .services-section .service-card-title {
+        font-size: 18px !important;
+        line-height: 1.35 !important;
+    }
+
+    .services-section .service-card-description {
+        font-size: 14px !important;
+        line-height: 1.65 !important;
+    }
+
+    .services-section .service-card-link {
+        font-size: 12px !important;
+    }
+
+    /* ---------- WHO WE SERVE ---------- */
+
+    .who-we-serve-header {
+        margin-bottom: 22px;
+    }
+
+    .who-we-serve-eyebrow {
+        font-size: 11px;
+        margin-bottom: 9px;
+    }
+
+    .who-we-serve-title {
+        font-size: 27px;
+        line-height: 1.28;
+        margin-bottom: 10px;
+    }
+
+    .who-we-serve-subtitle {
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .who-we-serve-intro {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .who-we-serve-card-inner {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 10px !important;
+    }
+
+    .who-we-serve-image,
+    .who-we-serve-card-inner .who-we-serve-image {
+        width: 100%;
+        margin: 0 !important;
+    }
+
+    .who-we-serve-image figure,
+    .who-we-serve-img,
+    .who-we-serve-image img,
+    .who-we-serve-img img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .who-we-serve-content,
+    .who-we-serve-card-inner .who-we-serve-content {
+        width: 100%;
+        padding: 14px 4px 4px !important;
+    }
+
+    .who-we-serve-card-title {
+        font-size: 18px;
+        line-height: 1.35;
+        margin-bottom: 7px;
+    }
+
+    .who-we-serve-card-description {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    /* ---------- HOW WE WORK ---------- */
+
+    .how-we-work-header {
+        margin-bottom: 24px;
+    }
+
+    .how-we-work-eyebrow {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    .how-we-work-title {
+        font-size: 27px;
+        line-height: 1.28;
+        letter-spacing: -0.4px;
+        margin-bottom: 12px;
+    }
+
+    .how-we-work-intro {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .how-we-work-steps {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 0 !important;
+        margin-top: 24px !important;
+    }
+
+    .how-we-work-step {
+        display: grid !important;
+        grid-template-columns: 48px minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        column-gap: 14px;
+        row-gap: 5px;
+        padding: 18px 0 !important;
+        margin: 0 !important;
+        border: 0 !important;
+        border-bottom: 1px solid #DCE4ED !important;
+        box-sizing: border-box;
+    }
+
+    .how-we-work-step .how-we-work-number {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        align-self: start;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        color: #B58B00;
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 1.3;
+    }
+
+    .how-we-work-step .how-we-work-step-title {
+        grid-column: 2;
+        grid-row: 1;
+        margin: 0 !important;
+        padding: 0 !important;
+        color: #172B4D;
+        font-size: 17px;
+        line-height: 1.4;
+    }
+
+    .how-we-work-step .how-we-work-step-description {
+        grid-column: 2;
+        grid-row: 2;
+        max-width: 100%;
+        margin: 0 !important;
+        padding: 0 !important;
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .how-we-work-step:last-child {
+        border-bottom: none !important;
+        padding-bottom: 18px !important;
+    }
+
+    /* ---------- FAQ ---------- */
+
+    .faq-section {
+        padding: 44px 20px;
+    }
+
+    .faq-layout {
+        gap: 26px;
+    }
+
+    .faq-title {
+        font-size: 27px;
+        line-height: 1.28;
+    }
+
+    .faq-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .faq-contact-box {
+        margin-top: 18px;
+        padding: 16px;
+    }
+
+    .faq-item summary {
+        min-height: 48px;
+        padding: 15px 0;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .faq-item > p,
+    .faq-item > div,
+    .faq-item > .wp-block-paragraph {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    /* ---------- CONTACT CTA ---------- */
+
+    .contact-cta-section {
+        padding: 46px 20px;
+    }
+
+    .contact-cta-title {
+        font-size: 27px;
+        line-height: 1.3;
+    }
+
+    .contact-cta-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .contact-cta-buttons {
+        gap: 10px;
+    }
+
+    /* ---------- FOOTER ---------- */
+
+    .footer-widget {
+        margin-bottom: 26px;
+    }
+
+    .footer-widget .widget-title {
+        margin-bottom: 12px;
+    }
+
+    .footer-widget ul li {
+        margin-bottom: 7px;
+    }
+}
+
+
+/* Small mobile screens */
+@media (max-width: 380px) {
+
+    .hero-section {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .hero-section .hero-title,
+    .hero-section .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .services-section,
+    .about-section {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .who-we-serve-title,
+    .how-we-work-title,
+    .faq-title,
+    .contact-cta-title {
+        font-size: 25px;
+    }
+
+    .how-we-work-step {
+        grid-template-columns: 44px minmax(0, 1fr);
+        column-gap: 11px;
+    }
+
+    .who-we-serve-image figure,
+    .who-we-serve-img,
+    .who-we-serve-image img,
+    .who-we-serve-img img {
+        height: 165px;
+    }
+}
+
+
+/* Respect reduced-motion preferences for homepage interactions */
+@media (prefers-reduced-motion: reduce) {
+    .who-we-serve-card,
+    .who-we-serve-card-inner,
+    .services-section .service-card,
+    .contact-cta-section *,
+    .faq-item summary::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .who-we-serve-card:hover,
+    .who-we-serve-card-inner:hover,
+    .services-section .service-card:hover {
+        transform: none !important;
+    }
+}
+
+
+/* =====================================================
+   BAYT AL ARQAM — SERVICES HERO
+   Split layout | Desktop, Tablet & Mobile
+===================================================== */
+
+
+/* ---------- OUTER SECTION ---------- */
+
+.services-hero-section {
+    background: #F5F7FA !important;
+    padding: 82px 24px !important;
+    overflow: hidden;
+}
+
+
+/* ---------- MAIN COLUMNS ---------- */
+
+.services-hero-layout {
+    max-width: 1140px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+
+    display: grid !important;
+    grid-template-columns: 1.12fr 0.88fr !important;
+    gap: 56px !important;
+
+    align-items: center !important;
+}
+
+/* Reset Gutenberg column widths */
+.services-hero-layout > .wp-block-column {
+    min-width: 0 !important;
+    flex-basis: auto !important;
+    margin: 0 !important;
+}
+
+
+/* ---------- LEFT CONTENT COLUMN ---------- */
+
+.services-hero-content {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.services-hero-container {
+    width: 100% !important;
+    max-width: 620px !important;
+    margin: 0 !important;
+}
+
+
+/* ---------- EYEBROW ---------- */
+
+.services-hero-eyebrow {
+    color: #A77A00 !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.2px !important;
+    line-height: 1.4 !important;
+
+    margin: 0 0 22px !important;
+}
+
+
+/* ---------- MAIN HEADING ---------- */
+
+.services-hero-title {
+    color: #102744 !important;
+    font-family: "Manrope", sans-serif !important;
+    font-size: 46px !important;
+    font-weight: 700 !important;
+    line-height: 1.16 !important;
+    letter-spacing: -1.3px !important;
+
+    max-width: 620px !important;
+    margin: 0 0 22px !important;
+
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+}
+
+
+/* ---------- PRIMARY DESCRIPTION ---------- */
+
+.services-hero-description {
+    color: #475569 !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.75 !important;
+
+    max-width: 590px !important;
+    margin: 0 0 15px !important;
+}
+
+
+/* ---------- SECONDARY DESCRIPTION ---------- */
+
+.services-hero-secondary {
+    color: #64748B !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.7 !important;
+
+    max-width: 590px !important;
+    margin: 0 0 26px !important;
+}
+
+
+/* ---------- BUTTON GROUP ---------- */
+
+.services-hero-actions {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    gap: 12px !important;
+
+    margin: 0 !important;
+}
+
+
+/* ---------- PRIMARY BUTTON ---------- */
+
+.services-hero-button .wp-block-button__link {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    background: #FFCC00 !important;
+    color: #102744 !important;
+
+    font-family: "Inter", sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+
+    padding: 15px 28px !important;
+    min-height: 50px !important;
+
+    border: 1px solid #FFCC00 !important;
+    border-radius: 6px !important;
+
+    text-decoration: none !important;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease !important;
+}
+
+.services-hero-button .wp-block-button__link:hover {
+    background: #102744 !important;
+    color: #FFFFFF !important;
+    border-color: #102744 !important;
+
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(16, 39, 68, 0.15);
+}
+
+
+/* ---------- RIGHT IMAGE COLUMN ---------- */
+
+.services-hero-image-column {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    min-width: 0 !important;
+}
+
+
+/* ---------- IMAGE ---------- */
+
+.services-hero-image {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 0 !important;
+    overflow: hidden !important;
+
+    border-radius: 12px !important;
+}
+
+.services-hero-image img {
+    display: block !important;
+
+    width: 100% !important;
+    height: auto !important;
+
+    aspect-ratio: 5 / 4 !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+
+    border-radius: 12px !important;
+
+    transition: transform 0.5s ease !important;
+}
+
+.services-hero-image:hover img {
+    transform: scale(1.025);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .services-hero-section {
+        padding: 68px 36px !important;
+    }
+
+    .services-hero-layout {
+        grid-template-columns: 1fr 0.9fr !important;
+        gap: 34px !important;
+    }
+
+    .services-hero-title {
+        font-size: 38px !important;
+        line-height: 1.2 !important;
+        letter-spacing: -0.8px !important;
+    }
+
+    .services-hero-description {
+        font-size: 15px !important;
+    }
+
+    .services-hero-secondary {
+        font-size: 14px !important;
+    }
+
+    .services-hero-image img {
+        aspect-ratio: 4 / 5 !important;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 767px) {
+
+    .services-hero-section {
+        padding: 48px 22px !important;
+    }
+
+    .services-hero-layout {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 32px !important;
+    }
+
+    .services-hero-layout > .wp-block-column {
+        width: 100% !important;
+        flex-basis: 100% !important;
+    }
+
+    .services-hero-container {
+        max-width: 100% !important;
+    }
+
+    .services-hero-eyebrow {
+        font-size: 11px !important;
+        margin-bottom: 15px !important;
+    }
+
+    .services-hero-title {
+        font-size: 32px !important;
+        line-height: 1.22 !important;
+        letter-spacing: -0.6px !important;
+
+        max-width: 100% !important;
+        margin-bottom: 18px !important;
+    }
+
+    .services-hero-description {
+        font-size: 15px !important;
+        line-height: 1.75 !important;
+        margin-bottom: 12px !important;
+    }
+
+    .services-hero-secondary {
+        font-size: 14px !important;
+        line-height: 1.7 !important;
+        margin-bottom: 22px !important;
+    }
+
+    .services-hero-button .wp-block-button__link {
+        min-height: 46px !important;
+        padding: 12px 22px !important;
+        font-size: 13px !important;
+    }
+
+    .services-hero-image img {
+        aspect-ratio: 16 / 9 !important;
+        object-position: center center !important;
+    }
+}
+
+
+/* ---------- SMALL MOBILE ---------- */
+
+@media (max-width: 380px) {
+
+    .services-hero-section {
+        padding: 42px 18px !important;
+    }
+
+    .services-hero-title {
+        font-size: 29px !important;
+    }
+
+    .services-hero-layout {
+        gap: 26px !important;
+    }
+}
+
+
+/* ---------- ACCESSIBILITY ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    .services-hero-button .wp-block-button__link,
+    .services-hero-image img {
+        transition: none !important;
+    }
+
+    .services-hero-button .wp-block-button__link:hover {
+        transform: none !important;
+    }
+
+    .services-hero-image:hover img {
+        transform: none !important;
+    }
+}
+
+
+
+/* Services Hero — Correct Image Cropping */
+
+.services-hero-image img {
+    display: block !important;
+    width: 100% !important;
+    aspect-ratio: 5 / 4 !important;
+    object-fit: cover !important;
+
+    /* Keep the person visible */
+    object-position: 15% center !important;
+
+    border-radius: 9px !important;
+    box-sizing: border-box !important;
+}
+
+/* Mobile image crop */
+@media (max-width: 767px) {
+    .services-hero-image img {
+        aspect-ratio: 16 / 9 !important;
+        object-position: 25% center !important;
+    }
+}
+
+
+/* =====================================================
+   BAYT AL ARQAM — SERVICES OVERVIEW
+   Complete section and card styling
+===================================================== */
+
+
+/* -----------------------------------------------------
+   1. SECTION
+----------------------------------------------------- */
+
+.services-overview-section {
+    background: #F5F7FA;
+    padding: 90px 24px;
+}
+
+.services-overview-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+
+/* -----------------------------------------------------
+   2. SECTION HEADER
+----------------------------------------------------- */
+
+.services-overview-header {
+    max-width: 760px;
+    margin: 0 0 38px;
+}
+
+.services-overview-eyebrow {
+    color: #A77B00;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin: 0 0 14px;
+}
+
+.services-overview-title {
+    color: #102744;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(30px, 3.2vw, 42px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+    margin: 0 0 16px;
+}
+
+.services-overview-description {
+    color: #64748B;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* -----------------------------------------------------
+   3. GRID — 2 COLUMNS
+----------------------------------------------------- */
+
+.services-overview-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+
+    margin: 0 !important;
+    align-items: stretch;
+}
+
+.services-overview-grid > .wp-block-column {
+    width: auto !important;
+    flex-basis: auto !important;
+    margin: 0 !important;
+    min-width: 0;
+}
+
+
+/* -----------------------------------------------------
+   4. SERVICE CARD
+----------------------------------------------------- */
+
+.service-card {
+    display: flex !important;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    overflow: hidden;
+
+    box-shadow: 0 3px 12px rgba(16, 39, 68, 0.035);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    border-color: #D8C27A;
+    box-shadow: 0 12px 28px rgba(16, 39, 68, 0.09);
+}
+
+
+/* -----------------------------------------------------
+   5. CARD IMAGE
+----------------------------------------------------- */
+
+.service-card-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 8.5;
+    overflow: hidden;
+    margin: 0 !important;
+    background: #E2E8F0;
+}
+
+.service-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.4s ease;
+}
+
+.service-card:hover .service-card-image img {
+    transform: scale(1.03);
+}
+
+
+/* -----------------------------------------------------
+   6. CARD NUMBER / CATEGORY
+----------------------------------------------------- */
+
+.service-card-category {
+    color: #A77B00;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+
+    margin: 22px 24px 8px;
+}
+
+
+/* -----------------------------------------------------
+   7. CARD TITLE
+----------------------------------------------------- */
+
+.service-card-title {
+    color: #102744;
+    font-family: "Manrope", sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    margin: 0 24px 12px;
+}
+
+
+/* -----------------------------------------------------
+   8. CARD DESCRIPTION
+----------------------------------------------------- */
+
+.service-card-description {
+    color: #64748B;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    margin: 0 24px 18px;
+}
+
+
+/* -----------------------------------------------------
+   9. CARD FEATURES
+----------------------------------------------------- */
+
+.service-card-features {
+    list-style: none !important;
+
+    border-top: 1px solid #E9EEF4;
+
+    padding: 17px 0 0 !important;
+    margin: 0 24px 24px !important;
+
+    color: #475569;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.service-card-features li {
+    position: relative;
+    padding-left: 24px;
+    margin: 0 0 10px;
+}
+
+.service-card-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    color: #28734D;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.service-card-features li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* -----------------------------------------------------
+   10. CARD BUTTON
+----------------------------------------------------- */
+
+.service-card-link {
+    width: auto;
+    margin: auto 24px 24px !important;
+}
+
+.service-card-link .wp-block-button__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 48px;
+    box-sizing: border-box;
+
+    padding: 12px 16px;
+
+    background: #102744;
+    color: #FFFFFF;
+
+    border: 1px solid #102744;
+    border-radius: 7px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.service-card-link .wp-block-button__link:hover {
+    background: #FFCC00;
+    color: #102744;
+    border-color: #FFCC00;
+}
+
+
+/* -----------------------------------------------------
+   11. TABLET
+----------------------------------------------------- */
+
+@media (max-width: 1024px) {
+
+    .services-overview-section {
+        padding: 72px 24px;
+    }
+
+    .services-overview-container {
+        max-width: 900px;
+    }
+
+    .services-overview-grid {
+        gap: 22px;
+    }
+
+    .service-card-title {
+        font-size: 21px;
+    }
+
+    .service-card-category {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .service-card-title,
+    .service-card-description {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .service-card-features {
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+    }
+
+    .service-card-link {
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+    }
+}
+
+
+/* -----------------------------------------------------
+   12. MOBILE
+----------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .services-overview-section {
+        padding: 55px 18px;
+    }
+
+    .services-overview-header {
+        margin-bottom: 28px;
+    }
+
+    .services-overview-title {
+        font-size: 29px;
+        line-height: 1.25;
+        letter-spacing: -0.5px;
+    }
+
+    .services-overview-description {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .services-overview-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .service-card {
+        border-radius: 12px;
+    }
+
+    .service-card-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .service-card-category {
+        margin: 19px 20px 7px;
+    }
+
+    .service-card-title {
+        font-size: 21px;
+        line-height: 1.3;
+        margin: 0 20px 10px;
+    }
+
+    .service-card-description {
+        font-size: 14px;
+        line-height: 1.7;
+        margin: 0 20px 16px;
+    }
+
+    .service-card-features {
+        font-size: 13px;
+        line-height: 1.65;
+        padding-top: 15px !important;
+        margin: 0 20px 20px !important;
+    }
+
+    .service-card-features li {
+        margin-bottom: 9px;
+    }
+
+    .service-card-link {
+        margin: auto 20px 20px !important;
+    }
+
+    .service-card-link .wp-block-button__link {
+        min-height: 46px;
+        font-size: 12px;
+    }
+}
+
+
+/* -----------------------------------------------------
+   13. SMALL MOBILE
+----------------------------------------------------- */
+
+@media (max-width: 380px) {
+
+    .services-overview-section {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .services-overview-title {
+        font-size: 26px;
+    }
+
+    .service-card-title {
+        font-size: 19px;
+    }
+}
+
+
+/* -----------------------------------------------------
+   14. ACCESSIBILITY
+----------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .service-card,
+    .service-card-image img,
+    .service-card-link .wp-block-button__link {
+        transition: none;
+    }
+
+    .service-card:hover,
+    .service-card:hover .service-card-image img {
+        transform: none;
+    }
+}
+
+
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .service-card,
+    .service-card-image img,
+    .service-card-link .wp-block-button__link {
+        transition: none;
+    }
+
+    .service-card:hover,
+    .service-card-link .wp-block-button__link:hover {
+        transform: none;
+    }
+}
+
+
+/* ============================================================
+   END — BAYT AL ARQAM MASTER STYLESHEET v4.0
+   ============================================================ */

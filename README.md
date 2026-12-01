@@ -72,3 +72,9 @@ Record completed features, pending work, design decisions and known issues.
 Act as a senior WordPress developer and UI/UX engineer.
 
 Inspect first, explain second, implement after approval, and verify every change.
+
+## Services page draft
+
+The local Gutenberg content for page 556 is in [wordpress/pages/services.html](wordpress/pages/services.html). Its complete page-specific component stylesheet is [css/services.css](css/services.css). Use this component alongside the current WordPress Additional CSS. The local master stylesheet differs from production.
+
+[Project status](docs/PROJECT_STATUS.md) records verification, SEO fields and pending WordPress checks. [Pre-redesign backups](backups/services-pre-redesign/) contain the previous Gutenberg source, local master stylesheet and public production Additional CSS.

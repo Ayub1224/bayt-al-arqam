@@ -1,0 +1,213 @@
+--- a/staging-additional.css
++++ b/staging-additional.css
+@@ -551,9 +551,9 @@
+     text-align: center !important;
+ }
+ 
+-/* ICON CIRCLE */
+-
+-.services-section .service-card .service-icon {
++/* ICON CIRCLE — accept the literal dotted class saved by the icon blocks. */
++
++.services-section .service-card :is(.service-icon, [class~=".service-icon"]) {
+     display: flex !important;
+     align-items: center !important;
+     justify-content: center !important;
+@@ -580,7 +580,7 @@
+ 
+ /* Icon graphic */
+ 
+-.services-section .service-card .service-icon svg {
++.services-section .service-card :is(.service-icon, [class~=".service-icon"]) svg {
+     display: block !important;
+ 
+     width: 20px !important;
+@@ -801,60 +801,9 @@
+     margin: 0 !important;
+ }
+ 
+-/* Space between individual cards */
+-
+-.who-we-serve-list > .wp-block-column > .who-we-serve-card:not(:last-child) {
+-    margin-bottom: 18px !important;
+-}
+-
+-
+-/* ----------------------------------------------------------
+-   3. INDIVIDUAL AUDIENCE CARDS
+-   ---------------------------------------------------------- */
+-
+-.who-we-serve-list > .wp-block-column > .who-we-serve-card {
+-    display: grid !important;
+-    grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+-    align-items: center;
+-    column-gap: 28px;
+-
+-    width: 100%;
+-    min-width: 0;
+-    padding: 16px;
+-    box-sizing: border-box;
+-
+-    background-color: #FFFFFF;
+-    border: 1px solid #E2E8F0;
+-    border-radius: 8px;
+-
+-    box-shadow: 0 2px 8px rgba(16, 39, 68, 0.035);
+-
+-    transition:
+-        border-color 0.25s ease,
+-        box-shadow 0.25s ease,
+-        transform 0.25s ease;
+-}
+-
+-/* Subtle hover interaction */
+-
+-.who-we-serve-list > .wp-block-column > .who-we-serve-card:hover {
+-    border-color: rgba(255, 204, 0, 0.7);
+-    box-shadow: 0 8px 22px rgba(16, 39, 68, 0.065);
+-    transform: translateY(-2px);
+-}
+-
+-
+ /* ----------------------------------------------------------
+    4. IMAGE COLUMN
+    ---------------------------------------------------------- */
+-
+-.who-we-serve-card > .who-we-serve-image {
+-    width: 100%;
+-    min-width: 0;
+-    margin: 0 !important;
+-    overflow: hidden;
+-    border-radius: 5px;
+-}
+ 
+ .who-we-serve-image figure,
+ .who-we-serve-img {
+@@ -888,18 +837,6 @@
+ /* ----------------------------------------------------------
+    5. CONTENT COLUMN
+    ---------------------------------------------------------- */
+-
+-.who-we-serve-card > .who-we-serve-content {
+-    display: flex;
+-    flex-direction: column;
+-    justify-content: center;
+-    align-self: stretch;
+-
+-    width: 100%;
+-    min-width: 0;
+-    padding: 12px 20px 12px 0;
+-    box-sizing: border-box;
+-}
+ 
+ /* Optional card numbering */
+ 
+@@ -952,12 +889,6 @@
+         font-size: 32px;
+     }
+ 
+-    .who-we-serve-list > .wp-block-column > .who-we-serve-card {
+-        grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+-        column-gap: 22px;
+-        padding: 14px;
+-    }
+-
+     .who-we-serve-image figure,
+     .who-we-serve-img,
+     .who-we-serve-image img,
+@@ -969,9 +900,6 @@
+         font-size: 21px;
+     }
+ 
+-    .who-we-serve-card > .who-we-serve-content {
+-        padding-right: 10px;
+-    }
+ }
+ 
+ 
+@@ -1005,13 +933,6 @@
+     .who-we-serve-intro {
+         font-size: 14px;
+         line-height: 1.75;
+-    }
+-
+-    .who-we-serve-list > .wp-block-column > .who-we-serve-card {
+-        grid-template-columns: minmax(0, 1fr);
+-        gap: 0;
+-        padding: 12px;
+-        margin-bottom: 16px !important;
+     }
+ 
+     .who-we-serve-image figure,
+@@ -1024,10 +945,6 @@
+ 
+ 
+ 
+-    .who-we-serve-card > .who-we-serve-content {
+-        padding: 17px 5px 5px;
+-    }
+-
+     .who-we-serve-card-title {
+         margin-bottom: 8px;
+         font-size: 20px;
+@@ -1039,13 +956,10 @@
+         line-height: 1.7;
+     }
+ 
+-    .who-we-serve-list > .wp-block-column > .who-we-serve-card:hover {
+-        transform: none;
+-    }
+-}
+-
+-
+-/* Premium inner card wrapper */
++}
++
++
++/* Each inner Columns block is an audience row within the single outer Column. */
+ 
+ .who-we-serve-card-inner {
+     display: grid !important;
+@@ -1852,10 +1766,6 @@
+         font-size: 25px;
+     }
+ 
+-    .who-we-serve-list > .wp-block-column > .who-we-serve-card {
+-        padding: 10px;
+-    }
+-
+     .who-we-serve-image figure,
+     .who-we-serve-img,
+     .who-we-serve-image img,
+@@ -1863,9 +1773,6 @@
+         height: 170px;
+     }
+ 
+-    .who-we-serve-card > .who-we-serve-content {
+-        padding-top: 15px;
+-    }
+ }
+ 
+ 
+@@ -2405,7 +2312,7 @@
+         line-height: 1.6;
+     }
+ 
+-    .services-section .service-icon {
++    .services-section :is(.service-icon, [class~=".service-icon"]) {
+         width: 42px;
+         height: 42px;
+ 
+@@ -2858,12 +2765,6 @@
+     .who-we-serve-intro {
+         font-size: 13px;
+         line-height: 1.75;
+-    }
+-
+-    .who-we-serve-list > .wp-block-column > .who-we-serve-card {
+-        display: block !important;
+-        padding: 8px !important;
+-        margin-bottom: 14px !important;
+     }
+ 
+     .who-we-serve-card-inner {
