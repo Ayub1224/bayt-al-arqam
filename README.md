@@ -75,6 +75,10 @@ Inspect first, explain second, implement after approval, and verify every change
 
 ## Services page draft
 
-The local Gutenberg content for page 556 is in [wordpress/pages/services.html](wordpress/pages/services.html). Its complete page-specific component stylesheet is [css/services.css](css/services.css). Use this component alongside the current WordPress Additional CSS. The local master stylesheet differs from production.
+Page 556 uses [Gutenberg content](wordpress/pages/services.html) and one [Services stylesheet](css/services.css). The [conditional enqueue](wordpress/theme-integration/services-styles.php) loads the file on the Services frontend and its WordPress preview.
 
-[Project status](docs/PROJECT_STATUS.md) records verification, SEO fields and pending WordPress checks. [Pre-redesign backups](backups/services-pre-redesign/) contain the previous Gutenberg source, local master stylesheet and public production Additional CSS.
+For an approved Sydney child-theme integration, place the CSS at `css/services.css` and the PHP include at `services-styles.php` in that child theme. Add `require_once __DIR__ . '/services-styles.php';` to its existing `functions.php`. Production currently serves Sydney parent-theme assets. Confirm the site's customization entry point in staging before applying these files. A child-theme activation needs separate approval and a check that Sydney’s menus, Customizer settings and theme-specific Additional CSS carry over.
+
+WordPress continues to render the existing Additional CSS through `#wp-custom-css`. Keep the Services file external and out of the Customizer. Opening the Gutenberg source as a local HTML file bypasses WordPress and its styles.
+
+[Project status](docs/PROJECT_STATUS.md) records verification, SEO fields and pending WordPress decisions. [Pre-redesign backups](backups/services-pre-redesign/) contain the previous page source and local and production CSS snapshots.
