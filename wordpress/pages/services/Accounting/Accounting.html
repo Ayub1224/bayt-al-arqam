@@ -1,0 +1,265 @@
+<style>
+.baa-accounting-page .baa-report-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(300px, .95fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 64px);
+  margin: clamp(38px, 5vw, 64px) 0 28px;
+  padding: clamp(22px, 3vw, 36px);
+  background: #f5f7fa;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.baa-accounting-page .baa-report-feature__media {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #e8edf3;
+  aspect-ratio: 3 / 2;
+}
+.baa-accounting-page .baa-report-feature__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.baa-accounting-page .baa-report-feature__content h3 {
+  margin: 8px 0 14px;
+  color: #102744;
+  font-size: clamp(25px, 2.5vw, 36px);
+  line-height: 1.2;
+}
+.baa-accounting-page .baa-report-feature__content > p:not(.baa-kicker) {
+  color: #64748b;
+  line-height: 1.75;
+}
+.baa-accounting-page .baa-report-feature__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 22px;
+  margin-top: 24px;
+}
+.baa-accounting-page .baa-report-feature__text-link {
+  color: #102744;
+  font-weight: 600;
+  text-decoration: none;
+}
+.baa-accounting-page .baa-report-feature__text-link:hover {
+  color: #b98220;
+}
+@media (max-width: 760px) {
+  .baa-accounting-page .baa-report-feature {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 18px;
+  }
+  .baa-accounting-page .baa-report-feature__actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+</style>
+
+<!-- BAYT AL ARQAM | ACCOUNTING & BOOKKEEPING SERVICE PAGE | Focus keyword: accounting services Dubai -->
+<div class="baa-accounting-page">
+  <!-- HERO -->
+  <section class="baa-hero" aria-labelledby="baa-accounting-title">
+    <div class="baa-container baa-hero__grid">
+      <div class="baa-hero__content">
+        <p class="baa-eyebrow">ACCOUNTING SERVICES DUBAI <span aria-hidden="true">·</span> BOOKKEEPING &amp; REPORTING</p>
+        <h1 id="baa-accounting-title">Accounting &amp; Bookkeeping Services<br><span>for Dubai Businesses</span></h1>
+        <p class="baa-hero__intro">Know your numbers. Move your business forward. Bayt Al Arqam provides Zoho Books setup, monthly bookkeeping and bank reconciliation, clear financial reports and VAT return support for free-zone companies, mainland SMEs, freelancers and startups in Dubai and across the UAE.</p>
+        <div class="baa-actions">
+          <a class="baa-btn baa-btn--gold" href="/accounting-enquiry/">Request an accounting quote <span aria-hidden="true">↗</span></a>
+          <a class="baa-link-light" href="#baa-packages">View monthly packages <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="baa-hero__note"><span class="baa-status-dot" aria-hidden="true"></span>Packages from AED 600 / month, excluding VAT · Month-to-month support</p>
+      </div>
+      <div class="baa-hero-visual" aria-hidden="true">
+        <div class="baa-orbit"></div>
+        <div class="baa-report-card">
+          <div class="baa-report-card__top"><span>MONTHLY FINANCIAL SNAPSHOT</span><span class="baa-report-mark">BAA</span></div>
+          <p class="baa-report-card__title">Your business, in clearer numbers</p>
+          <div class="baa-report-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="baa-report-card__bottom"><span>BOOKKEEPING</span><span>RECONCILIATION</span><span>REPORTING</span></div>
+        </div>
+        <div class="baa-float-note"><span class="baa-float-note__icon">✓</span><span><strong>Records in order</strong><small>Month by month</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUR SERVICES -->
+  <section class="baa-section baa-intro-section" id="baa-services">
+    <div class="baa-container">
+      <p class="baa-kicker">OUR ACCOUNTING SERVICES</p>
+      <div class="baa-section-heading baa-section-heading--split">
+        <h2>Four services. One consistent<br><em>accounting routine.</em></h2>
+        <p>When you record invoices, expenses and bank activity consistently, you gain a clearer view of how your business performs. For this reason, our accounting services in Dubai follow an agreed process, from your Zoho Books setup to your monthly reports and VAT returns.</p>
+      </div>
+      <div class="baa-addon-grid">
+        <article class="baa-addon-card"><span>01</span><h3>Zoho Books setup</h3><p class="baa-addon-price"><strong>From AED 750</strong> one-time</p><p>We set up and configure your Zoho Books account with your chart of accounts, bank connections, opening balances and VAT settings, so your books start clean. Your business owns the account.</p><a class="baa-addon-link" href="#baa-addons">See setup details <span aria-hidden="true">→</span></a></article>
+        <article class="baa-addon-card"><span>02</span><h3>Bookkeeping &amp; bank reconciliation</h3><p class="baa-addon-price"><strong>From AED 600</strong> / month</p><p>We record your income and expenses, categorise transactions and reconcile one agreed bank account each month, so your records match your bank activity.</p><a class="baa-addon-link" href="#baa-packages">Compare monthly packages <span aria-hidden="true">→</span></a></article>
+        <article class="baa-addon-card"><span>03</span><h3>Financial statements &amp; reports</h3><p class="baa-addon-price"><strong>Monthly reports included</strong> · annual reports quoted</p><p>Every monthly package includes a Profit &amp; Loss statement and Balance Sheet. We quote annual financial statements and extra reports separately, based on your needs.</p><a class="baa-addon-link" href="#baa-addons">See reporting options <span aria-hidden="true">→</span></a></article>
+        <article class="baa-addon-card"><span>04</span><h3>VAT returns &amp; filing</h3><p class="baa-addon-price"><strong>From AED 800</strong> / quarter</p><p>We prepare your VAT return from your Zoho Books records and support submission through the FTA's EmaraTax portal. Because the return uses the same books, it is faster to prepare and easier to check.</p><a class="baa-addon-link" href="#baa-addons">See VAT support <span aria-hidden="true">→</span></a></article>
+      </div>
+
+      <!-- MONTHLY REPORTING FEATURE -->
+      <div class="baa-report-feature">
+        <div class="baa-report-feature__media">
+          <img src="https://baytalarqam.com/wp-content/uploads/2026/12/Dubai-Financial-Dashboard-Office-Scene.png" alt="Professional bookkeeping workspace with monthly financial reports and accounting dashboard" width="1200" height="800" loading="lazy" decoding="async">
+        </div>
+        <div class="baa-report-feature__content">
+          <p class="baa-kicker">YOUR NUMBERS, MADE CLEAR</p>
+          <h3>See the story behind your numbers.</h3>
+          <p>Good bookkeeping should do more than keep records organised. Your monthly Profit &amp; Loss statement and Balance Sheet help you review income, expenses and your business's financial position.</p>
+          <p>We prepare the reports included in your agreed package using the records and information you provide.</p>
+          <div class="baa-report-feature__actions">
+            <a class="baa-btn baa-btn--gold" href="/accounting-enquiry/">Request an accounting quote <span aria-hidden="true">↗</span></a>
+            <a class="baa-report-feature__text-link" href="#baa-packages">Compare monthly packages <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+
+      <p class="baa-related-links">Looking for broader business support? You can also explore our <a href="/services/">business services</a>, or read our guide to <a href="/bookkeeping-for-small-businesses-dubai/">bookkeeping for small businesses in Dubai</a>.</p>
+    </div>
+  </section>
+
+  <!-- WHO WE HELP -->
+  <section class="baa-section baa-process-section" id="baa-who-we-help">
+    <div class="baa-container">
+      <p class="baa-kicker">WHO WE WORK WITH</p>
+      <div class="baa-section-heading baa-section-heading--split"><h2>Accounting support for every<br><em>stage of business.</em></h2><p>Whether you operate from a free zone, run a mainland company or work for yourself, you need organised records and clear reports. We scope each engagement to your structure and transaction volume.</p></div>
+      <div class="baa-process-grid">
+        <article class="baa-process-card"><span>01</span><h3>Free-zone companies</h3><p>We keep your books organised and your reports ready for your auditor or free-zone requirements. We do not provide the audit itself.</p></article>
+        <article class="baa-process-card"><span>02</span><h3>Mainland SMEs</h3><p>Consistent monthly books, bank reconciliation and VAT-ready records for growing businesses with regular transactions.</p></article>
+        <article class="baa-process-card"><span>03</span><h3>Freelancers &amp; consultants</h3><p>A simple, low-volume package that keeps income and expenses tidy, so you always know where you stand.</p></article>
+        <article class="baa-process-card"><span>04</span><h3>Startups &amp; new companies</h3><p>Start with a clean Zoho Books setup from day one, then build a monthly routine that grows with your business.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MONTHLY PACKAGES -->
+  <section class="baa-section baa-packages-section" id="baa-packages">
+    <div class="baa-container">
+      <p class="baa-kicker">MONTHLY ACCOUNTING SUPPORT</p>
+      <div class="baa-section-heading baa-section-heading--split">
+        <h2>Monthly bookkeeping packages<br><em>that fit the way you operate.</em></h2>
+        <p>We structure our monthly bookkeeping packages for small businesses in Dubai and across the UAE around transaction volume. Choose a starting point below. Then we confirm your final fee after we review your records, reporting needs and agreed scope.</p>
+      </div>
+      <div class="baa-package-grid">
+        <article class="baa-package-card">
+          <div class="baa-package-top"><span class="baa-package-index">01 / ESSENTIAL</span><span class="baa-package-tag">Freelancers &amp; startups</span></div>
+          <h3>Essential</h3><p class="baa-volume">Up to <strong>50</strong> transactions / month</p>
+          <p class="baa-price"><small>From</small><strong>AED 600</strong><small>/ month · excl. VAT</small></p>
+          <p class="baa-package-description">This package gives you a consistent bookkeeping foundation and, in addition, essential monthly financial statements.</p>
+          <a class="baa-package-link" href="/accounting-enquiry/?package=essential">Request a quote <span aria-hidden="true">↗</span></a>
+          <h4>Included in your package</h4>
+          <ul><li>Monthly bookkeeping in Zoho Books</li><li>Income and expense categorisation</li><li>Reconciliation of one bank account</li><li>Monthly Profit &amp; Loss statement</li><li>Monthly Balance Sheet</li><li>Organised accounting records</li><li>Routine email support</li></ul>
+        </article>
+        <article class="baa-package-card baa-package-card--featured">
+          <span class="baa-package-ribbon">A popular starting point</span>
+          <div class="baa-package-top"><span class="baa-package-index">02 / BUSINESS</span><span class="baa-package-tag">Growing businesses</span></div>
+          <h3>Business</h3><p class="baa-volume"><strong>51–100</strong> transactions / month</p>
+          <p class="baa-price"><small>From</small><strong>AED 1,100</strong><small>/ month · excl. VAT</small></p>
+          <p class="baa-package-description">It adds more visibility into customer and supplier balances, and it also brings regular bookkeeping oversight.</p>
+          <a class="baa-package-link" href="/accounting-enquiry/?package=business">Request a quote <span aria-hidden="true">↗</span></a>
+          <h4>Everything in Essential, plus</h4>
+          <ul><li>Customer and supplier balance summaries</li><li>Accounts receivable and payable overview</li><li>Monthly financial performance summary</li><li>Monthly bookkeeping review</li><li>Routine email and WhatsApp support</li></ul>
+        </article>
+        <article class="baa-package-card">
+          <div class="baa-package-top"><span class="baa-package-index">03 / GROWTH</span><span class="baa-package-tag">Established SMEs</span></div>
+          <h3>Growth</h3><p class="baa-volume"><strong>101–200</strong> transactions / month</p>
+          <p class="baa-price"><small>From</small><strong>AED 1,800</strong><small>/ month · excl. VAT</small></p>
+          <p class="baa-package-description">This package expands your reporting, so you get a more structured review of outstanding balances.</p>
+          <a class="baa-package-link" href="/accounting-enquiry/?package=growth">Request a quote <span aria-hidden="true">↗</span></a>
+          <h4>Everything in Business, plus</h4>
+          <ul><li>Expanded monthly financial reporting</li><li>Review of outstanding receivables and payables</li><li>Agreed monthly financial review</li><li>Priority routine support</li></ul>
+        </article>
+      </div>
+      <div class="baa-custom-package">
+        <div><p class="baa-kicker">MORE COMPLEX REQUIREMENTS?</p><h3>Need a tailored accounting arrangement?</h3><p>If your business has more than 200 monthly transactions, multiple entities, additional bank accounts or multi-currency requirements, contact us. We will then assess the work and prepare a tailored quotation.</p></div>
+        <a class="baa-btn baa-btn--light" href="/accounting-enquiry/?package=custom">Discuss a custom package <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="baa-footnote">Prices shown are starting fees per month and exclude 5% VAT. We use transaction limits to scope the service. However, we confirm the final fee in your quotation after we review transaction complexity, the condition of your records and any additional requirements.</p>
+    </div>
+  </section>
+
+  <!-- SOFTWARE -->
+  <section class="baa-section baa-software-section">
+    <div class="baa-container baa-software-grid">
+      <div class="baa-software-copy"><p class="baa-kicker">ACCOUNTING SOFTWARE</p><h2>Your bookkeeping, organised in<br><em>Zoho Books.</em></h2><p>We use Zoho Books for the agreed monthly bookkeeping and reporting work. Your business owns its Zoho Books account and pays the software subscription directly, so you stay in control of your account. We receive only the access required to deliver the services in your agreed package.</p><ul class="baa-check-list"><li>We set up your account from AED 750 (one-time), or work with your existing Zoho Books account</li><li>We base monthly bookkeeping on the agreed scope</li><li>We include one bank account in the standard packages</li></ul></div>
+      <div class="baa-software-panel"><div class="baa-software-brand">ZOHO <span>BOOKS</span></div><div class="baa-panel-rule"></div><div class="baa-software-row"><span>01</span><strong>Record</strong><small>Income &amp; expenses</small></div><div class="baa-software-row"><span>02</span><strong>Reconcile</strong><small>Bank activity</small></div><div class="baa-software-row"><span>03</span><strong>Report</strong><small>Monthly statements</small></div><p class="baa-panel-caption">A consistent monthly accounting routine</p></div>
+    </div>
+  </section>
+
+  <!-- SERVICES PRICED SEPARATELY -->
+  <section class="baa-section baa-addons-section" id="baa-addons">
+    <div class="baa-container">
+      <p class="baa-kicker">ADDITIONAL SUPPORT</p>
+      <div class="baa-section-heading baa-section-heading--split"><h2>Services priced separately<br><em>from your monthly package.</em></h2><p>Some services sit outside routine monthly bookkeeping. We price them separately, so you only pay for what you need. After we understand your business, we confirm the scope, responsibilities and final fee.</p></div>
+      <div class="baa-addon-grid">
+        <article class="baa-addon-card"><span>01</span><h3>Zoho Books setup &amp; migration</h3><p class="baa-addon-price"><strong>From AED 750</strong> one-time</p><p>Initial configuration, chart of accounts, bank connections, opening balances and onboarding. We price data migration from other software after we review your files.</p></article>
+        <article class="baa-addon-card"><span>02</span><h3>VAT return preparation &amp; filing</h3><p class="baa-addon-price"><strong>From AED 800</strong> / quarter, for bookkeeping clients</p><p>We prepare your VAT return from your Zoho Books records and support submission through the FTA's EmaraTax portal. We confirm eligibility, filing frequency and responsibilities before we start.</p></article>
+        <article class="baa-addon-card"><span>03</span><h3>Annual financial statements &amp; reports</h3><p class="baa-addon-price"><strong>Quoted</strong> to your requirements</p><p>Year-end financial statements and additional reports for your bank, investors, auditor or free-zone authority, prepared from the records in your books.</p></article>
+        <article class="baa-addon-card"><span>04</span><h3>Historical bookkeeping &amp; other requirements</h3><p class="baa-addon-price"><strong>Quoted</strong> after assessment</p><p>Because catch-up work, prior-period clean-up and incomplete records vary from file to file, each one needs a separate assessment. We also quote extra bank accounts, payroll, custom reporting and multi-entity work separately.</p></article>
+      </div>
+      <p class="baa-disclaimer">These bookkeeping packages do not include audit and assurance, legal advice or tax advisory. Prices exclude 5% VAT. We undertake VAT filing and other FTA-facing work only under the appropriate registration and delivery arrangements.</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="baa-section baa-process-section">
+    <div class="baa-container">
+      <p class="baa-kicker">A SIMPLE MONTHLY ROUTINE</p>
+      <div class="baa-section-heading baa-section-heading--split"><h2>A consistent monthly accounting process.<br><em>Clear expectations. Consistent delivery.</em></h2><p>First, we agree the scope and reporting rhythm. After that, we follow a repeatable process each month.</p></div>
+      <div class="baa-process-grid">
+        <article class="baa-process-card"><span>01</span><h3>Understand</h3><p>First, we review your transaction volume, current records, software and reporting needs.</p></article>
+        <article class="baa-process-card"><span>02</span><h3>Set up</h3><p>Next, we set up or review your Zoho Books account and agree the package, access and monthly document cut-off.</p></article>
+        <article class="baa-process-card"><span>03</span><h3>Maintain</h3><p>Then, we process the agreed records, categorise activity and reconcile the included bank account.</p></article>
+        <article class="baa-process-card"><span>04</span><h3>Report</h3><p>Finally, we provide the agreed monthly statements once we receive the required records.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="baa-section baa-faq-section">
+    <div class="baa-container baa-faq-grid">
+      <div class="baa-faq-heading"><p class="baa-kicker">ACCOUNTING &amp; BOOKKEEPING FAQs</p><h2>Accounting &amp; bookkeeping FAQs:<br><em>before we get started.</em></h2><p>Find answers to common questions about pricing, monthly bookkeeping, VAT support and accounting services for businesses in Dubai and across the UAE.</p></div>
+      <div class="baa-faq-list">
+
+        <h3 class="baa-faq-group-title">What our monthly service covers</h3>
+        <details><summary>What does your monthly bookkeeping service include?</summary><p>Depending on the package, our monthly bookkeeping service includes recording business transactions in Zoho Books, income and expense categorisation, reconciliation of one agreed bank account, organised accounting records, a monthly Profit &amp; Loss statement and a Balance Sheet. In addition, the Business and Growth packages add customer and supplier balance summaries, expanded reporting and agreed review support. We confirm the final scope in your quotation.</p></details>
+        <details><summary>Which businesses do you work with?</summary><p>We work with free-zone companies, mainland SMEs, freelancers, consultants and startups. Because every business has a different structure and volume, we match you to a package based on your transactions and reporting needs.</p></details>
+        <details><summary>Do you work with free-zone companies?</summary><p>Yes. Free-zone companies can still have FTA and reporting obligations, so we keep your books organised and your reports ready for your auditor or adviser. However, our packages do not include the audit itself.</p></details>
+        <details><summary>Do you provide accounting and bookkeeping services in Dubai and across the UAE?</summary><p>Yes. We provide accounting and bookkeeping services for small and growing businesses in Dubai and across the UAE. Because every business is different, please contact us with your business location and requirements, so we can confirm that the scope suits you.</p></details>
+        <details><summary>Can I request a custom bookkeeping package?</summary><p>Yes. If your business has more than 200 monthly transactions, additional bank accounts, multiple entities or other requirements, you can request an assessment. After that, we prepare a tailored quotation.</p></details>
+
+        <h3 class="baa-faq-group-title">Cost, contracts and software for accounting services Dubai</h3>
+        <details><summary>How much do bookkeeping services cost in Dubai?</summary><p>Our monthly bookkeeping packages start from AED 600 for up to 50 transactions (Essential), AED 1,100 for 51–100 transactions (Business) and AED 1,800 for 101–200 transactions (Growth). All prices exclude 5% VAT. We confirm the final fee in your quotation after we review your transaction volume, record condition and any additional requirements.</p></details>
+        <details><summary>Are there long-term contracts?</summary><p>No. We provide the service month to month, with no fixed long-term commitment. However, the engagement agreement sets out the notice period and other terms.</p></details>
+        <details><summary>Is Zoho Books included in the monthly fee?</summary><p>No. Your business owns and pays for its Zoho Books subscription directly. We offer Zoho Books setup from AED 750 as a one-time service, and we price any data migration separately.</p></details>
+        <details><summary>Is VAT return filing included?</summary><p>No. The monthly bookkeeping packages do not include VAT return preparation and filing. We offer them as a separate service from AED 800 per quarter for bookkeeping clients, subject to eligibility and the agreed scope.</p></details>
+        <details><summary>Do I need to register for VAT?</summary><p>VAT registration is mandatory when your taxable supplies and imports exceed AED 375,000 in a 12-month period. It is voluntary above AED 187,500. Contact us if you are unsure where your business stands, and we can discuss your situation. Please also check the FTA's current guidance.</p></details>
+
+        <h3 class="baa-faq-group-title">Reports and changes</h3>
+        <details><summary>When will I receive my monthly reports?</summary><p>We deliver monthly financial reports on the schedule we agree at onboarding. However, timely delivery depends on receiving complete invoices, bills, bank records and other supporting documents by the agreed monthly cut-off date.</p></details>
+        <details><summary>What if my transaction volume changes?</summary><p>If your transaction volume consistently exceeds the agreed limit, we review the package. Then we discuss any change to the fee or scope with you and agree it before it takes effect.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA — full-width section with a centred card -->
+  <section class="baa-final-cta-section" aria-labelledby="baa-final-cta-title">
+    <div class="baa-final-cta">
+      <div class="baa-container baa-final-cta__inner">
+        <p class="baa-kicker">LET’S TALK ABOUT YOUR BOOKKEEPING</p>
+        <h2 id="baa-final-cta-title">Make your numbers<br><em>easier to work with.</em></h2>
+        <p>Tell us about your business, location and approximate monthly transaction volume. Then we will review your requirements and discuss a suitable monthly bookkeeping and accounting arrangement. If you are comparing accounting providers in Dubai, a quote request is a simple first step.</p>
+        <a class="baa-btn baa-btn--gold" href="/accounting-enquiry/">Request your accounting quote <span aria-hidden="true">↗</span></a>
+        <small>Packages from AED 600 / month, excluding VAT · Month-to-month support</small>
+      </div>
+    </div>
+  </section>
+</div>

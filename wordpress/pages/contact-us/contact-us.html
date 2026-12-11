@@ -1,0 +1,431 @@
+<style>
+/* =========================================
+   BAYT AL ARQAM — CONTACT HERO
+   Homepage-inspired semi-circle motif
+========================================= */
+
+.baa-contact-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  /* Full browser width */
+  width: 100vw !important;
+  max-width: 100vw !important;
+
+  position: relative;
+  left: 50%;
+
+  margin-left: -50vw !important;
+  margin-right: -50vw !important;
+
+  min-height: 370px;
+  display: flex;
+  align-items: center;
+
+  padding: 76px 24px 82px;
+  box-sizing: border-box;
+
+  color: #ffffff;
+  background:
+    radial-gradient(
+      ellipse at 88% 8%,
+      rgba(65, 111, 153, .42) 0%,
+      transparent 38%
+    ),
+    linear-gradient(
+      120deg,
+      #091b30 0%,
+      #102744 48%,
+      #21476d 100%
+    );
+}
+/* Large semi-circle rings */
+.baa-contact-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+
+  width: 760px;
+  height: 760px;
+
+  right: -145px;
+  top: -410px;
+
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 34px rgba(255,255,255,.025),
+    0 0 0 68px rgba(255,255,255,.035),
+    0 0 0 108px rgba(255,255,255,.025);
+}
+
+/* Soft circular highlight */
+.baa-contact-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+
+  width: 460px;
+  height: 460px;
+
+  right: 8%;
+  bottom: -370px;
+
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 28px rgba(255,255,255,.025),
+    0 0 0 58px rgba(255,255,255,.025);
+}
+
+.baa-contact-hero-inner {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.baa-contact-hero-content {
+  max-width: 760px;
+}
+
+.baa-contact-hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin: 0 0 20px;
+
+  color: var(--baa-yellow);
+  font-family: Manrope, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+
+.baa-contact-hero-eyebrow::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+
+  border-radius: 50%;
+  background: var(--baa-yellow);
+  box-shadow: 0 0 0 5px rgba(245,196,0,.12);
+}
+
+.baa-contact-hero h1 {
+  max-width: 740px;
+  margin: 0 0 18px;
+
+  color: #ffffff;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(36px, 4.2vw, 54px);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -.04em;
+}
+
+.baa-contact-hero h1 span {
+  color: var(--baa-yellow);
+}
+
+.baa-contact-hero-description {
+  max-width: 650px;
+  margin: 0;
+
+  color: rgba(255,255,255,.78);
+  font-family: Inter, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+.baa-contact-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 13px;
+  margin-top: 28px;
+}
+
+.baa-contact-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 48px;
+  padding: 0 23px;
+
+  border: 1px solid var(--baa-yellow);
+  border-radius: 6px;
+
+  color: var(--baa-navy);
+  background: var(--baa-yellow);
+
+  font-family: Manrope, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition:
+    transform .2s ease,
+    background .2s ease,
+    box-shadow .2s ease;
+}
+
+.baa-contact-hero-button:hover {
+  transform: translateY(-2px);
+  color: var(--baa-navy);
+  background: #ffda39;
+  box-shadow: 0 10px 24px rgba(245,196,0,.18);
+}
+
+.baa-contact-hero-button.secondary {
+  color: #ffffff;
+  background: transparent;
+  border-color: rgba(255,255,255,.36);
+}
+
+.baa-contact-hero-button.secondary:hover {
+  color: #ffffff;
+  background: rgba(255,255,255,.09);
+  border-color: rgba(255,255,255,.7);
+}
+
+.baa-contact-hero-footnote {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin: 23px 0 0;
+
+  color: rgba(255,255,255,.72);
+  font-family: Inter, sans-serif;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.baa-contact-hero-footnote::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+
+  border-radius: 50%;
+  background: #72c69a;
+  box-shadow: 0 0 0 5px rgba(114,198,154,.12);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .baa-contact-hero {
+    min-height: 350px;
+    padding: 65px 32px;
+  }
+
+  .baa-contact-hero::before {
+    right: -300px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .baa-contact-hero {
+    min-height: auto;
+    padding: 65px 22px 58px;
+  }
+
+  .baa-contact-hero::before {
+    width: 540px;
+    height: 540px;
+    right: -350px;
+    top: -260px;
+  }
+
+  .baa-contact-hero::after {
+    right: -250px;
+    bottom: -390px;
+  }
+
+  .baa-contact-hero h1 {
+    font-size: clamp(34px, 9vw, 42px);
+    line-height: 1.13;
+  }
+
+  .baa-contact-hero-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .baa-contact-hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .baa-contact-hero-button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .baa-contact-hero-button {
+    transition: none;
+  }
+}
+</style>
+
+<style id="baa-contact-hero-animation">
+/* CONTACT HERO — animated business support ecosystem */
+body.page-id-553 .baa-contact-hero{overflow:hidden!important}
+body.page-id-553 .baa-contact-hero-inner{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.02fr) minmax(330px,.98fr)!important;
+  align-items:center!important;
+  column-gap:clamp(28px,5vw,72px)!important;
+  max-width:1140px!important;
+}
+body.page-id-553 .baa-contact-hero-content{position:relative!important;z-index:3!important;max-width:620px!important;min-width:0!important}
+body.page-id-553 .baa-contact-hero-visual{
+  position:relative!important;z-index:2!important;
+  width:100%!important;max-width:510px!important;height:350px!important;
+  margin:0 auto!important;isolation:isolate!important;
+}
+body.page-id-553 .baa-contact-hero-visual .contact-visual-glow{
+  position:absolute!important;inset:8% 10%!important;border-radius:50%!important;
+  background:radial-gradient(ellipse,rgba(215,170,53,.2),rgba(104,151,190,.15) 42%,transparent 72%)!important;
+  filter:blur(18px)!important;animation:baaContactHeroGlow 8s ease-in-out infinite!important;
+}
+body.page-id-553 .baa-contact-hero-visual .contact-visual-orbit{
+  position:absolute!important;left:50%!important;top:47%!important;
+  border:1px solid rgba(255,255,255,.15)!important;border-radius:50%!important;
+  transform:translate(-50%,-50%) rotate(-22deg)!important;
+}
+body.page-id-553 .baa-contact-hero-visual .orbit-a{width:310px!important;height:210px!important;animation:baaContactOrbitA 22s linear infinite!important}
+body.page-id-553 .baa-contact-hero-visual .orbit-b{width:420px!important;height:285px!important;border-style:dashed!important;border-color:rgba(215,170,53,.28)!important;animation:baaContactOrbitB 30s linear infinite!important}
+body.page-id-553 .baa-contact-hero-visual .contact-hub{
+  position:absolute!important;left:50%!important;top:47%!important;z-index:2!important;
+  width:142px!important;height:142px!important;border-radius:50%!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:7px!important;
+  transform:translate(-50%,-50%)!important;
+  border:1px solid rgba(239,207,126,.72)!important;
+  background:radial-gradient(circle at 35% 25%,#315779,#102744 72%)!important;
+  box-shadow:0 0 0 12px rgba(215,170,53,.06),0 0 0 28px rgba(255,255,255,.035),0 20px 50px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.22)!important;
+  animation:baaContactHubPulse 5.5s ease-in-out infinite!important;
+}
+body.page-id-553 .baa-contact-hero-visual .hub-mark{color:#f1d17b!important;font:800 38px/1 Manrope,Inter,sans-serif!important;letter-spacing:-.09em!important}
+body.page-id-553 .baa-contact-hero-visual .hub-name{color:#fff!important;font:800 8px/1 Inter,sans-serif!important;letter-spacing:.13em!important}
+body.page-id-553 .baa-contact-hero-visual .hub-caption{color:#c4d3e2!important;font:600 6px/1 Inter,sans-serif!important;letter-spacing:.18em!important}
+body.page-id-553 .baa-contact-hero-visual .contact-service-card{
+  position:absolute!important;z-index:4!important;display:flex!important;align-items:center!important;gap:11px!important;
+  min-width:190px!important;padding:13px 15px!important;border-radius:11px!important;
+  border:1px solid rgba(255,255,255,.22)!important;
+  background:linear-gradient(125deg,rgba(255,255,255,.17),rgba(255,255,255,.07))!important;
+  box-shadow:0 15px 34px rgba(0,0,0,.19),inset 0 1px rgba(255,255,255,.12)!important;
+  backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;
+  animation:baaContactCardFloat 6s ease-in-out infinite!important;
+}
+body.page-id-553 .baa-contact-hero-visual .service-symbol{
+  display:grid!important;place-items:center!important;flex:none!important;width:34px!important;height:34px!important;
+  border-radius:9px!important;background:rgba(215,170,53,.16)!important;border:1px solid rgba(215,170,53,.42)!important;
+  color:#f3d27a!important;font:700 17px/1 Inter,sans-serif!important;
+}
+body.page-id-553 .baa-contact-hero-visual .contact-service-card strong{display:block!important;color:#fff!important;font:750 11px/1.2 Manrope,Inter,sans-serif!important}
+body.page-id-553 .baa-contact-hero-visual .contact-service-card small{display:block!important;margin-top:4px!important;color:rgba(255,255,255,.72)!important;font:400 8px/1.3 Inter,sans-serif!important}
+body.page-id-553 .baa-contact-hero-visual .service-accounting{top:9%!important;left:0!important}
+body.page-id-553 .baa-contact-hero-visual .service-growth{top:39%!important;right:-2%!important;animation-delay:-2s!important}
+body.page-id-553 .baa-contact-hero-visual .service-docs{bottom:9%!important;left:5%!important;animation-delay:-3.5s!important}
+body.page-id-553 .baa-contact-hero-visual .contact-visual-caption{
+  position:absolute!important;bottom:0!important;right:0!important;color:rgba(255,255,255,.65)!important;
+  font:700 7px/1.4 Inter,sans-serif!important;letter-spacing:.15em!important;text-align:right!important;
+}
+body.page-id-553 .baa-contact-hero-visual .contact-visual-caption i{
+  display:inline-block!important;width:6px!important;height:6px!important;margin:0 7px 1px 0!important;border-radius:50%!important;
+  background:#77c99a!important;box-shadow:0 0 0 5px rgba(119,201,154,.12)!important;
+}
+@keyframes baaContactHeroGlow{0%,100%{opacity:.65;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes baaContactOrbitA{to{transform:translate(-50%,-50%) rotate(338deg)}}
+@keyframes baaContactOrbitB{to{transform:translate(-50%,-50%) rotate(338deg)}}
+@keyframes baaContactHubPulse{0%,100%{box-shadow:0 0 0 12px rgba(215,170,53,.06),0 0 0 28px rgba(255,255,255,.035),0 20px 50px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.22)}50%{box-shadow:0 0 0 17px rgba(215,170,53,.1),0 0 0 36px rgba(255,255,255,.045),0 24px 56px rgba(0,0,0,.27),inset 0 1px rgba(255,255,255,.22)}}
+@keyframes baaContactCardFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@media(max-width:900px){
+ body.page-id-553 .baa-contact-hero-inner{grid-template-columns:minmax(0,1fr)!important;row-gap:30px!important}
+ body.page-id-553 .baa-contact-hero-content{max-width:700px!important}
+ body.page-id-553 .baa-contact-hero-visual{height:310px!important;max-width:500px!important}
+}
+@media(max-width:600px){
+ body.page-id-553 .baa-contact-hero-visual{display:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-553 .baa-contact-hero-visual *{animation:none!important}
+}
+</style>
+<section class="baa-contact-hero">
+  <div class="baa-contact-hero-inner">
+    <div class="baa-contact-hero-content">
+
+      <p class="baa-contact-hero-eyebrow">
+        CONTACT BAYT AL ARQAM · UAE
+      </p>
+
+      <h1>
+        Let's make your next
+        business move <span>clearer.</span>
+      </h1>
+
+      <p class="baa-contact-hero-description">
+        Tell us where your business needs support.
+        From accounting and digital growth to business
+        documentation, let's explore the right next step
+        together.
+      </p>
+
+      <div class="baa-contact-hero-actions">
+        <a class="baa-contact-hero-button" href="#wpforms-1607">
+          Start your enquiry <span aria-hidden="true">→</span>
+        </a>
+
+        <a class="baa-contact-hero-button secondary" href="mailto:info@baytalarqam.com">
+          Email our team
+        </a>
+      </div>
+
+      <p class="baa-contact-hero-footnote">
+        Practical business support for companies in Dubai
+        and across the UAE.
+      </p>
+
+    </div>
+<div class="baa-contact-hero-visual" aria-hidden="true">
+  <div class="contact-visual-orbit orbit-a"></div>
+  <div class="contact-visual-orbit orbit-b"></div>
+  <div class="contact-visual-glow"></div>
+  <div class="contact-hub">
+    <span class="hub-mark">BA</span>
+    <span class="hub-name">BAYT AL ARQAM</span>
+    <span class="hub-caption">BUSINESS SUPPORT</span>
+  </div>
+  <div class="contact-service-card service-accounting">
+    <span class="service-symbol">▤</span>
+    <span><strong>Accounting</strong><small>Clarity in your numbers</small></span>
+  </div>
+  <div class="contact-service-card service-growth">
+    <span class="service-symbol">↗</span>
+    <span><strong>Digital growth</strong><small>Build your presence</small></span>
+  </div>
+  <div class="contact-service-card service-docs">
+    <span class="service-symbol">▧</span>
+    <span><strong>Business documents</strong><small>Present with confidence</small></span>
+  </div>
+  <div class="contact-visual-caption"><i></i> ONE PARTNER. PRACTICAL BUSINESS SUPPORT.</div>
+</div>
+  </div>
+</section>

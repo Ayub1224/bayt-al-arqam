@@ -1,0 +1,296 @@
+<style id="baa-digital-page-styles">
+body.page-id-1456 .entry-header,body.page-id-1456 .page-header{display:none!important}
+body.page-id-1456 .widget-area,body.page-id-1456 #secondary{display:none!important}
+body.page-id-1456 .content-area,body.page-id-1456 #primary{float:none!important;width:100%!important;max-width:100%!important}
+body.page-id-1456 .site-content .container{width:100%!important;max-width:100%!important;padding-left:0!important;padding-right:0!important}
+.baa-digital{--ink:#102744;--navy:#17365d;--gold:#d7aa35;--muted:#64748b;--line:#e2e8f0;--paper:#f5f7fa;color:var(--ink);font-family:Inter,Arial,sans-serif;font-size:16px;line-height:1.75;overflow:hidden}
+.baa-digital *{box-sizing:border-box}
+.baa-digital :is(h1,h2,h3,h4){font-family:Manrope,Inter,sans-serif;font-weight:750;letter-spacing:-.04em;line-height:1.12;margin:0 0 16px}
+.baa-digital h1{font-size:clamp(2.7rem,5.5vw,5rem);color:#fff;max-width:760px;line-height:1.04;letter-spacing:-.055em}
+.baa-digital h1 span,.baa-digital h2 span{color:var(--gold)}
+.baa-digital h2{font-size:clamp(2rem,3.6vw,3.2rem);color:var(--ink)}
+.baa-digital h3{font-size:1.25rem;color:var(--ink)}
+.baa-digital p{color:var(--muted);margin:0 0 16px}
+.baa-digital a{text-decoration:none}
+.baa-digital .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+.baa-digital .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid #d7aa3555;border-radius:40px;background:#d7aa3514;color:#d7aa35;font-size:.68rem;letter-spacing:.17em;font-weight:800;text-transform:uppercase;margin-bottom:22px}
+.baa-digital .eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px #d7aa3520}
+.baa-digital .hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;min-height:640px;padding:clamp(70px,8vw,112px) max(24px,calc((100vw - 1160px)/2));background:radial-gradient(ellipse at 83% 25%,#315477 0%,transparent 34%),radial-gradient(ellipse at 12% 100%,#1b4166 0%,transparent 38%),linear-gradient(125deg,#081a2e,#102744 58%,#17365d);color:#fff}
+.baa-digital .hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,transparent 49%,#ffffff08 50%,transparent 51%),linear-gradient(0deg,transparent 49%,#ffffff08 50%,transparent 51%);background-size:68px 68px;mask-image:linear-gradient(90deg,transparent,#000)}
+.baa-digital .hero:after{content:"";position:absolute;right:-170px;top:-260px;width:620px;height:620px;border:1px solid #ffffff20;border-radius:50%;box-shadow:0 0 0 35px #ffffff08,0 0 0 72px #ffffff05,0 0 0 112px #ffffff03;z-index:-1}
+.baa-digital .hero-copy{position:relative;z-index:2}
+.baa-digital .hero-copy>p:not(.eyebrow){max-width:650px;color:#d4dfeb;font-size:1.08rem;line-height:1.85;margin:0 0 28px}
+.baa-digital .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.baa-digital .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 23px;border-radius:5px;font-weight:800;font-size:.9rem;transition:transform .22s,box-shadow .22s,background .22s}
+.baa-digital .btn:hover{transform:translateY(-3px);box-shadow:0 13px 28px #0003}
+.baa-digital .btn-gold{background:var(--gold);color:var(--ink)}
+.baa-digital .btn-outline{border:1px solid #ffffff70;color:#fff;background:#ffffff08}
+.baa-digital .hero-note{display:flex;align-items:center;gap:10px;margin-top:34px;color:#b9c8d8;font-size:.78rem}
+.baa-digital .hero-note:before{content:"";width:7px;height:7px;border-radius:50%;background:#8cc6a7;box-shadow:0 0 0 5px #8cc6a71a}
+.baa-digital .hero-visual{position:relative;min-height:390px;display:grid;place-items:center}
+.baa-digital .orbit{position:absolute;width:min(34vw,390px);aspect-ratio:1;border:1px solid #ffffff25;border-radius:50%;box-shadow:0 0 0 32px #ffffff08,0 0 0 66px #ffffff05}
+.baa-digital .dashboard{position:relative;z-index:1;width:min(100%,420px);padding:25px;background:linear-gradient(145deg,#fff,#edf2f6);border:1px solid #ffffffaa;border-radius:13px;box-shadow:0 30px 80px #07172b70;transform:rotate(-3deg)}
+.baa-digital .dash-top{display:flex;justify-content:space-between;align-items:center;color:#6a7b8d;font-size:.6rem;letter-spacing:.13em;font-weight:800}
+.baa-digital .dash-mark{display:grid;place-items:center;width:35px;height:35px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800}
+.baa-digital .dash-title{margin:25px 0 16px;color:var(--ink);font:700 1.15rem Manrope, sans-serif}
+.baa-digital .dash-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.baa-digital .dash-metric{padding:12px 10px;background:#f4f7fa;border:1px solid #e5eaf0;border-radius:7px}
+.baa-digital .dash-metric strong{display:block;color:var(--ink);font:800 1.1rem Manrope,sans-serif}
+.baa-digital .dash-metric small{color:#718196;font-size:.58rem}
+.baa-digital .dash-chart{height:112px;display:flex;align-items:end;gap:8px;padding:12px 5px 0;border-bottom:1px solid #d8e0e8}
+.baa-digital .dash-chart i{flex:1;height:var(--h);border-radius:4px 4px 0 0;background:linear-gradient(180deg,#d7aa35,#17365d)}
+.baa-digital .dash-caption{margin-top:13px;color:#718196;font-size:.6rem;letter-spacing:.08em;font-weight:800}
+.baa-digital .float-note{position:absolute;z-index:2;bottom:5px;left:-10px;padding:13px 17px;background:#fff;border-radius:8px;box-shadow:0 15px 40px #07172b35;color:var(--ink);font-size:.75rem;font-weight:800}
+.baa-digital .float-note span{display:block;color:#718196;font-size:.65rem;font-weight:500}
+.baa-digital .section{padding:clamp(70px,8vw,110px) 0}
+.baa-digital .section-head{max-width:790px;margin:0 auto 46px;text-align:center}
+.baa-digital .section-head .eyebrow{color:#98721a}
+.baa-digital .section-head p{max-width:690px;margin:0 auto;line-height:1.85}
+.baa-digital .intro-grid{display:grid;grid-template-columns:1fr .85fr;gap:70px;align-items:end}
+.baa-digital .intro-grid>div:last-child{padding:25px 0 5px;border-left:2px solid var(--gold);padding-left:27px}
+.baa-digital .intro-grid p{line-height:1.9}
+.baa-digital .services{background:linear-gradient(180deg,#f5f7fa,#fff)}
+.baa-digital .service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.baa-digital .service-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:280px;padding:29px 27px 25px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#fff,#fbfcfe 70%,#f4f7fa);box-shadow:0 9px 28px #10274409;transition:transform .28s,box-shadow .28s,border-color .28s}
+.baa-digital .service-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--gold),#f2dda0)}
+.baa-digital .service-card:after{content:"";position:absolute;right:-90px;bottom:-115px;width:180px;height:180px;border:1px solid #d7aa3530;border-radius:50%;box-shadow:0 0 0 22px #d7aa3508,0 0 0 44px #d7aa3505;z-index:-1}
+.baa-digital .service-card:hover{transform:translateY(-6px);border-color:#d9c58e;box-shadow:0 20px 42px #10274416}
+.baa-digital .service-index{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px;color:#a77d19;font-size:.7rem;font-weight:800;letter-spacing:.12em}
+.baa-digital .service-index b{display:grid;place-items:center;width:39px;height:39px;border:1px solid #d7aa3555;border-radius:50%;background:#d7aa3512;font-size:.8rem}
+.baa-digital .service-card h3{margin-bottom:11px}
+.baa-digital .service-card p{font-size:.9rem;line-height:1.8;margin:0}
+.baa-digital .service-card .scope{margin-top:auto;padding-top:19px;color:#8b6a1b;font-size:.76rem;font-weight:800;letter-spacing:.02em}
+.baa-digital .benefits{background:#fff}
+.baa-digital .benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.baa-digital .benefit{padding:27px 25px;border-top:2px solid var(--gold);background:var(--paper);border-radius:0 0 10px 10px}
+.baa-digital .benefit strong{display:block;font:700 1.08rem Manrope,sans-serif;color:var(--ink);margin-bottom:9px}
+.baa-digital .benefit p{font-size:.88rem;margin:0}
+.baa-digital .local{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(120deg,#0c2139,#17365d);padding:clamp(60px,7vw,88px) 0}
+.baa-digital .local:after{content:"";position:absolute;right:-150px;top:-240px;width:480px;height:480px;border:1px solid #ffffff20;border-radius:50%;box-shadow:0 0 0 35px #ffffff07,0 0 0 70px #ffffff04;z-index:-1}
+.baa-digital .local-grid{display:grid;grid-template-columns:1fr .85fr;gap:60px;align-items:center}
+.baa-digital .local h2{color:#fff}
+.baa-digital .local p{color:#c6d3e1;line-height:1.9}
+.baa-digital .local-points{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.baa-digital .local-points span{padding:16px 17px;border:1px solid #ffffff24;border-radius:8px;background:#ffffff09;color:#eef3f8;font-size:.85rem}
+.baa-digital .local-points span:before{content:"✓";color:var(--gold);font-weight:900;margin-right:9px}
+.baa-digital .process{background:linear-gradient(180deg,#f4f7fa,#fff)}
+.baa-digital .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.baa-digital .step{position:relative;padding:28px 24px 25px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;box-shadow:0 8px 25px #10274408}
+.baa-digital .step-num{display:block;margin-bottom:24px;color:#b18a28;font:800 .78rem Manrope,sans-serif;letter-spacing:.14em}
+.baa-digital .step h3{font-size:1.08rem}
+.baa-digital .step p{font-size:.86rem;margin:0}
+.baa-digital .faq{background:#f4f7fa}
+.baa-digital .faq-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:65px;align-items:start}
+.baa-digital .faq-intro{position:sticky;top:35px}
+.baa-digital .faq-intro .eyebrow{color:#98721a}
+.baa-digital .faq-contact{margin-top:25px;padding:23px;border:1px solid #d7aa3555;border-radius:10px;background:linear-gradient(140deg,#fff8df,#fffdf6)}
+.baa-digital .faq-contact strong{display:block;font:700 1.05rem Manrope,sans-serif;margin-bottom:6px}
+.baa-digital .faq-contact p{font-size:.86rem;margin-bottom:14px}
+.baa-digital .faq-contact a{color:var(--ink);font-size:.84rem;font-weight:800}
+.baa-digital .faq-list details{margin-bottom:10px;padding:18px 21px;border:1px solid var(--line);border-radius:9px;background:#fff;box-shadow:0 5px 18px #10274406}
+.baa-digital .faq-list summary{position:relative;list-style:none;padding-right:28px;cursor:pointer;color:var(--ink);font-weight:750;font-family:Manrope,sans-serif}
+.baa-digital .faq-list summary::-webkit-details-marker{display:none}
+.baa-digital .faq-list summary:after{content:"+";position:absolute;right:0;top:0;color:#a77d19;font-size:1.2rem}
+.baa-digital .faq-list details[open] summary:after{content:"−"}
+.baa-digital .faq-list details p{font-size:.9rem;line-height:1.8;margin:13px 0 0}
+.baa-digital .cta{position:relative;isolation:isolate;overflow:hidden;padding:clamp(65px,8vw,100px) 24px;text-align:center;background:radial-gradient(ellipse at 75% 0%,#29496c 0%,transparent 45%),linear-gradient(120deg,#081a2e,#17365d)}
+.baa-digital .cta:before{content:"";position:absolute;right:-200px;top:-300px;width:520px;height:520px;border:1px solid #d7aa3533;border-radius:50%;box-shadow:0 0 0 40px #d7aa3509,0 0 0 80px #d7aa3505;z-index:-1}
+.baa-digital .cta .eyebrow{color:var(--gold)}
+.baa-digital .cta h2{max-width:800px;margin:0 auto 17px;color:#fff}
+.baa-digital .cta p{max-width:680px;margin:0 auto 25px;color:#d0dbe6}
+.baa-digital .cta .btn{margin:4px}
+.baa-digital :is(a,summary):focus-visible{outline:3px solid #3987c3;outline-offset:4px}
+@media(max-width:1000px){.baa-digital .hero{grid-template-columns:1fr .8fr;gap:25px}.baa-digital .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.baa-digital .steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.baa-digital .hero{grid-template-columns:1fr;padding:70px 24px 50px;min-height:0}.baa-digital .hero-visual{min-height:330px;margin-top:10px}.baa-digital .dashboard{width:min(90%,420px)}.baa-digital .float-note{left:0}.baa-digital .intro-grid,.baa-digital .local-grid,.baa-digital .faq-grid{grid-template-columns:1fr;gap:28px}.baa-digital .intro-grid>div:last-child{padding:5px 0 5px 20px}.baa-digital .benefit-grid{grid-template-columns:1fr 1fr}.baa-digital .faq-intro{position:static}}
+@media(max-width:540px){.baa-digital .wrap{width:calc(100% - 36px)}.baa-digital .hero{padding:58px 18px 42px}.baa-digital h1{font-size:clamp(2.5rem,11vw,3.45rem)}.baa-digital .hero-copy>p:not(.eyebrow){font-size:1rem}.baa-digital .hero-actions{align-items:stretch;flex-direction:column}.baa-digital .hero-actions .btn{width:100%}.baa-digital .hero-visual{min-height:290px}.baa-digital .dashboard{padding:19px}.baa-digital .section{padding:58px 0}.baa-digital .service-grid,.baa-digital .benefit-grid,.baa-digital .steps{grid-template-columns:1fr}.baa-digital .service-card{min-height:0;padding:25px 23px}.baa-digital .local-points{grid-template-columns:1fr}.baa-digital .faq-list details{padding:16px}.baa-digital .cta{padding:60px 18px}}
+@media(prefers-reduced-motion:reduce){.baa-digital *{transition:none!important;animation:none!important;scroll-behavior:auto!important}.baa-digital .service-card:hover,.baa-digital .btn:hover{transform:none}}
+
+/* Premium interaction and layout refinement */
+body.page-id-1456 .baa-digital{width:100vw!important;max-width:none!important;position:relative!important;left:50%!important;margin-left:-50vw!important}
+body.page-id-1456 .baa-digital .hero{width:100%;min-height:680px;grid-template-columns:minmax(0,1.02fr) minmax(420px,.98fr);gap:clamp(42px,6vw,90px);padding:clamp(76px,8vw,112px) max(6vw,calc((100vw - 1160px)/2))}
+body.page-id-1456 .baa-digital .hero-copy{max-width:610px}
+body.page-id-1456 .baa-digital .hero h1{max-width:650px;font-size:clamp(3.25rem,5.4vw,5.15rem)}
+body.page-id-1456 .baa-digital .hero-visual{min-height:470px;perspective:1200px}
+body.page-id-1456 .baa-digital .dashboard{width:min(100%,470px);padding:30px 31px;border-radius:18px;transform:rotate(-5deg);transform-style:preserve-3d;box-shadow:0 42px 90px #06172c75,0 12px 28px #06172c35,inset 0 1px 0 #fff;transition:transform .45s cubic-bezier(.2,.75,.25,1),box-shadow .45s}
+body.page-id-1456 .baa-digital .dashboard:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(125deg,#ffffffa8,transparent 25%,transparent 70%,#d7aa351c)}
+body.page-id-1456 .baa-digital .hero-visual:hover .dashboard{transform:rotate(0) translateY(-10px) scale(1.025);box-shadow:0 55px 105px #06172c80,0 18px 35px #06172c40}
+body.page-id-1456 .baa-digital .float-note{left:-28px;bottom:28px;padding:16px 20px;border:1px solid #e6ebf0;box-shadow:0 22px 50px #06172c38;transition:transform .35s,box-shadow .35s}
+body.page-id-1456 .baa-digital .hero-visual:hover .float-note{transform:translateY(-5px);box-shadow:0 28px 55px #06172c48}
+body.page-id-1456 .baa-digital .btn{position:relative;overflow:hidden;border:1px solid transparent;cursor:pointer}
+body.page-id-1456 .baa-digital .btn-gold{color:#102744!important;background:linear-gradient(135deg,#e4bd55,#d7aa35 58%,#c99720)!important;border-color:#f4d98a!important;box-shadow:0 8px 20px #d7aa3535}
+body.page-id-1456 .baa-digital .btn-gold:hover{color:#102744!important;background:linear-gradient(135deg,#f4d982,#e6bd56)!important;border-color:#f7e3aa!important;transform:translateY(-3px);box-shadow:0 14px 30px #d7aa3555}
+body.page-id-1456 .baa-digital .btn-outline{color:#fff!important;background:#ffffff0d!important;border-color:#ffffff70!important}
+body.page-id-1456 .baa-digital .btn-outline:hover{color:#102744!important;background:#fff!important;border-color:#fff!important;box-shadow:0 12px 26px #0003}
+body.page-id-1456 .baa-digital .step{overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s,background .3s}
+body.page-id-1456 .baa-digital .step:before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,#d7aa35,#f0d98f);transform:scaleX(.22);transform-origin:left;transition:transform .35s}
+body.page-id-1456 .baa-digital .step:hover{transform:translateY(-8px);border-color:#d7aa35a8;box-shadow:0 22px 42px #10274418;background:linear-gradient(145deg,#fff,#fffdf6)}
+body.page-id-1456 .baa-digital .step:hover:before{transform:scaleX(1)}
+body.page-id-1456 .baa-digital .step-num{transition:transform .3s,color .3s}
+body.page-id-1456 .baa-digital .step:hover .step-num{transform:translateX(5px);color:#8e6814}
+body.page-id-1456 .baa-digital .benefit{position:relative;overflow:hidden;border:1px solid #e2e8f0;border-top:2px solid #d7aa35;border-radius:0 0 11px 11px;box-shadow:0 8px 24px #10274408;transition:transform .3s,box-shadow .3s,border-color .3s,background .3s}
+body.page-id-1456 .baa-digital .benefit:after{content:"";position:absolute;right:-55px;bottom:-72px;width:130px;height:130px;border:1px solid #d7aa3540;border-radius:50%;box-shadow:0 0 0 18px #d7aa3509,0 0 0 36px #d7aa3505;transition:transform .4s}
+body.page-id-1456 .baa-digital .benefit:hover{transform:translateY(-7px);background:#fff;border-color:#d9c58e;box-shadow:0 20px 40px #10274416}
+body.page-id-1456 .baa-digital .benefit:hover:after{transform:scale(1.2)}
+body.page-id-1456 .baa-digital .benefit:hover strong{color:#98721a}
+@media(max-width:900px){body.page-id-1456 .baa-digital .hero{grid-template-columns:1fr 1fr;gap:25px;padding-left:5vw;padding-right:5vw}body.page-id-1456 .baa-digital .hero h1{font-size:clamp(2.8rem,5.5vw,4rem)}body.page-id-1456 .baa-digital .dashboard{padding:22px}}
+@media(max-width:720px){body.page-id-1456 .baa-digital .hero{grid-template-columns:1fr;padding:64px 22px 48px;gap:12px}body.page-id-1456 .baa-digital .hero h1{font-size:clamp(2.8rem,10vw,4rem)}body.page-id-1456 .baa-digital .hero-visual{min-height:350px;margin-top:4px}body.page-id-1456 .baa-digital .dashboard{width:min(88%,440px);transform:rotate(-2deg)}body.page-id-1456 .baa-digital .float-note{left:0;bottom:4px}body.page-id-1456 .baa-digital .intro-grid,body.page-id-1456 .baa-digital .local-grid,body.page-id-1456 .baa-digital .faq-grid{grid-template-columns:1fr}}
+@media(max-width:540px){body.page-id-1456 .baa-digital .hero{padding:55px 18px 42px}body.page-id-1456 .baa-digital .hero-visual{min-height:310px}body.page-id-1456 .baa-digital .dashboard{padding:20px 18px}body.page-id-1456 .baa-digital .float-note{max-width:85%;font-size:.72rem}}
+@media(prefers-reduced-motion:reduce){body.page-id-1456 .baa-digital .dashboard,body.page-id-1456 .baa-digital .step,body.page-id-1456 .baa-digital .benefit,body.page-id-1456 .baa-digital .btn{transition:none!important}}
+
+
+/* Smooth FAQ accordion interaction */
+body.page-id-1456 .baa-digital .faq-list details{
+  display:block;overflow:hidden;
+  transition:border-color .28s ease,box-shadow .28s ease,background-color .28s ease,transform .28s ease;
+}
+body.page-id-1456 .baa-digital .faq-list summary{
+  transition:color .25s ease;
+}
+body.page-id-1456 .baa-digital .faq-list summary:after{
+  transition:transform .28s ease,color .25s ease;
+}
+body.page-id-1456 .baa-digital .faq-list details[open]{
+  border-color:#d7aa3580;
+  box-shadow:0 12px 28px #10274410;
+  background:linear-gradient(145deg,#fff,#fffdf8);
+}
+body.page-id-1456 .baa-digital .faq-list details[open] summary{color:#98721a}
+body.page-id-1456 .baa-digital .faq-list details[open] summary:after{transform:rotate(180deg)}
+body.page-id-1456 .baa-digital .faq-list details p{
+  animation:baaFaqReveal .32s ease both;
+}
+@keyframes baaFaqReveal{
+  from{opacity:0;transform:translateY(-7px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1456 .baa-digital .faq-list details,
+ body.page-id-1456 .baa-digital .faq-list summary,
+ body.page-id-1456 .baa-digital .faq-list summary:after{transition:none!important}
+ body.page-id-1456 .baa-digital .faq-list details p{animation:none!important}
+}
+
+
+/* FAQ spacing refinement */
+body.page-id-1456 .baa-digital .faq-list details{padding:20px 24px}
+body.page-id-1456 .baa-digital .faq-list summary{padding:2px 34px 2px 0;line-height:1.55}
+body.page-id-1456 .baa-digital .faq-list details p{margin:14px 34px 2px 0;line-height:1.8}
+@media(max-width:640px){
+ body.page-id-1456 .baa-digital .faq-list details{padding:16px 17px}
+ body.page-id-1456 .baa-digital .faq-list summary{padding-right:28px}
+ body.page-id-1456 .baa-digital .faq-list details p{margin:12px 0 0}
+}
+/* Remove the theme's top content spacing so the service hero sits directly below the header */
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .site-content,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .content-wrapper,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) #content,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) #primary,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .content-area,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .post-wrap,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .hentry,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .entry-content {
+  margin-top:0!important;
+  padding-top:0!important;
+}
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .site-content > .container,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .site-content .container {
+  margin-top:0!important;
+  padding-top:0!important;
+}
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .entry-content > :first-child,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .entry-content > :first-child > :first-child {
+  margin-top:0!important;
+}
+</style>
+<main class="baa-digital">
+<section class="hero">
+<div class="hero-copy">
+<p class="eyebrow">Digital Marketing &amp; SEO</p>
+<h1>Be easier to find. <span>Stronger online.</span></h1>
+<p>Build a clearer digital presence with practical SEO, local search and digital marketing support. We help businesses strengthen how they appear online, connect with relevant audiences and create better opportunities for enquiries.</p>
+<div class="hero-actions"><a class="btn btn-gold" href="/digital-marketing-enquiry/">Discuss Your Goals&nbsp; →</a><a class="btn btn-outline" href="#digital-services">Explore Our Services</a></div>
+<div class="hero-note">Digital visibility shaped around your business goals</div>
+</div>
+<div class="hero-visual" aria-hidden="true">
+<div class="orbit"></div>
+<div class="dashboard">
+<div class="dash-top"><span>BAA / DIGITAL OVERVIEW</span><span class="dash-mark">B</span></div>
+<div class="dash-title">Your online presence</div>
+<div class="dash-metrics"><div class="dash-metric"><strong>SEO</strong><small>Organic visibility</small></div><div class="dash-metric"><strong>Local</strong><small>Nearby discovery</small></div><div class="dash-metric"><strong>Ads</strong><small>Paid reach</small></div></div>
+<div class="dash-chart"><i style="--h:35%"></i><i style="--h:49%"></i><i style="--h:43%"></i><i style="--h:66%"></i><i style="--h:58%"></i><i style="--h:78%"></i><i style="--h:70%"></i><i style="--h:91%"></i></div>
+<div class="dash-caption">PLAN&nbsp; · &nbsp;OPTIMISE&nbsp; · &nbsp;REVIEW</div>
+</div>
+<div class="float-note">A more considered digital presence<span>Strategy aligned with your objectives</span></div>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap intro-grid">
+<div><p class="eyebrow">A clearer digital direction</p><h2>Marketing activity should have <span>a purpose.</span></h2></div>
+<div><p>Being online is only the starting point. Your website, search presence, social channels and advertising should work together to make it easier for potential customers to understand what you offer and how to contact you.</p><p>Bayt Al Arqam helps bring these activities into a practical plan, with work shaped around your business, audience, priorities and available budget.</p></div>
+</div>
+</section>
+
+<section class="section services" id="digital-services">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">What we can support</p><h2>Digital services built around <span>your next move.</span></h2><p>Choose focused support for a specific need or discuss how different channels can work together as part of a broader digital marketing approach.</p></div>
+<div class="service-grid">
+<article class="service-card"><div class="service-index"><span>01 / SEARCH</span><b>SEO</b></div><h3>Search Engine Optimisation</h3><p>Improve the structure, relevance and search-readiness of your website through on-page optimisation, keyword research, technical checks and useful page improvements.</p><span class="scope">Build stronger organic visibility&nbsp; ↗</span></article>
+<article class="service-card"><div class="service-index"><span>02 / LOCAL</span><b>LOC</b></div><h3>Local SEO for UAE Businesses</h3><p>Strengthen how your business appears in location-based searches with local keyword targeting, business profile optimisation and consistent business information.</p><span class="scope">Be more discoverable locally&nbsp; ↗</span></article>
+<article class="service-card"><div class="service-index"><span>03 / SOCIAL</span><b>SM</b></div><h3>Social Media Management</h3><p>Keep your social channels organised and active with account management, content calendars, publishing coordination and profile consistency.</p><span class="scope">Maintain a consistent presence&nbsp; ↗</span></article>
+<article class="service-card"><div class="service-index"><span>04 / CAMPAIGNS</span><b>ADS</b></div><h3>Social Media Marketing &amp; Paid Ads</h3><p>Plan and manage paid social campaigns around defined audiences, campaign objectives, creative direction and budget considerations.</p><span class="scope">Reach relevant audiences&nbsp; ↗</span></article>
+<article class="service-card"><div class="service-index"><span>05 / SEARCH ADS</span><b>PPC</b></div><h3>Google Ads / PPC</h3><p>Set up and manage paid search campaigns with relevant targeting, considered keyword selection, ad copy and ongoing performance reviews.</p><span class="scope">Make advertising more considered&nbsp; ↗</span></article>
+<article class="service-card"><div class="service-index"><span>06 / WEBSITE</span><b>WEB</b></div><h3>Website SEO Audits &amp; Optimisation</h3><p>Review key website SEO factors such as page structure, metadata, headings, internal links, mobile usability and technical issues, then prioritise practical improvements.</p><span class="scope">Improve the foundations&nbsp; ↗</span></article>
+</div>
+</div>
+</section>
+
+<section class="section benefits">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">The value of a joined-up approach</p><h2>Make every digital activity <span>more intentional.</span></h2><p>Good digital marketing is not about doing everything at once. It is about understanding what matters and giving each activity a clear role.</p></div>
+<div class="benefit-grid">
+<div class="benefit"><strong>Clearer online visibility</strong><p>Help the right people discover your business across relevant search and digital channels.</p></div>
+<div class="benefit"><strong>A consistent brand presence</strong><p>Present your business more consistently across your website, search listings and social platforms.</p></div>
+<div class="benefit"><strong>More informed decisions</strong><p>Use campaign and website performance information to review activity and identify areas to improve.</p></div>
+</div>
+</div>
+</section>
+
+<section class="local">
+<div class="wrap local-grid">
+<div><p class="eyebrow">UAE business context</p><h2>Digital support with the local market in mind.</h2><p>For businesses operating in Dubai and across the UAE, local relevance matters. Search behaviour, service areas, language preferences and customer expectations should inform how your digital presence is planned.</p><p>We begin by understanding your business and intended audience before recommending a practical mix of search, social and advertising activities.</p></div>
+<div class="local-points"><span>Dubai-focused local search</span><span>UAE audience targeting</span><span>Business profile consistency</span><span>Channel and campaign alignment</span></div>
+</div>
+</section>
+
+<section class="section process">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">How we work</p><h2>A practical process. <span>Clear next steps.</span></h2><p>We keep the process focused on your objectives, the work required and how progress will be reviewed.</p></div>
+<div class="steps">
+<article class="step"><span class="step-num">01 / DISCOVER</span><h3>Understand your business</h3><p>Discuss your services, audience, current digital presence and what you want to improve.</p></article>
+<article class="step"><span class="step-num">02 / PLAN</span><h3>Define the right scope</h3><p>Identify relevant channels, priorities, deliverables, timelines and budget considerations.</p></article>
+<article class="step"><span class="step-num">03 / IMPLEMENT</span><h3>Put the plan into action</h3><p>Carry out the agreed SEO, social media, website or advertising activities.</p></article>
+<article class="step"><span class="step-num">04 / REVIEW</span><h3>Review and refine</h3><p>Discuss completed work and available performance information to identify sensible next steps.</p></article>
+</div>
+</div>
+</section>
+
+<section class="section faq">
+<div class="wrap faq-grid">
+<div class="faq-intro"><p class="eyebrow">Questions, answered</p><h2>Digital marketing, <span>made clearer.</span></h2><p>Not sure which service is right for your business? Start with a conversation about your goals and current online presence.</p><div class="faq-contact"><strong>Need help choosing?</strong><p>Tell us what you want to improve and we can discuss a suitable scope.</p><a href="/digital-marketing-enquiry/">Talk to our team&nbsp; →</a></div></div>
+<div class="faq-list">
+<details><summary>Which digital marketing services do you provide?</summary><p>Our current service areas include Search Engine Optimisation, Local SEO for UAE Businesses, Social Media Management, Social Media Marketing &amp; Paid Ads, Google Ads / PPC, and Website SEO Audits &amp; Optimisation.</p></details>
+<details><summary>Do you work with small businesses in Dubai?</summary><p>Our digital marketing support is intended for businesses in Dubai and across the UAE. We will discuss your location, audience and objectives before agreeing on the work.</p></details>
+<details><summary>Can I choose just one service?</summary><p>Yes. You can enquire about an individual service, such as a website SEO audit, local SEO or social media management. We can also discuss how services may fit together where that is useful.</p></details>
+<details><summary>How long does SEO take to show results?</summary><p>SEO is an ongoing process and timing varies depending on your website, competition, search terms and the work required. We do not guarantee specific rankings or a fixed timeframe.</p></details>
+<details><summary>Do you guarantee leads, sales or advertising results?</summary><p>No. Marketing and advertising outcomes depend on multiple factors, including market conditions, audience response, budget, offer and website experience. We focus on agreed activities and reviewing available performance data.</p></details>
+<details><summary>How do you determine the cost?</summary><p>Scope and fees depend on the services selected, the current state of your digital presence, campaign requirements and ongoing workload. We discuss the requirements before providing a proposal.</p></details>
+<details><summary>What do you need to get started?</summary><p>We will first discuss your business, goals, target audience, current website and social channels, and any existing advertising activity. Access to relevant accounts may be needed for the agreed work.</p></details>
+</div>
+</div>
+</section>
+
+<section class="cta">
+<p class="eyebrow">Let's build your digital presence</p><h2>Ready to take a more focused approach to digital marketing?</h2><p>Tell us about your business and what you want to achieve online. We’ll discuss the relevant services and a practical scope of work.</p><a class="btn btn-gold" href="/digital-marketing-enquiry/">Enquire About Digital Marketing&nbsp; →</a><a class="btn btn-outline" href="/services/">Explore All Services</a>
+</section>
+</main>

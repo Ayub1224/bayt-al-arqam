@@ -1,0 +1,1560 @@
+<style id="baa-services-hub-styles">
+/* =====================================================
+   BAYT AL ARQAM — SERVICES HUB
+   Premium navy / gold design system
+===================================================== */
+
+body:has(.baa-services-hub) .entry-header,
+body:has(.baa-services-hub) .page-header,
+body:has(.baa-services-hub) #secondary,
+body:has(.baa-services-hub) .sidebar,
+body:has(.baa-services-hub) .widget-area {
+  display: none !important;
+}
+
+body:has(.baa-services-hub) #primary,
+body:has(.baa-services-hub) .content-area,
+body:has(.baa-services-hub) .site-content,
+body:has(.baa-services-hub) .site-content > .container,
+body:has(.baa-services-hub) .site-content .container {
+  width: 100% !important;
+  max-width: 100% !important;
+  float: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body:has(.baa-services-hub) .entry-content,
+body:has(.baa-services-hub) .hentry {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.baa-services-hub {
+  --baa-ink: #102744;
+  --baa-navy: #17365D;
+  --baa-gold: #D7AA35;
+  --baa-muted: #64748B;
+  --baa-line: #E2E8F0;
+  --baa-paper: #F5F7FA;
+
+  color: var(--baa-ink);
+  background: #fff;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  overflow: hidden;
+}
+
+.baa-services-hub *,
+.baa-services-hub *::before,
+.baa-services-hub *::after {
+  box-sizing: border-box;
+}
+
+.baa-services-hub h1,
+.baa-services-hub h2,
+.baa-services-hub h3,
+.baa-services-hub h4 {
+  font-family: Manrope, Inter, sans-serif;
+  letter-spacing: -.035em;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.baa-services-hub p {
+  color: var(--baa-muted);
+  margin: 0 0 16px;
+}
+
+.baa-services-hub a {
+  text-decoration: none;
+}
+
+.baa-services-hub .baa-wrap {
+  width: min(1160px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.baa-services-hub .baa-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--baa-gold);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+  margin-bottom: 19px;
+}
+
+.baa-services-hub .baa-eyebrow::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 5px #d7aa351b;
+}
+
+/* =====================================================
+   01 — HERO
+===================================================== */
+
+.baa-services-hub .baa-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  padding: 100px 0 94px;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 83% 15%, #315477 0%, transparent 35%),
+    radial-gradient(ellipse at 10% 100%, #1c4269 0%, transparent 40%),
+    linear-gradient(120deg, #081a2e, #102744 55%, #17365d);
+}
+
+.baa-services-hub .baa-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: .4;
+  background-image:
+    linear-gradient(90deg, transparent 49%, #ffffff0a 50%, transparent 51%),
+    linear-gradient(0deg, transparent 49%, #ffffff0a 50%, transparent 51%);
+  background-size: 70px 70px;
+  mask-image: linear-gradient(90deg, transparent, #000);
+}
+
+.baa-services-hub .baa-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -180px;
+  top: -280px;
+  width: 650px;
+  height: 650px;
+  border: 1px solid #ffffff20;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 36px #ffffff08,
+    0 0 0 75px #ffffff05,
+    0 0 0 120px #ffffff03;
+}
+
+.baa-services-hub .baa-hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.baa-services-hub .baa-hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.baa-services-hub .baa-hero h1 {
+  max-width: 720px;
+  color: #fff;
+  font-size: clamp(43px, 5.4vw, 67px);
+  line-height: 1.06;
+  margin: 0 0 24px;
+}
+
+.baa-services-hub .baa-hero h1 span {
+  color: var(--baa-gold);
+}
+
+.baa-services-hub .baa-hero-copy > p:not(.baa-eyebrow) {
+  max-width: 620px;
+  color: #d1dce8;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.baa-services-hub .baa-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 30px;
+  color: #bdccdb;
+  font-size: 12px;
+}
+
+.baa-services-hub .baa-hero-note::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: #91c9a7;
+  box-shadow: 0 0 0 5px #91c9a71b;
+}
+
+.baa-services-hub .baa-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.baa-services-hub .baa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 14px 23px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 800;
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease,
+    background .25s ease,
+    border-color .25s ease,
+    color .25s ease;
+}
+
+.baa-services-hub .baa-btn-gold {
+  color: #102744;
+  background: linear-gradient(135deg, #e4bd55, #d7aa35 58%, #c99720);
+  border-color: #f4d98a;
+  box-shadow: 0 9px 22px #d7aa3535;
+}
+
+.baa-services-hub .baa-btn-outline {
+  color: #fff;
+  background: #ffffff0d;
+  border-color: #ffffff65;
+}
+
+.baa-services-hub .baa-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px #0003;
+}
+
+.baa-services-hub .baa-btn-gold:hover {
+  color: #102744;
+  background: linear-gradient(135deg, #f4d982, #e6bd56);
+  border-color: #f7e3aa;
+}
+
+.baa-services-hub .baa-btn-outline:hover {
+  color: #102744;
+  background: #fff;
+  border-color: #fff;
+}
+
+/* Hero visual — CSS illustration */
+
+.baa-services-hub .baa-hero-visual {
+  position: relative;
+  min-height: 405px;
+  display: grid;
+  place-items: center;
+  perspective: 1100px;
+}
+
+.baa-services-hub .baa-visual-orbit {
+  position: absolute;
+  width: 340px;
+  aspect-ratio: 1;
+  border: 1px solid #ffffff25;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px #ffffff08,
+    0 0 0 70px #ffffff05;
+}
+
+.baa-services-hub .baa-visual-panel {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 420px);
+  padding: 28px;
+  overflow: hidden;
+  border: 1px solid #ffffff50;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #ffffff, #e9eff5);
+  box-shadow: 0 35px 85px #06172c75;
+  color: var(--baa-ink);
+  transform: rotate(-4deg);
+  transition: transform .45s ease, box-shadow .45s ease;
+}
+
+.baa-services-hub .baa-hero-visual:hover .baa-visual-panel {
+  transform: rotate(0) translateY(-8px);
+  box-shadow: 0 45px 95px #06172c85;
+}
+
+.baa-services-hub .baa-visual-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #6b7d90;
+  font-size: 9px;
+  letter-spacing: .13em;
+  font-weight: 900;
+}
+
+.baa-services-hub .baa-visual-logo {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--baa-ink);
+  color: #fff;
+  font-weight: 900;
+}
+
+.baa-services-hub .baa-visual-panel h3 {
+  margin: 28px 0 20px;
+  color: var(--baa-ink);
+  font-size: 23px;
+}
+
+.baa-services-hub .baa-visual-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 11px;
+}
+
+.baa-services-hub .baa-visual-item {
+  padding: 16px 13px;
+  border: 1px solid #e0e7ee;
+  border-radius: 8px;
+  background: #f5f8fb;
+}
+
+.baa-services-hub .baa-visual-item strong {
+  display: block;
+  color: var(--baa-ink);
+  font: 800 17px Manrope, sans-serif;
+}
+
+.baa-services-hub .baa-visual-item span {
+  color: #718196;
+  font-size: 10px;
+}
+
+.baa-services-hub .baa-visual-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #dfe6ed;
+  color: #718196;
+  font-size: 9px;
+  letter-spacing: .1em;
+  font-weight: 800;
+}
+
+.baa-services-hub .baa-float-note {
+  position: absolute;
+  z-index: 3;
+  bottom: 15px;
+  left: -12px;
+  padding: 15px 19px;
+  border: 1px solid #e3e9ef;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--baa-ink);
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 18px 40px #06172c40;
+}
+
+.baa-services-hub .baa-float-note span {
+  display: block;
+  color: #718196;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* =====================================================
+   02 — INTRODUCTION
+===================================================== */
+
+.baa-services-hub .baa-intro {
+  padding: 90px 0 72px;
+  background: #fff;
+}
+
+.baa-services-hub .baa-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr .85fr;
+  gap: 80px;
+  align-items: end;
+}
+
+.baa-services-hub .baa-intro h2,
+.baa-services-hub .baa-section-heading h2 {
+  color: var(--baa-ink);
+  font-size: clamp(31px, 3.5vw, 45px);
+  margin: 0;
+}
+
+.baa-services-hub .baa-intro h2 span,
+.baa-services-hub .baa-section-heading h2 span {
+  color: #b58a27;
+}
+
+.baa-services-hub .baa-intro-copy {
+  padding: 5px 0 5px 27px;
+  border-left: 2px solid var(--baa-gold);
+}
+
+.baa-services-hub .baa-intro-copy p {
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+/* =====================================================
+   03 — SERVICE CARDS
+===================================================== */
+
+.baa-services-hub .baa-services {
+  padding: 90px 0 100px;
+  background:
+    radial-gradient(ellipse at 10% 0%, #e9eef5 0%, transparent 35%),
+    linear-gradient(180deg, #f5f7fa, #fff);
+}
+
+.baa-services-hub .baa-section-heading {
+  max-width: 770px;
+  margin-bottom: 45px;
+}
+
+.baa-services-hub .baa-section-heading .baa-eyebrow {
+  color: #98721a;
+}
+
+.baa-services-hub .baa-section-heading > p:last-child {
+  max-width: 690px;
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.baa-services-hub .baa-service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.baa-services-hub .baa-service-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid #e1e7ee;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 10px 30px #10274409;
+  transition:
+    transform .32s ease,
+    box-shadow .32s ease,
+    border-color .32s ease;
+}
+
+.baa-services-hub .baa-service-card:hover {
+  transform: translateY(-7px);
+  border-color: #d7bd78;
+  box-shadow: 0 24px 48px #10274419;
+}
+
+/* Service visual panels — photographic images with navy overlay */
+
+.baa-services-hub .baa-service-visual {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 245px;
+  padding: 28px;
+  background: #102744;
+}
+
+/* Real image layer */
+.baa-services-hub .baa-service-visual .baa-card-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.001);
+  transition: transform .7s cubic-bezier(.2,.7,.2,1), filter .45s ease;
+}
+
+/* Keep the existing circular brand motif above the image */
+.baa-services-hub .baa-service-visual::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  right: -75px;
+  top: -110px;
+  width: 270px;
+  height: 270px;
+  border: 1px solid #ffffff35;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 28px #ffffff0c,
+    0 0 0 56px #ffffff08;
+  transition: transform .55s ease;
+  pointer-events: none;
+}
+
+/* Navy gradient preserves readable white text */
+.baa-services-hub .baa-service-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    105deg,
+    rgba(7, 24, 44, .78) 0%,
+    rgba(16, 39, 68, .48) 58%,
+    rgba(16, 39, 68, .35) 100%
+  );
+  pointer-events: none;
+}
+
+.baa-services-hub .baa-service-card:hover .baa-service-visual .baa-card-image {
+  transform: scale(1.075);
+  filter: saturate(1.08);
+}
+
+.baa-services-hub .baa-service-card:hover .baa-service-visual::before {
+  transform: scale(1.15);
+}
+
+.baa-services-hub .baa-service-visual .visual-label {
+  position: absolute;
+  z-index: 1;
+  top: 23px;
+  left: 25px;
+  color: #f0d58b;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .2em;
+}
+
+.baa-services-hub .visual-art {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: min(85%, 310px);
+  min-height: 160px;
+  border: 1px solid #ffffff55;
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(255,255,255,.22), rgba(255,255,255,.09));
+  box-shadow: 0 25px 50px #06172c45;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: transform .4s ease, background .4s ease, border-color .4s ease;
+}
+
+.baa-services-hub .baa-service-card:hover .visual-art {
+  transform: translateY(-5px) rotate(-1deg);
+}
+
+.baa-services-hub .visual-art strong {
+  display: block;
+  color: #fff;
+  font: 800 clamp(22px, 3vw, 31px) Manrope, sans-serif;
+  text-align: center;
+  letter-spacing: -.04em;
+}
+
+.baa-services-hub .visual-art small {
+  display: block;
+  margin-top: 8px;
+  color: #dce6ef;
+  font-size: 10px;
+  text-align: center;
+  letter-spacing: .13em;
+}
+
+/* Individual card visual treatments */
+
+.baa-services-hub .visual-accounting {
+  background:
+    radial-gradient(circle at 75% 25%, #54769b, transparent 40%),
+    linear-gradient(130deg, #0b1c32, #17365d);
+}
+
+.baa-services-hub .visual-marketing {
+  background:
+    radial-gradient(circle at 75% 20%, #8b7545, transparent 40%),
+    linear-gradient(130deg, #102744, #244f70);
+}
+
+.baa-services-hub .visual-profile {
+  background:
+    radial-gradient(circle at 75% 20%, #536e85, transparent 40%),
+    linear-gradient(130deg, #102744, #1d3c5d);
+}
+
+.baa-services-hub .visual-procurement {
+  background:
+    radial-gradient(circle at 75% 20%, #9a7d3f, transparent 40%),
+    linear-gradient(130deg, #0b1c32, #294b68);
+}
+
+.baa-services-hub .baa-service-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 30px;
+}
+
+.baa-services-hub .baa-service-index {
+  display: block;
+  margin-bottom: 10px;
+  color: #a27a19;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .16em;
+}
+
+.baa-services-hub .baa-service-content h3 {
+  margin: 0 0 12px;
+  color: var(--baa-ink);
+  font-size: 24px;
+}
+
+.baa-services-hub .baa-service-content > p {
+  margin-bottom: 20px;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.baa-services-hub .baa-service-list {
+  display: grid;
+  gap: 9px;
+  margin: 0 0 25px;
+  padding: 17px 0 0;
+  border-top: 1px solid #edf0f4;
+  list-style: none;
+}
+
+.baa-services-hub .baa-service-list li {
+  position: relative;
+  padding-left: 22px;
+  color: #42566e;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.baa-services-hub .baa-service-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #26805b;
+  font-weight: 900;
+}
+
+.baa-services-hub .baa-service-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  gap: 12px;
+  min-height: 46px;
+  margin-top: auto;
+  padding: 12px 17px;
+  border: 1px solid var(--baa-ink);
+  border-radius: 5px;
+  background: var(--baa-ink);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .035em;
+  transition:
+    transform .25s ease,
+    background .25s ease,
+    color .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease;
+}
+
+.baa-services-hub .baa-service-link:hover {
+  transform: translateY(-3px);
+  color: var(--baa-ink);
+  background: var(--baa-gold);
+  border-color: var(--baa-gold);
+  box-shadow: 0 10px 22px #d7aa3535;
+}
+
+.baa-services-hub .baa-service-link span {
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* =====================================================
+   04 — WHY BAYT AL ARQAM
+===================================================== */
+
+.baa-services-hub .baa-why {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 95px 0;
+  background:
+    radial-gradient(ellipse at 90% 15%, #294c70 0%, transparent 40%),
+    linear-gradient(120deg, #0b1c32, #17365d);
+  color: #fff;
+}
+
+.baa-services-hub .baa-why::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -160px;
+  bottom: -280px;
+  width: 580px;
+  height: 580px;
+  border: 1px solid #ffffff20;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px #ffffff07,
+    0 0 0 75px #ffffff04;
+}
+
+.baa-services-hub .baa-why-grid {
+  display: grid;
+  grid-template-columns: .95fr 1.05fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.baa-services-hub .baa-why h2 {
+  color: #fff;
+  font-size: clamp(32px, 3.6vw, 46px);
+  margin: 0 0 20px;
+}
+
+.baa-services-hub .baa-why h2 span {
+  color: var(--baa-gold);
+}
+
+.baa-services-hub .baa-why-copy > p:not(.baa-eyebrow) {
+  color: #c8d5e2;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.baa-services-hub .baa-why-grid-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.baa-services-hub .baa-why-item {
+  min-height: 145px;
+  padding: 24px;
+  border: 1px solid #ffffff25;
+  border-radius: 9px;
+  background: #ffffff09;
+  transition:
+    transform .3s ease,
+    background .3s ease,
+    border-color .3s ease;
+}
+
+.baa-services-hub .baa-why-item:hover {
+  transform: translateY(-5px);
+  background: #ffffff13;
+  border-color: #d7aa3580;
+}
+
+.baa-services-hub .baa-why-item b {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--baa-gold);
+  font: 800 19px Manrope, sans-serif;
+}
+
+.baa-services-hub .baa-why-item strong {
+  display: block;
+  color: #fff;
+  font: 700 14px Manrope, sans-serif;
+  margin-bottom: 7px;
+}
+
+.baa-services-hub .baa-why-item span {
+  color: #c2cfdd;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* =====================================================
+   05 — PROCESS
+===================================================== */
+
+.baa-services-hub .baa-process {
+  padding: 95px 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, #d7aa3510, transparent 42%),
+    linear-gradient(180deg, #f7f9fb, #fff);
+}
+
+.baa-services-hub .baa-process .baa-section-heading {
+  max-width: 760px;
+}
+
+.baa-services-hub .baa-process-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin-top: 55px;
+}
+
+.baa-services-hub .baa-process-grid::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  left: 12.5%;
+  right: 12.5%;
+  height: 2px;
+  background: linear-gradient(90deg, #c59a36, #e5d5a8, #c59a36);
+}
+
+.baa-services-hub .baa-process-step {
+  position: relative;
+  padding: 0 23px;
+  text-align: center;
+  transition: transform .3s ease;
+}
+
+.baa-services-hub .baa-process-step:hover {
+  transform: translateY(-6px);
+}
+
+.baa-services-hub .baa-process-number {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 53px;
+  height: 53px;
+  margin: 0 auto 23px;
+  border: 1px solid #d9bd76;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #d7aa35 0 5px, transparent 6px),
+    #102744;
+  box-shadow: 0 0 0 7px #f4eddd, 0 8px 20px #10274422;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.baa-services-hub .baa-process-step:hover .baa-process-number {
+  transform: scale(1.09);
+  box-shadow: 0 0 0 9px #f4eddd, 0 12px 25px #10274430;
+}
+
+.baa-services-hub .baa-process-step > span {
+  display: block;
+  color: #a27a19;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .16em;
+  margin-bottom: 11px;
+}
+
+.baa-services-hub .baa-process-step h3 {
+  color: var(--baa-ink);
+  font-size: 19px;
+  margin: 0 0 9px;
+}
+
+.baa-services-hub .baa-process-step p {
+  max-width: 230px;
+  margin: 0 auto;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =====================================================
+   06 — FINAL CTA
+===================================================== */
+
+.baa-services-hub .baa-final-cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 90px 24px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 75% 0%, #29496c 0%, transparent 45%),
+    linear-gradient(120deg, #081a2e, #17365d);
+}
+
+.baa-services-hub .baa-final-cta::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -160px;
+  top: -280px;
+  width: 550px;
+  height: 550px;
+  border: 1px solid #d7aa3530;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 40px #d7aa3509,
+    0 0 0 80px #d7aa3505;
+}
+
+.baa-services-hub .baa-final-cta h2 {
+  max-width: 800px;
+  margin: 0 auto 18px;
+  color: #fff;
+  font-size: clamp(32px, 4.2vw, 49px);
+}
+
+.baa-services-hub .baa-final-cta h2 span {
+  color: var(--baa-gold);
+}
+
+.baa-services-hub .baa-final-cta > .baa-wrap > p:not(.baa-eyebrow) {
+  max-width: 650px;
+  margin: 0 auto 28px;
+  color: #d0dbe6;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.baa-services-hub .baa-final-cta .baa-eyebrow {
+  justify-content: center;
+}
+
+.baa-services-hub .baa-final-cta .baa-actions {
+  justify-content: center;
+}
+
+/* =====================================================
+   ACCESSIBILITY
+===================================================== */
+
+.baa-services-hub a:focus-visible {
+  outline: 3px solid #3987c3;
+  outline-offset: 4px;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+  .baa-services-hub .baa-hero-grid {
+    gap: 35px;
+  }
+
+  .baa-services-hub .baa-why-grid {
+    gap: 40px;
+  }
+
+  .baa-services-hub .baa-service-content {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 800px) {
+  .baa-services-hub .baa-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .baa-services-hub .baa-hero-visual {
+    min-height: 350px;
+  }
+
+  .baa-services-hub .baa-intro-grid,
+  .baa-services-hub .baa-why-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .baa-services-hub .baa-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 0;
+  }
+
+  .baa-services-hub .baa-process-grid::before {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .baa-services-hub .baa-wrap {
+    width: calc(100% - 36px);
+  }
+
+  .baa-services-hub .baa-hero {
+    padding: 65px 0 50px;
+  }
+
+  .baa-services-hub .baa-hero h1 {
+    font-size: clamp(38px, 10.5vw, 49px);
+  }
+
+  .baa-services-hub .baa-hero-copy > p:not(.baa-eyebrow) {
+    font-size: 14px;
+  }
+
+  .baa-services-hub .baa-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .baa-services-hub .baa-actions .baa-btn {
+    width: 100%;
+  }
+
+  .baa-services-hub .baa-hero-visual {
+    min-height: 300px;
+  }
+
+  .baa-services-hub .baa-visual-panel {
+    width: 88%;
+    padding: 22px;
+  }
+
+  .baa-services-hub .baa-visual-orbit {
+    width: 250px;
+  }
+
+  .baa-services-hub .baa-float-note {
+    left: 0;
+    bottom: 0;
+  }
+
+  .baa-services-hub .baa-intro,
+  .baa-services-hub .baa-services,
+  .baa-services-hub .baa-process {
+    padding: 65px 0;
+  }
+
+  .baa-services-hub .baa-intro-grid {
+    gap: 24px;
+  }
+
+  .baa-services-hub .baa-intro-copy {
+    padding-left: 20px;
+  }
+
+  .baa-services-hub .baa-service-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .baa-services-hub .baa-service-visual {
+    min-height: 210px;
+  }
+
+  .baa-services-hub .baa-service-content {
+    padding: 24px;
+  }
+
+  .baa-services-hub .baa-service-content h3 {
+    font-size: 22px;
+  }
+
+  .baa-services-hub .baa-why {
+    padding: 65px 0;
+  }
+
+  .baa-services-hub .baa-why-grid-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .baa-services-hub .baa-why-item {
+    min-height: 130px;
+    padding: 17px;
+  }
+
+  .baa-services-hub .baa-process-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 38px;
+  }
+
+  .baa-services-hub .baa-process-step {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    column-gap: 17px;
+    text-align: left;
+    padding: 0;
+  }
+
+  .baa-services-hub .baa-process-number {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    margin: 0;
+  }
+
+  .baa-services-hub .baa-process-step > span,
+  .baa-services-hub .baa-process-step h3,
+  .baa-services-hub .baa-process-step p {
+    grid-column: 2;
+  }
+
+  .baa-services-hub .baa-process-step > span {
+    margin-bottom: 4px;
+  }
+
+  .baa-services-hub .baa-process-step h3 {
+    margin-bottom: 5px;
+  }
+
+  .baa-services-hub .baa-process-step p {
+    max-width: none;
+    margin: 0;
+  }
+
+  .baa-services-hub .baa-final-cta {
+    padding: 65px 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .baa-services-hub .baa-why-grid-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .baa-services-hub *,
+  .baa-services-hub *::before,
+  .baa-services-hub *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .baa-services-hub .baa-service-card:hover,
+  .baa-services-hub .baa-btn:hover,
+  .baa-services-hub .baa-process-step:hover,
+  .baa-services-hub .baa-service-card:hover .baa-service-visual .baa-card-image {
+    transform: none;
+  }
+}
+</style>
+
+<main class="baa-services-hub">
+
+  <!-- 01. HERO -->
+  <section class="baa-hero">
+    <div class="baa-wrap baa-hero-grid">
+
+      <div class="baa-hero-copy">
+        <p class="baa-eyebrow">BUSINESS SUPPORT SERVICES · UAE</p>
+
+        <h1>
+          Practical support for the work behind your <span>business.</span>
+        </h1>
+
+        <p>
+          From accounting and bookkeeping to digital marketing and business documentation, Bayt Al Arqam brings together practical support services to help businesses organise essential work and manage their evolving requirements.
+        </p>
+
+        <div class="baa-actions">
+          <a class="baa-btn baa-btn-gold" href="#baa-all-services">
+            Explore our services <span>→</span>
+          </a>
+
+          <a class="baa-btn baa-btn-outline" href="/contact/">
+            Discuss your requirements
+          </a>
+        </div>
+
+        <div class="baa-hero-note">
+          Practical business support for companies in Dubai and across the UAE
+        </div>
+      </div>
+
+      <div class="baa-hero-visual" aria-hidden="true">
+        <div class="baa-visual-orbit"></div>
+
+        <div class="baa-visual-panel">
+          <div class="baa-visual-top">
+            <span>BAYT AL ARQAM / BUSINESS SUPPORT</span>
+            <span class="baa-visual-logo">B</span>
+          </div>
+
+          <h3>Business support, brought together.</h3>
+
+          <div class="baa-visual-grid">
+            <div class="baa-visual-item">
+              <strong>01</strong>
+              <span>Accounting</span>
+            </div>
+            <div class="baa-visual-item">
+              <strong>02</strong>
+              <span>Digital Marketing</span>
+            </div>
+            <div class="baa-visual-item">
+              <strong>03</strong>
+              <span>Company Profile</span>
+            </div>
+            <div class="baa-visual-item">
+              <strong>04</strong>
+              <span>Procurement</span>
+            </div>
+          </div>
+
+          <div class="baa-visual-bottom">
+            <span>ORGANISE</span>
+            <span>SUPPORT</span>
+            <span>GROW</span>
+          </div>
+        </div>
+
+        <div class="baa-float-note">
+          A considered approach to business support
+          <span>Services shaped around your requirements</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 02. INTRODUCTION -->
+  <section class="baa-intro">
+    <div class="baa-wrap baa-intro-grid">
+
+      <div>
+        <p class="baa-eyebrow">OUR APPROACH</p>
+
+        <h2>
+          Business support services, <span>tailored to your needs.</span>
+        </h2>
+      </div>
+
+      <div class="baa-intro-copy">
+        <p>
+          Running a business involves more than delivering products or services. Financial records, online visibility, company presentations and procurement documentation all play a role in day-to-day operations.
+        </p>
+
+        <p>
+          Bayt Al Arqam brings these service areas together in one place. Start with the support you need today, or discuss how different services may fit your business requirements.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 03. ALL SERVICES -->
+  <section class="baa-services" id="baa-all-services">
+    <div class="baa-wrap">
+
+      <div class="baa-section-heading">
+        <p class="baa-eyebrow">WHAT WE OFFER</p>
+
+        <h2>
+          Four service areas. <span>One practical approach.</span>
+        </h2>
+
+        <p>
+          Explore our business support services and find the area that aligns with your current priorities. Each service can be discussed individually, with the scope shaped around your requirements.
+        </p>
+      </div>
+
+      <div class="baa-service-grid">
+
+        <!-- ACCOUNTING -->
+        <article class="baa-service-card">
+
+          <div class="baa-service-visual visual-accounting">
+            <img class="baa-card-image" src="https://baytalarqam.com/wp-content/uploads/2026/11/Corporate-Analytics-by-the-Skyline-1.png" alt="Accounting and bookkeeping workspace with financial reports and business analytics" loading="lazy" decoding="async">
+            <span class="visual-label">01 / FINANCIAL MANAGEMENT</span>
+
+            <div class="visual-art">
+              <div>
+                <strong>Accounting<br>&amp; Bookkeeping</strong>
+                <small>RECORDS · REPORTING · RECONCILIATION</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="baa-service-content">
+            <span class="baa-service-index">01 — FINANCIAL SUPPORT</span>
+
+            <h3>Accounting &amp; Bookkeeping</h3>
+
+            <p>
+              Keep your financial records organised with practical bookkeeping, financial reporting and reconciliation support. We help businesses maintain clear records and understand their financial information.
+            </p>
+
+            <ul class="baa-service-list">
+              <li>Bookkeeping and financial record maintenance</li>
+              <li>Financial reporting and summaries</li>
+              <li>Account reconciliation</li>
+              <li>Organised financial documentation</li>
+            </ul>
+
+            <a class="baa-service-link" href="/services/accounting-bookkeeping/">
+              EXPLORE ACCOUNTING SERVICES <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- DIGITAL MARKETING -->
+        <article class="baa-service-card">
+
+          <div class="baa-service-visual visual-marketing">
+            <img class="baa-card-image" src="https://baytalarqam.com/wp-content/uploads/2026/11/Digital-Marketing-Analytics-Workspace.png" alt="Digital marketing and SEO analytics displayed on a laptop in a modern workspace" loading="lazy" decoding="async">
+            <span class="visual-label">02 / DIGITAL PRESENCE</span>
+
+            <div class="visual-art">
+              <div>
+                <strong>Digital Marketing<br>&amp; SEO</strong>
+                <small>SEARCH · SOCIAL · CAMPAIGNS</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="baa-service-content">
+            <span class="baa-service-index">02 — DIGITAL SUPPORT</span>
+
+            <h3>Digital Marketing &amp; SEO</h3>
+
+            <p>
+              Strengthen your online presence through search engine optimisation and digital marketing support. We help improve website visibility, reach relevant audiences and build a more consistent digital presence.
+            </p>
+
+            <ul class="baa-service-list">
+              <li>Search engine optimisation (SEO)</li>
+              <li>Digital marketing strategy and campaign support</li>
+              <li>Website and content optimisation</li>
+              <li>Performance tracking and reporting</li>
+            </ul>
+
+            <a class="baa-service-link" href="/services/digital-marketing-seo/">
+              EXPLORE DIGITAL MARKETING <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- COMPANY PROFILE -->
+        <article class="baa-service-card">
+
+          <div class="baa-service-visual visual-profile">
+            <img class="baa-card-image" src="https://baytalarqam.com/wp-content/uploads/2026/11/Professional-Company-Profile-Workspace.png" alt="Professional company profile and corporate presentation workspace" loading="lazy" decoding="async">
+            <span class="visual-label">03 / BUSINESS PRESENTATION</span>
+
+            <div class="visual-art">
+              <div>
+                <strong>Company Profile<br>Development</strong>
+                <small>BRAND · CONTENT · PRESENTATION</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="baa-service-content">
+            <span class="baa-service-index">03 — BUSINESS DOCUMENTATION</span>
+
+            <h3>Company Profile Development</h3>
+
+            <p>
+              Present your business professionally with a well-structured company profile. We help organise your organisation's services, capabilities and business information into a clear, engaging business document.
+            </p>
+
+            <ul class="baa-service-list">
+              <li>Company profile design and development</li>
+              <li>Business introduction and service presentation</li>
+              <li>Corporate capability and expertise documentation</li>
+              <li>Professional layout and content structuring</li>
+            </ul>
+
+            <a class="baa-service-link" href="/services/company-profile-development/">
+              EXPLORE COMPANY PROFILE <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- PROCUREMENT -->
+        <article class="baa-service-card">
+
+          <div class="baa-service-visual visual-procurement">
+            <img class="baa-card-image" src="https://baytalarqam.com/wp-content/uploads/2026/11/Procurement-Tender-Documentation-Workspace.png" alt="Procurement and tender documentation workspace with organised business files" loading="lazy" decoding="async">
+            <span class="visual-label">04 / PROCUREMENT SUPPORT</span>
+
+            <div class="visual-art">
+              <div>
+                <strong>Procurement<br>&amp; Tender</strong>
+                <small>DOCUMENTS · PROPOSALS · SUBMISSIONS</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="baa-service-content">
+            <span class="baa-service-index">04 — PROCUREMENT DOCUMENTATION</span>
+
+            <h3>Procurement &amp; Tender Documentation</h3>
+
+            <p>
+              Prepare and organise professional procurement and tender documentation with structured support for bid submissions, proposal formatting and essential business documents.
+            </p>
+
+            <ul class="baa-service-list">
+              <li>Tender and bid documentation preparation</li>
+              <li>RFP and RFQ document support</li>
+              <li>Technical and commercial proposal formatting</li>
+              <li>Document organisation and submission readiness</li>
+            </ul>
+
+            <a class="baa-service-link" href="/services/procurement-tender-documentation/">
+              EXPLORE PROCUREMENT SERVICES <span>→</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. WHY BAYT AL ARQAM -->
+  <section class="baa-why">
+    <div class="baa-wrap baa-why-grid">
+
+      <div class="baa-why-copy">
+        <p class="baa-eyebrow">WHY BAYT AL ARQAM</p>
+
+        <h2>
+          The support behind your business, <span>in one place.</span>
+        </h2>
+
+        <p>
+          Different business requirements often need different kinds of support. Our service areas bring together financial administration, digital presence and business documentation, giving you a practical starting point for the work that needs attention.
+        </p>
+
+        <p>
+          We begin by understanding your requirements and agreeing on the appropriate scope before work starts.
+        </p>
+      </div>
+
+      <div class="baa-why-grid-list">
+
+        <div class="baa-why-item">
+          <b>01</b>
+          <strong>Practical service scope</strong>
+          <span>Support shaped around the requirements and work involved.</span>
+        </div>
+
+        <div class="baa-why-item">
+          <b>02</b>
+          <strong>Clear communication</strong>
+          <span>Discuss the requirements, deliverables and next steps.</span>
+        </div>
+
+        <div class="baa-why-item">
+          <b>03</b>
+          <strong>Organised delivery</strong>
+          <span>Keep the agreed work and supporting information structured.</span>
+        </div>
+
+        <div class="baa-why-item">
+          <b>04</b>
+          <strong>Business-focused support</strong>
+          <span>Choose the service areas that align with your priorities.</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. HOW WE WORK -->
+  <section class="baa-process">
+    <div class="baa-wrap">
+
+      <div class="baa-section-heading">
+        <p class="baa-eyebrow">HOW WE WORK</p>
+
+        <h2>
+          A clear process. <span>Agreed from the start.</span>
+        </h2>
+
+        <p>
+          We keep the process straightforward, with a shared understanding of your requirements, the work involved and the expected deliverables.
+        </p>
+      </div>
+
+      <div class="baa-process-grid">
+
+        <article class="baa-process-step">
+          <div class="baa-process-number"></div>
+          <span>STEP 01</span>
+          <h3>Understand</h3>
+          <p>Tell us about your business, current requirements and the support you are looking for.</p>
+        </article>
+
+        <article class="baa-process-step">
+          <div class="baa-process-number"></div>
+          <span>STEP 02</span>
+          <h3>Plan</h3>
+          <p>Discuss the relevant service, required information, scope and deliverables.</p>
+        </article>
+
+        <article class="baa-process-step">
+          <div class="baa-process-number"></div>
+          <span>STEP 03</span>
+          <h3>Deliver</h3>
+          <p>Carry out the agreed work based on the requirements and information provided.</p>
+        </article>
+
+        <article class="baa-process-step">
+          <div class="baa-process-number"></div>
+          <span>STEP 04</span>
+          <h3>Review</h3>
+          <p>Review the completed work and discuss any agreed next steps.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. FINAL CTA -->
+  <section class="baa-final-cta">
+    <div class="baa-wrap">
+
+      <p class="baa-eyebrow">LET'S START A CONVERSATION</p>
+
+      <h2>
+        Not sure which service is right for <span>your business?</span>
+      </h2>
+
+      <p>
+        Tell us what you are working on and what kind of support you need. We will discuss your requirements and the most relevant next steps.
+      </p>
+
+      <div class="baa-actions">
+        <a class="baa-btn baa-btn-gold" href="/contact/">
+          Discuss your requirements <span>→</span>
+        </a>
+
+        <a class="baa-btn baa-btn-outline" href="/about/">
+          Get to know Bayt Al Arqam
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>

@@ -1,0 +1,335 @@
+/* =====================================================
+   SERVICES PAGE — FULL WIDTH LAYOUT CORRECTION
+===================================================== */
+
+
+/* =========================================
+   SERVICES PAGE — PREMIUM BUTTON EFFECT
+   Matches Digital Marketing page
+========================================= */
+
+
+/* ============================================
+   BAYT AL ARQAM — SERVICES PAGE BUTTON FIX
+   Match Digital Marketing button appearance
+============================================ */
+
+/* Shared button styling */
+body:has(.baa-services-hub) .baa-services-hub a.btn,
+body:has(.baa-services-hub) .baa-services-hub a.btn-gold,
+body:has(.baa-services-hub) .baa-services-hub a.btn-outline {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    min-height: 50px !important;
+    padding: 14px 23px !important;
+    border-radius: 5px !important;
+    font-family: Inter, Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    line-height: 1.3 !important;
+    text-decoration: none !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    cursor: pointer !important;
+    transition:
+        transform .22s ease,
+        box-shadow .22s ease,
+        background .22s ease,
+        border-color .22s ease !important;
+}
+
+/* PRIMARY — GOLD BUTTON */
+body:has(.baa-services-hub) .baa-services-hub a.btn-gold {
+    color: #102744 !important;
+    background: linear-gradient(
+        135deg,
+        #e4bd55 0%,
+        #d7aa35 58%,
+        #c99720 100%
+    ) !important;
+    border: 1px solid #f4d98a !important;
+    box-shadow: 0 8px 20px rgba(215,170,53,.30) !important;
+}
+
+body:has(.baa-services-hub) .baa-services-hub a.btn-gold:hover {
+    color: #102744 !important;
+    background: linear-gradient(
+        135deg,
+        #f4d982,
+        #e6bd56
+    ) !important;
+    border-color: #f7e3aa !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 14px 30px rgba(215,170,53,.38) !important;
+}
+
+/* SECONDARY — OUTLINE BUTTON */
+body:has(.baa-services-hub) .baa-services-hub a.btn-outline {
+    color: #ffffff !important;
+    background: rgba(255,255,255,.05) !important;
+    border: 1px solid rgba(255,255,255,.45) !important;
+    box-shadow: none !important;
+}
+
+body:has(.baa-services-hub) .baa-services-hub a.btn-outline:hover {
+    color: #102744 !important;
+    background: #ffffff !important;
+    border-color: #ffffff !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 12px 26px rgba(0,0,0,.20) !important;
+}
+
+/* Keyboard focus */
+body:has(.baa-services-hub) .baa-services-hub a.btn:focus-visible {
+    outline: 3px solid #3987c3 !important;
+    outline-offset: 4px !important;
+}
+
+/* Mobile button sizing */
+@media(max-width:540px) {
+    body:has(.baa-services-hub) .baa-services-hub .hero-actions a.btn,
+    body:has(.baa-services-hub) .baa-services-hub .cta a.btn {
+        width: 100% !important;
+    }
+}
+
+/* Reduced motion */
+@media(prefers-reduced-motion:reduce) {
+    body:has(.baa-services-hub) .baa-services-hub a.btn {
+        transition: none !important;
+    }
+
+    body:has(.baa-services-hub) .baa-services-hub a.btn:hover {
+        transform: none !important;
+    }
+}
+
+
+/* Break the page out of Sydney's constrained content area */
+body:has(.baa-services-hub) #content,
+body:has(.baa-services-hub) .site-content,
+body:has(.baa-services-hub) .content-wrapper,
+body:has(.baa-services-hub) #primary,
+body:has(.baa-services-hub) .content-area,
+body:has(.baa-services-hub) .post-wrap,
+body:has(.baa-services-hub) .hentry,
+body:has(.baa-services-hub) .entry-content,
+body:has(.baa-services-hub) .site-content > .container,
+body:has(.baa-services-hub) .site-content .container {
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    float: none !important;
+}
+
+/* Full viewport page width */
+body:has(.baa-services-hub) .baa-services-hub {
+    display: block;
+    position: relative;
+    left: 50%;
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: -50vw !important;
+    margin-right: 0 !important;
+    overflow: hidden;
+}
+
+/* Keep actual content aligned and premium */
+.baa-services-hub .baa-wrap {
+    width: min(1160px, calc(100% - 64px)) !important;
+    max-width: 1160px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Desktop spacing refinement */
+@media (min-width: 1200px) {
+    .baa-services-hub .baa-wrap {
+        width: min(1160px, calc(100% - 100px)) !important;
+    }
+}
+
+/* Tablet */
+@media (max-width: 800px) {
+    .baa-services-hub .baa-wrap {
+        width: calc(100% - 48px) !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+    .baa-services-hub .baa-wrap {
+        width: calc(100% - 36px) !important;
+    }
+}
+
+
+/* Contact hero CTA contrast and interaction */
+
+.baa-contact-hero .baa-contact-hero-button {
+  color: #102744 !important;
+  background: #f5c400 !important;
+  border: 1px solid #f5c400 !important;
+  text-decoration: none !important;
+}
+
+.baa-contact-hero .baa-contact-hero-button:hover {
+  color: #102744 !important;
+  background: #ffda39 !important;
+  border-color: #ffda39 !important;
+}
+
+.baa-contact-hero .baa-contact-hero-button.secondary {
+  color: #ffffff !important;
+  background: transparent !important;
+  border-color: rgba(255,255,255,.4) !important;
+}
+
+.baa-contact-hero .baa-contact-hero-button.secondary:hover {
+  color: #f5c400 !important;
+  background: rgba(255,255,255,.08) !important;
+  border-color: #f5c400 !important;
+}
+
+
+/* =====================================================
+   BAYT AL ARQAM — SERVICES PAGE
+   FIX: REMOVE GAP ABOVE FOOTER
+===================================================== */
+
+body:has(.baa-services-hub) .entry-content > .wp-block-html:has(.baa-services-hub) {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+body:has(.baa-services-hub) .baa-services-hub {
+    margin-bottom: 0 !important;
+}
+
+body:has(.baa-services-hub) .site-footer {
+    margin-top: 0 !important;
+}
+
+
+/* =====================================================
+   BAYT AL ARQAM — SERVICES HUB
+   BUTTON REFINEMENT
+   Match Digital Marketing page appearance
+===================================================== */
+
+/* Base button */
+body:has(.baa-services-hub) .baa-services-hub .baa-actions .baa-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+
+    min-height: 52px !important;
+    padding: 14px 24px !important;
+
+    border-radius: 5px !important;
+    font-family: Inter, Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    line-height: 1.3 !important;
+
+    text-decoration: none !important;
+    text-transform: none !important;
+    text-shadow: none !important;
+
+    opacity: 1 !important;
+    cursor: pointer !important;
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        color .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease !important;
+}
+
+/* GOLD PRIMARY BUTTON */
+body:has(.baa-services-hub) .baa-services-hub .baa-actions .baa-btn-gold,
+body:has(.baa-services-hub) .baa-services-hub .baa-actions .baa-btn-gold:visited {
+    color: #102744 !important;
+
+    background: linear-gradient(
+        135deg,
+        #E8C66B 0%,
+        #D7AA35 58%,
+        #C99720 100%
+    ) !important;
+
+    border: 1px solid #F4D98A !important;
+    box-shadow: 0 9px 23px rgba(215,170,53,.30) !important;
+}
+
+/* Gold button hover */
+body:has(.baa-services-hub) .baa-services-hub .baa-actions .baa-btn-gold:hover {
+    color: #102744 !important;
+
+    background: linear-gradient(
+        135deg,
+        #F4D982,
+        #E6BD56
+    ) !important;
+
+    border-color: #F7E3AA !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 14px 30px rgba(215,170,53,.38) !important;
+}
+
+/* OUTLINE SECONDARY BUTTON */
+body:has(.baa-services-hub) .baa-services-hub .baa-actions .baa-btn-outline,
+body:has(.baa-services-hub) .baa-services-hub .baa-actions .baa-btn-outline:visited {
+    color: #FFFFFF !important;
+    background: rgba(255,255,255,.05) !important;
+
+    border: 1px solid rgba(255,255,255,.45) !important;
+    box-shadow: none !important;
+}
+
+/* Outline hover */
+body:has(.baa-services-hub) .baa-services-hub .baa-actions .baa-btn-outline:hover {
+    color: #102744 !important;
+    background: #FFFFFF !important;
+
+    border-color: #FFFFFF !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 12px 26px rgba(0,0,0,.20) !important;
+}
+
+/* Keep arrow and nested text consistent */
+body:has(.baa-services-hub) .baa-services-hub .baa-actions .baa-btn span {
+    color: inherit !important;
+}
+
+/* Keyboard accessibility */
+body:has(.baa-services-hub) .baa-services-hub .baa-btn:focus-visible {
+    outline: 3px solid #3987C3 !important;
+    outline-offset: 4px !important;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    body:has(.baa-services-hub) .baa-services-hub .baa-actions .baa-btn {
+        width: 100% !important;
+        min-height: 52px !important;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    body:has(.baa-services-hub) .baa-services-hub .baa-btn {
+        transition: none !important;
+    }
+
+    body:has(.baa-services-hub) .baa-services-hub .baa-btn:hover {
+        transform: none !important;
+    }
+}

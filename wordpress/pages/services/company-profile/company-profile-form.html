@@ -1,0 +1,445 @@
+<style id="baa-company-enquiry-styles">
+body:has(.baa-company-enquiry) .entry-header,body:has(.baa-company-enquiry) .page-header{display:none!important}
+body:has(.baa-company-enquiry) #secondary,body:has(.baa-company-enquiry) .widget-area{display:none!important}
+body:has(.baa-company-enquiry) #primary,body:has(.baa-company-enquiry) .content-area{float:none!important;width:100%!important;max-width:100%!important}
+body:has(.baa-company-enquiry) .site-content .container{width:min(100% - 40px,1320px)!important;max-width:1320px!important;padding:0!important}
+body:has(.baa-company-enquiry) .site-content{padding-top:0!important}
+body:has(.baa-company-enquiry) .entry-content{margin:0!important}
+.baa-company-enquiry{--ink:#102744;--navy:#17365d;--gold:#d7aa35;--muted:#64748b;--line:#e2e8f0;color:#172b4d;font:400 16px/1.7 Inter,Arial,sans-serif;max-width:100%;overflow:hidden}
+.baa-company-enquiry *{box-sizing:border-box}
+.baa-company-enquiry h1,.baa-company-enquiry h2,.baa-company-enquiry h3{font-family:Manrope,Inter,Arial,sans-serif;font-weight:750;letter-spacing:-.035em;line-height:1.14;margin:0 0 15px;color:var(--ink)}
+.baa-company-enquiry h1{font-size:clamp(2.5rem,4.6vw,4.25rem);color:#fff;letter-spacing:-.05em}
+.baa-company-enquiry h2{font-size:clamp(1.5rem,2.5vw,2rem)}
+.baa-company-enquiry p{color:var(--muted);margin:0 0 15px}
+.baa-company-enquiry .hero{position:relative;isolation:isolate;overflow:hidden;padding:65px clamp(22px,6vw,78px);background:radial-gradient(ellipse at 78% 20%,#42618180,transparent 38%),linear-gradient(120deg,#081a30,#102744 58%,#1b4168);border-radius:0 0 18px 18px}
+.baa-company-enquiry .hero:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,transparent 49.5%,#ffffff0b 50%,transparent 50.5%),linear-gradient(0deg,transparent 49.5%,#ffffff0b 50%,transparent 50.5%);background-size:60px 60px;mask-image:linear-gradient(90deg,transparent,#000)}
+.baa-company-enquiry .eyebrow{font-size:.68rem;letter-spacing:.18em;font-weight:850;color:var(--gold);margin:0 0 15px;text-transform:uppercase}
+.baa-company-enquiry .hero p:last-child{max-width:700px;color:#d4dfeb;font-size:1rem;margin:0}
+.baa-company-enquiry .main{display:grid;grid-template-columns:.78fr 1.22fr;gap:clamp(24px,4vw,54px);padding:clamp(42px,6vw,76px) clamp(18px,4vw,52px) 85px;align-items:start}
+.baa-company-enquiry .side{position:sticky;top:35px;padding:30px;background:linear-gradient(145deg,#102744,#1b4168);border-radius:12px;box-shadow:0 20px 50px #10274425}
+.baa-company-enquiry .side h2{color:#fff;font-size:1.55rem}
+.baa-company-enquiry .side>p{color:#c9d6e3;font-size:.88rem}
+.baa-company-enquiry .step{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:17px 0;border-top:1px solid #ffffff25}
+.baa-company-enquiry .step>span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#d7aa3522;color:#e6c66b;font-size:.7rem;font-weight:850}
+.baa-company-enquiry .step strong{display:block;color:#fff;font:700 .92rem Manrope;margin:1px 0 4px}
+.baa-company-enquiry .step small{display:block;color:#c1cfdd;font-size:.77rem;line-height:1.6}
+.baa-company-enquiry .side-contact{margin-top:18px;padding-top:18px;border-top:1px solid #ffffff25;color:#c1cfdd;font-size:.8rem}
+.baa-company-enquiry .side-contact a{color:#f0cd70;font-weight:700;text-decoration:none}
+.baa-company-enquiry .form-panel{padding:clamp(23px,3.5vw,42px);background:#fff;border:1px solid #e5eaf0;border-radius:12px;box-shadow:0 18px 48px #10274412}
+.baa-company-enquiry .form-panel>p{font-size:.9rem;margin-bottom:25px}
+.baa-company-enquiry .wpforms-container{margin:0!important}
+.baa-company-enquiry .wpforms-container .wpforms-field{padding:10px 0!important}
+.baa-company-enquiry .wpforms-container .wpforms-field-label{font:700 .84rem/1.5 Inter,sans-serif!important;color:#17365d!important;margin-bottom:7px!important}
+.baa-company-enquiry .wpforms-container input:not([type=checkbox]):not([type=radio]),.baa-company-enquiry .wpforms-container select,.baa-company-enquiry .wpforms-container textarea{width:100%!important;max-width:100%!important;min-height:48px!important;border:1px solid #dce3ea!important;border-radius:5px!important;background:#fbfcfd!important;padding:12px 14px!important;color:#172b4d!important;font:400 .88rem Inter,sans-serif!important;box-shadow:none!important}
+.baa-company-enquiry .wpforms-container textarea{min-height:125px!important}
+.baa-company-enquiry .wpforms-container input:focus,.baa-company-enquiry .wpforms-container select:focus,.baa-company-enquiry .wpforms-container textarea:focus{border-color:#b58b28!important;box-shadow:0 0 0 3px #d7aa3525!important;outline:none!important}
+.baa-company-enquiry .wpforms-container .wpforms-field-description{font-size:.74rem!important;color:#78889a!important}
+.baa-company-enquiry .wpforms-container .wpforms-submit{min-height:49px!important;padding:13px 24px!important;border:1px solid #e4c56d!important;border-radius:5px!important;background:linear-gradient(135deg,#e7c86d,#d7aa35 60%,#c79520)!important;color:#102744!important;font:800 .9rem Inter,sans-serif!important;box-shadow:0 8px 20px #d7aa3530!important;transition:transform .2s,box-shadow .2s!important}
+.baa-company-enquiry .wpforms-container .wpforms-submit:hover{transform:translateY(-2px);box-shadow:0 13px 25px #d7aa3540!important}
+.baa-company-enquiry .wpforms-container .wpforms-field-checkbox label{font-size:.78rem!important;line-height:1.6!important;color:#64748b!important}
+.baa-company-enquiry .wpforms-container .wpforms-error{font-size:.76rem!important}
+.baa-company-enquiry .wpforms-confirmation-container-full{border:1px solid #c8dfd0!important;background:#f1f8f3!important;color:#24563a!important;border-radius:7px!important;padding:18px!important}
+@media(max-width:800px){.baa-company-enquiry .main{grid-template-columns:1fr;padding:35px 18px 65px}.baa-company-enquiry .side{position:static}.baa-company-enquiry .hero{padding:52px 24px}}
+@media(max-width:480px){.baa-company-enquiry .hero{padding:45px 19px}.baa-company-enquiry .main{padding:25px 12px 55px}.baa-company-enquiry .form-panel{padding:22px 17px}.baa-company-enquiry .side{padding:25px 21px}}
+@media(prefers-reduced-motion:reduce){.baa-company-enquiry *{transition:none!important}}
+
+/* Full-width layout alignment with the service enquiry pages */
+body.page-id-1628 .baa-company-enquiry{
+ width:100vw!important;max-width:none!important;position:relative!important;
+ left:50%!important;margin-left:-50vw!important;
+}
+body.page-id-1628 .baa-company-enquiry .hero{
+ padding:clamp(65px,7vw,92px) max(6vw,calc((100vw - 1160px)/2));
+ border-radius:0;
+}
+body.page-id-1628 .baa-company-enquiry .main{
+ max-width:1160px;margin:0 auto;
+ grid-template-columns:.78fr 1.22fr;
+ padding:clamp(48px,6vw,78px) 0 90px;
+}
+@media(max-width:800px){
+ body.page-id-1628 .baa-company-enquiry .main{grid-template-columns:1fr;padding:35px 22px 65px}
+ body.page-id-1628 .baa-company-enquiry .hero{padding:52px 24px}
+}
+@media(max-width:480px){
+ body.page-id-1628 .baa-company-enquiry .main{padding:25px 12px 55px}
+ body.page-id-1628 .baa-company-enquiry .hero{padding:45px 19px}
+}
+
+/* === Company enquiry form submit button — matching premium CTA === */
+body.page-id-1628 .baa-company-enquiry .wpforms-container button.wpforms-submit,
+body.page-id-1628 .baa-company-enquiry .wpforms-container input.wpforms-submit{
+ position:relative;min-height:55px!important;padding:15px 28px!important;
+ border:1px solid #f1d37d!important;border-radius:6px!important;
+ background:linear-gradient(115deg,#f0d98f 0%,#dfb94f 36%,#c99524 100%)!important;
+ color:#102744!important;font:800 .9rem/1.2 Inter,Arial,sans-serif!important;
+ letter-spacing:.005em!important;text-shadow:none!important;
+ box-shadow:0 7px 0 #946d19,0 13px 27px #d7aa3540,inset 0 1px 0 #fff8!important;
+ transition:transform .28s cubic-bezier(.2,.75,.25,1),box-shadow .28s,filter .28s!important;
+}
+body.page-id-1628 .baa-company-enquiry .wpforms-container button.wpforms-submit:hover,
+body.page-id-1628 .baa-company-enquiry .wpforms-container input.wpforms-submit:hover{
+ transform:translateY(-4px);filter:saturate(1.06);
+ box-shadow:0 7px 0 #946d19,0 20px 36px #d7aa3555,inset 0 1px 0 #fff!important;
+}
+body.page-id-1628 .baa-company-enquiry .wpforms-container button.wpforms-submit:active,
+body.page-id-1628 .baa-company-enquiry .wpforms-container input.wpforms-submit:active{
+ transform:translateY(2px);box-shadow:0 3px 0 #946d19,0 7px 15px #d7aa3535!important;
+}
+body.page-id-1628 .baa-company-enquiry .wpforms-container button.wpforms-submit:focus-visible,
+body.page-id-1628 .baa-company-enquiry .wpforms-container input.wpforms-submit:focus-visible{
+ outline:3px solid #6aa8d8!important;outline-offset:4px;
+}
+@media(max-width:540px){
+ body.page-id-1628 .baa-company-enquiry .wpforms-container button.wpforms-submit,
+ body.page-id-1628 .baa-company-enquiry .wpforms-container input.wpforms-submit{width:100%!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1628 .baa-company-enquiry .wpforms-container button.wpforms-submit,
+ body.page-id-1628 .baa-company-enquiry .wpforms-container input.wpforms-submit{transition:none!important}
+}
+
+
+/* Match the service CTA button treatment */
+body.page-id-1628 .baa-company-enquiry .wpforms-container button.wpforms-submit,
+body.page-id-1628 .baa-company-enquiry .wpforms-container input.wpforms-submit{
+ min-height:45px!important;padding:12px 20px!important;border:1px solid #d9ad37!important;
+ border-radius:3px!important;background:#d9ad37!important;color:#102744!important;
+ font:700 .8rem/1.2 Inter,Arial,sans-serif!important;letter-spacing:0!important;
+ text-shadow:none!important;box-shadow:0 3px 8px #10274418!important;
+ transform:none;transition:background .2s,border-color .2s,box-shadow .2s,transform .2s!important;
+}
+body.page-id-1628 .baa-company-enquiry .wpforms-container button.wpforms-submit:hover,
+body.page-id-1628 .baa-company-enquiry .wpforms-container input.wpforms-submit:hover{
+ background:#e5bf58!important;border-color:#e5bf58!important;
+ box-shadow:0 5px 12px #10274420!important;transform:translateY(-2px);
+}
+body.page-id-1628 .baa-company-enquiry .wpforms-container button.wpforms-submit:active,
+body.page-id-1628 .baa-company-enquiry .wpforms-container input.wpforms-submit:active{
+ transform:translateY(0);box-shadow:0 2px 5px #10274418!important;
+}
+
+</style>
+<style id="baa-company-enquiry-full-width-fix">
+/* Full-width enquiry background; keep the content grid centred */
+body.page-id-1569 .baa-company-enquiry{
+  width:100vw!important;
+  max-width:none!important;
+  position:relative!important;
+  left:50%!important;
+  margin-left:-50vw!important;
+  overflow:visible!important;
+}
+body.page-id-1569 .baa-company-enquiry .hero{
+  width:100%!important;
+  max-width:none!important;
+  padding-left:max(24px,calc((100vw - 1160px)/2))!important;
+  padding-right:max(24px,calc((100vw - 1160px)/2))!important;
+}
+body.page-id-1569 .baa-company-enquiry .main{
+  display:grid!important;
+  width:100vw!important;
+  max-width:none!important;
+  position:relative!important;
+  left:50%!important;
+  margin-left:-50vw!important;
+  grid-template-columns:minmax(24px,1fr) minmax(260px,360px) minmax(0,560px) minmax(24px,1fr)!important;
+  column-gap:36px!important;
+  align-items:start!important;
+  padding:clamp(42px,5vw,76px) 0 90px!important;
+  background:linear-gradient(180deg,#fff 0%,#f5f7fa 100%)!important;
+  box-sizing:border-box!important;
+}
+body.page-id-1569 .baa-company-enquiry .main>.side{
+  grid-column:2!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  position:sticky!important;
+  top:35px!important;
+  margin:0!important;
+}
+body.page-id-1569 .baa-company-enquiry .main>.form-panel{
+  grid-column:3!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  margin:0!important;
+}
+body.page-id-1569 .baa-company-enquiry .wpforms-container,
+body.page-id-1569 .baa-company-enquiry .wpforms-container form,
+body.page-id-1569 .baa-company-enquiry .wpforms-field-container,
+body.page-id-1569 .baa-company-enquiry .wpforms-field{
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  box-sizing:border-box!important;
+}
+body.page-id-1569 .baa-company-enquiry .wpforms-container input:not([type=checkbox]):not([type=radio]),
+body.page-id-1569 .baa-company-enquiry .wpforms-container select,
+body.page-id-1569 .baa-company-enquiry .wpforms-container textarea{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:800px){
+  body.page-id-1569 .baa-company-enquiry .hero{
+    padding:52px 24px!important;
+  }
+  body.page-id-1569 .baa-company-enquiry .main{
+    grid-template-columns:minmax(0,680px)!important;
+    justify-content:center!important;
+    row-gap:22px!important;
+    column-gap:0!important;
+    padding:35px 18px 65px!important;
+  }
+  body.page-id-1569 .baa-company-enquiry .main>.side,
+  body.page-id-1569 .baa-company-enquiry .main>.form-panel{
+    grid-column:1!important;
+    position:static!important;
+  }
+}
+@media(max-width:480px){
+  body.page-id-1569 .baa-company-enquiry .hero{padding:45px 19px!important}
+  body.page-id-1569 .baa-company-enquiry .main{padding:25px 12px 55px!important}
+  body.page-id-1569 .baa-company-enquiry .form-panel{padding:22px 17px!important}
+  body.page-id-1569 .baa-company-enquiry .side{padding:25px 21px!important}
+}
+</style>
+<style id="baa-company-enquiry-spacing-fix">
+/* Page 1569: remove theme spacing around the custom enquiry layout without changing its design */
+body.page-id-1569 #content,
+body.page-id-1569 .site-content,
+body.page-id-1569 .site-content > .container,
+body.page-id-1569 #primary,
+body.page-id-1569 .content-area,
+body.page-id-1569 .post-wrap,
+body.page-id-1569 article,
+body.page-id-1569 .content-inner,
+body.page-id-1569 .entry-content{
+  margin-top:0!important;
+  padding-top:0!important;
+}
+body.page-id-1569 .site-content,
+body.page-id-1569 .post-wrap,
+body.page-id-1569 article,
+body.page-id-1569 .content-inner,
+body.page-id-1569 .entry-content{
+  margin-bottom:0!important;
+  padding-bottom:0!important;
+}
+body.page-id-1569 .baa-company-enquiry{
+  margin-top:0!important;
+  margin-bottom:0!important;
+  padding-bottom:0!important;
+}
+body.page-id-1569 .baa-company-enquiry .main{
+  margin-bottom:0!important;
+  padding-bottom:clamp(48px,5vw,72px)!important;
+  background:linear-gradient(180deg,#fff 0%,#f5f7fa 100%)!important;
+}
+body.page-id-1569 #colophon{
+  margin-top:0!important;
+}
+</style>
+
+<style id="baa-company-profile-hero-visual">
+/* COMPANY PROFILE — editorial brand-book visual; scoped to page 1569 */
+body.page-id-1569 .baa-company-enquiry>.hero{
+  min-height:clamp(480px,43vw,590px)!important;
+  display:flex!important;flex-direction:column!important;justify-content:center!important;
+}
+body.page-id-1569 .baa-company-enquiry>.hero>.eyebrow,
+body.page-id-1569 .baa-company-enquiry>.hero>h1,
+body.page-id-1569 .baa-company-enquiry>.hero>p{
+  position:relative!important;z-index:4!important;max-width:min(620px,55%)!important;
+}
+body.page-id-1569 .baa-company-enquiry>.hero>h1{
+  font-size:clamp(2.8rem,5vw,4.45rem)!important;
+}
+body.page-id-1569 .baa-company-profile-art{
+  position:absolute!important;z-index:2!important;top:50%!important;
+  right:max(6%,calc((100vw - 1450px)/2))!important;
+  width:clamp(340px,37vw,520px)!important;height:clamp(300px,29vw,410px)!important;
+  transform:translateY(-48%)!important;pointer-events:none!important;
+}
+body.page-id-1569 .baa-company-profile-art .brandbook-glow{
+  position:absolute!important;inset:8% 5% 2% 10%!important;border-radius:50%!important;
+  background:radial-gradient(ellipse,rgba(215,170,53,.18),rgba(88,132,173,.1) 42%,transparent 72%)!important;
+  filter:blur(12px)!important;
+}
+body.page-id-1569 .baa-company-profile-art .brandbook{
+  position:absolute!important;top:8%!important;left:20%!important;width:61%!important;height:83%!important;
+  transform:rotate(-7deg)!important;transform-style:preserve-3d!important;
+  border:1px solid rgba(255,255,255,.3)!important;border-radius:5px!important;
+  background:linear-gradient(145deg,#f9f7f0 0%,#e9e5d9 100%)!important;
+  box-shadow:18px 25px 55px rgba(0,0,0,.34),inset 0 0 0 7px rgba(16,39,68,.045)!important;
+  animation:baaBrandbookFloat 7s ease-in-out infinite!important;
+}
+body.page-id-1569 .baa-company-profile-art .book-cover{
+  position:absolute!important;inset:0!important;overflow:hidden!important;padding:10% 9%!important;
+  background:linear-gradient(145deg,#f8f6ef,#e8e4d9)!important;
+}
+body.page-id-1569 .baa-company-profile-art .cover-rule{
+  width:34px!important;height:3px!important;margin-bottom:20%!important;background:#c69b36!important;
+}
+body.page-id-1569 .baa-company-profile-art .cover-brand{
+  color:#102744!important;font:800 9px/1.2 Inter,Arial,sans-serif!important;letter-spacing:.17em!important;text-transform:uppercase!important;
+}
+body.page-id-1569 .baa-company-profile-art .cover-title{
+  margin-top:14%!important;color:#102744!important;font:800 clamp(19px,2.1vw,28px)/1.08 Manrope,Inter,Arial,sans-serif!important;
+  letter-spacing:-.045em!important;
+}
+body.page-id-1569 .baa-company-profile-art .cover-subtitle{
+  margin-top:9px!important;color:#64748b!important;font:500 8px/1.5 Inter,Arial,sans-serif!important;letter-spacing:.08em!important;text-transform:uppercase!important;
+}
+body.page-id-1569 .baa-company-profile-art .cover-art{
+  position:absolute!important;right:9%!important;bottom:12%!important;width:70%!important;height:29%!important;
+  overflow:hidden!important;background:linear-gradient(135deg,#17365d,#315a7c)!important;
+}
+body.page-id-1569 .baa-company-profile-art .cover-art:before{
+  content:""!important;position:absolute!important;inset:0!important;
+  background:linear-gradient(145deg,transparent 45%,rgba(215,170,53,.9) 46% 47%,transparent 48%),
+    linear-gradient(35deg,transparent 54%,rgba(255,255,255,.18) 55% 56%,transparent 57%)!important;
+}
+body.page-id-1569 .baa-company-profile-art .cover-art:after{
+  content:""!important;position:absolute!important;left:12%!important;right:12%!important;bottom:16%!important;height:1px!important;
+  background:rgba(255,255,255,.45)!important;box-shadow:0 -12px rgba(255,255,255,.18),0 -24px rgba(255,255,255,.12)!important;
+}
+body.page-id-1569 .baa-company-profile-art .book-pages{
+  position:absolute!important;top:12%!important;left:15%!important;width:64%!important;height:82%!important;
+  border-radius:4px!important;background:#fff!important;transform:rotate(5deg) translate(20px,9px)!important;
+  box-shadow:10px 13px 35px rgba(0,0,0,.22)!important;
+  animation:baaPagesFloat 7s ease-in-out .35s infinite!important;
+}
+body.page-id-1569 .baa-company-profile-art .page-topline{
+  height:5px!important;width:42%!important;margin:18px 16px 15px!important;background:#d7aa35!important;
+}
+body.page-id-1569 .baa-company-profile-art .page-heading{
+  height:7px!important;width:65%!important;margin:0 16px 9px!important;background:#17365d!important;
+}
+body.page-id-1569 .baa-company-profile-art .page-copy{
+  height:3px!important;margin:0 16px 6px!important;background:#d7dde4!important;
+}
+body.page-id-1569 .baa-company-profile-art .page-copy.short{width:48%!important}
+body.page-id-1569 .baa-company-profile-art .page-copy.long{width:70%!important}
+body.page-id-1569 .baa-company-profile-art .page-image{
+  height:52px!important;margin:14px 16px 10px!important;border-radius:2px!important;
+  background:linear-gradient(130deg,#17365d,#54738d 58%,#d5b45e)!important;
+}
+body.page-id-1569 .baa-company-profile-art .floating-label{
+  position:absolute!important;display:flex!important;align-items:center!important;gap:8px!important;
+  padding:11px 14px!important;border:1px solid rgba(255,255,255,.23)!important;border-radius:8px!important;
+  background:rgba(13,37,63,.91)!important;box-shadow:0 14px 34px rgba(0,0,0,.25)!important;
+  color:#f4f7fb!important;font:600 10px/1.2 Inter,Arial,sans-serif!important;
+  backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important;
+}
+body.page-id-1569 .baa-company-profile-art .floating-label:before{
+  content:""!important;width:7px!important;height:7px!important;flex:none!important;border-radius:50%!important;
+  background:#d7aa35!important;box-shadow:0 0 12px rgba(215,170,53,.75)!important;
+}
+body.page-id-1569 .baa-company-profile-art .label-identity{top:7%!important;right:-2%!important;animation:baaBrandLabel 5.7s ease-in-out infinite!important}
+body.page-id-1569 .baa-company-profile-art .label-capabilities{bottom:8%!important;left:0!important;animation:baaBrandLabel 6.4s ease-in-out .7s infinite!important}
+body.page-id-1569 .baa-company-profile-art .brandbook-orbit{
+  position:absolute!important;border:1px solid rgba(215,170,53,.23)!important;border-radius:50%!important;
+  animation:baaBrandOrbit 24s linear infinite!important;
+}
+body.page-id-1569 .baa-company-profile-art .brandbook-orbit:after{
+  content:""!important;position:absolute!important;top:14%!important;left:12%!important;width:6px!important;height:6px!important;
+  border-radius:50%!important;background:#e7c15a!important;box-shadow:0 0 14px #e7c15a!important;
+}
+body.page-id-1569 .baa-company-profile-art .orbit-one{inset:-2% 0 0 -4%!important}
+body.page-id-1569 .baa-company-profile-art .orbit-two{inset:6% -5% -7% 7%!important;border-style:dashed!important;animation-direction:reverse!important;animation-duration:31s!important}
+@keyframes baaBrandbookFloat{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes baaPagesFloat{0%,100%{translate:0 0}50%{translate:0 7px}}
+@keyframes baaBrandLabel{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes baaBrandOrbit{to{rotate:360deg}}
+@media(max-width:1050px){
+ body.page-id-1569 .baa-company-enquiry>.hero{min-height:0!important;padding-top:64px!important;padding-bottom:64px!important}
+ body.page-id-1569 .baa-company-enquiry>.hero>.eyebrow,
+ body.page-id-1569 .baa-company-enquiry>.hero>h1,
+ body.page-id-1569 .baa-company-enquiry>.hero>p{max-width:100%!important}
+ body.page-id-1569 .baa-company-enquiry>.hero>.baa-company-profile-art{display:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1569 .baa-company-profile-art *,
+ body.page-id-1569 .baa-company-profile-art .brandbook,
+ body.page-id-1569 .baa-company-profile-art .book-pages{animation:none!important}
+}
+</style>
+<style id="baa-company-profile-constellation">
+body.page-id-1569 .baa-company-enquiry>.hero{min-height:clamp(480px,43vw,590px)!important;display:flex!important;flex-direction:column!important;justify-content:center!important}
+body.page-id-1569 .baa-company-enquiry>.hero>.eyebrow,body.page-id-1569 .baa-company-enquiry>.hero>h1,body.page-id-1569 .baa-company-enquiry>.hero>p{position:relative!important;z-index:5!important;max-width:min(620px,55%)!important}
+body.page-id-1569 .baa-company-enquiry>.hero>h1{font-size:clamp(2.8rem,5vw,4.45rem)!important}
+body.page-id-1569 .baa-profile-constellation{position:absolute!important;z-index:2!important;top:50%!important;right:max(5%,calc((100vw - 1480px)/2))!important;width:clamp(350px,39vw,550px)!important;height:clamp(320px,31vw,430px)!important;transform:translateY(-48%)!important;pointer-events:none!important}
+body.page-id-1569 .baa-profile-constellation .constellation-glow{position:absolute!important;inset:8%!important;border-radius:50%!important;background:radial-gradient(circle,rgba(215,170,53,.2),rgba(79,127,169,.13) 36%,transparent 70%)!important;filter:blur(18px)!important}
+body.page-id-1569 .baa-profile-constellation .constellation-lines{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;overflow:visible!important}
+body.page-id-1569 .baa-profile-constellation .constellation-lines path{fill:none!important;stroke:rgba(220,190,112,.5)!important;stroke-width:1.25!important;stroke-dasharray:5 8!important;animation:baaConstellationFlow 16s linear infinite!important}
+body.page-id-1569 .baa-profile-constellation .constellation-core{position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;width:132px!important;height:132px!important;border-radius:50%!important;display:grid!important;place-items:center!important;border:1px solid rgba(236,206,132,.72)!important;background:radial-gradient(circle at 35% 25%,#315779,#102744 70%)!important;box-shadow:0 0 0 12px rgba(215,170,53,.055),0 0 0 26px rgba(255,255,255,.035),0 18px 50px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.25)!important;animation:baaCoreBreath 5s ease-in-out infinite!important}
+body.page-id-1569 .baa-profile-constellation .core-monogram{color:#f0d27e!important;font:800 34px/1 Manrope,Inter,Arial,sans-serif!important;letter-spacing:-.08em!important}
+body.page-id-1569 .baa-profile-constellation .core-caption{position:absolute!important;bottom:26px!important;color:#e7edf4!important;font:700 7px/1 Inter,Arial,sans-serif!important;letter-spacing:.18em!important;text-transform:uppercase!important}
+body.page-id-1569 .baa-profile-constellation .profile-node{position:absolute!important;width:158px!important;min-height:92px!important;padding:15px 16px!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:12px!important;background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.065))!important;box-shadow:0 16px 38px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.12)!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;animation:baaNodeFloat 6s ease-in-out infinite!important}
+body.page-id-1569 .baa-profile-constellation .node-icon{display:grid!important;place-items:center!important;width:27px!important;height:27px!important;margin-bottom:9px!important;border-radius:8px!important;border:1px solid rgba(215,170,53,.5)!important;background:rgba(215,170,53,.13)!important;color:#f1d27a!important;font:700 12px/1 Inter,Arial,sans-serif!important}
+body.page-id-1569 .baa-profile-constellation .node-title{display:block!important;color:#fff!important;font:750 11px/1.2 Manrope,Inter,Arial,sans-serif!important}
+body.page-id-1569 .baa-profile-constellation .node-copy{display:block!important;margin-top:5px!important;color:#c8d5e2!important;font:400 8px/1.45 Inter,Arial,sans-serif!important}
+body.page-id-1569 .baa-profile-constellation .node-identity{top:4%!important;left:3%!important;animation-delay:-.4s!important}
+body.page-id-1569 .baa-profile-constellation .node-story{top:5%!important;right:0!important;animation-delay:-1.6s!important}
+body.page-id-1569 .baa-profile-constellation .node-capabilities{bottom:3%!important;left:2%!important;animation-delay:-2.5s!important}
+body.page-id-1569 .baa-profile-constellation .node-credibility{bottom:4%!important;right:0!important;animation-delay:-3.2s!important}
+body.page-id-1569 .baa-profile-constellation .constellation-ring{position:absolute!important;left:50%!important;top:50%!important;width:270px!important;height:270px!important;border:1px solid rgba(255,255,255,.13)!important;border-radius:50%!important;transform:translate(-50%,-50%)!important;animation:baaRingRotate 34s linear infinite!important}
+body.page-id-1569 .baa-profile-constellation .constellation-ring:before,body.page-id-1569 .baa-profile-constellation .constellation-ring:after{content:""!important;position:absolute!important;width:7px!important;height:7px!important;border-radius:50%!important;background:#e8c35d!important;box-shadow:0 0 15px rgba(232,195,93,.85)!important}
+body.page-id-1569 .baa-profile-constellation .constellation-ring:before{top:17%!important;left:12%!important}
+body.page-id-1569 .baa-profile-constellation .constellation-ring:after{right:8%!important;bottom:20%!important;background:#a9c6df!important;box-shadow:0 0 15px rgba(169,198,223,.8)!important}
+@keyframes baaConstellationFlow{to{stroke-dashoffset:-260}}
+@keyframes baaCoreBreath{0%,100%{box-shadow:0 0 0 12px rgba(215,170,53,.055),0 0 0 26px rgba(255,255,255,.035),0 18px 50px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.25)}50%{box-shadow:0 0 0 17px rgba(215,170,53,.09),0 0 0 34px rgba(255,255,255,.045),0 22px 58px rgba(0,0,0,.3),inset 0 1px rgba(255,255,255,.25)}}
+@keyframes baaNodeFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@keyframes baaRingRotate{to{rotate:360deg}}
+@media(max-width:1050px){body.page-id-1569 .baa-company-enquiry>.hero{min-height:0!important;padding-top:62px!important;padding-bottom:62px!important}body.page-id-1569 .baa-company-enquiry>.hero>.eyebrow,body.page-id-1569 .baa-company-enquiry>.hero>h1,body.page-id-1569 .baa-company-enquiry>.hero>p{max-width:100%!important}body.page-id-1569 .baa-company-enquiry>.hero>.baa-profile-constellation{display:none!important}}
+@media(prefers-reduced-motion:reduce){body.page-id-1569 .baa-profile-constellation *,body.page-id-1569 .baa-profile-constellation .constellation-lines path{animation:none!important}}
+</style>
+<main class="baa-company-enquiry">
+<section class="hero"><p class="eyebrow">Company Profile Development</p><h1>Let’s shape your business story.</h1><p>Tell us a little about your company and the profile you need. We’ll use these details to understand your goals, content requirements and preferred presentation.</p>
+<div class="baa-profile-constellation" aria-hidden="true">
+  <div class="constellation-glow"></div>
+  <div class="constellation-ring"></div>
+  <svg class="constellation-lines" viewBox="0 0 520 410" preserveAspectRatio="none">
+    <path d="M260 205 L105 92 M260 205 L416 92 M260 205 L105 326 M260 205 L416 326"></path>
+  </svg>
+  <div class="constellation-core">
+    <span class="core-monogram">BA</span>
+    <span class="core-caption">Your business</span>
+  </div>
+  <div class="profile-node node-identity">
+    <span class="node-icon">✦</span>
+    <strong class="node-title">Identity</strong>
+    <span class="node-copy">Who you are and what you stand for</span>
+  </div>
+  <div class="profile-node node-story">
+    <span class="node-icon">◈</span>
+    <strong class="node-title">Story</strong>
+    <span class="node-copy">Your journey, purpose and direction</span>
+  </div>
+  <div class="profile-node node-capabilities">
+    <span class="node-icon">▦</span>
+    <strong class="node-title">Capabilities</strong>
+    <span class="node-copy">What you deliver and do best</span>
+  </div>
+  <div class="profile-node node-credibility">
+    <span class="node-icon">✓</span>
+    <strong class="node-title">Credibility</strong>
+    <span class="node-copy">Experience, strengths and credentials</span>
+  </div>
+</div>
+</section>
+<section class="main">
+<aside class="side"><p class="eyebrow">What happens next</p><h2>A clear brief. A considered proposal.</h2><p>We’ll review your enquiry and follow up to understand the project before confirming the scope.</p>
+<div class="step"><span>01</span><div><strong>We review your brief</strong><small>We look at your business, intended audience and the purpose of the profile.</small></div></div>
+<div class="step"><span>02</span><div><strong>We discuss the content</strong><small>We identify the information, materials and writing support needed.</small></div></div>
+<div class="step"><span>03</span><div><strong>We agree on the scope</strong><small>We discuss the proposed structure, design direction, deliverables and timeline.</small></div></div>
+<div class="step"><span>04</span><div><strong>We begin the project</strong><small>Work starts once the scope and next steps are agreed.</small></div></div>
+<div class="side-contact">Prefer email? Write to <a href="mailto:info@baytalarqam.com">info@baytalarqam.com</a></div>
+</aside>
+<div class="form-panel"><p class="eyebrow">Your project details</p><h2>Tell us about your company</h2><p>Complete the details below. Fields marked as required must be completed before submission.</p>[wpforms id="1555"]</div>
+</section>
+</main>

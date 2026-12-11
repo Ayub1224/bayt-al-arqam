@@ -1,0 +1,332 @@
+/* Full-width Sydney layout: scoped to the enquiry page */
+body:has(.baa-enquiry-page) .entry-header,body:has(.baa-enquiry-page) .page-header{display:none!important}
+body:has(.baa-enquiry-page) #secondary,body:has(.baa-enquiry-page) .widget-area{display:none!important}
+body:has(.baa-enquiry-page) #primary,body:has(.baa-enquiry-page) .content-area,body:has(.baa-enquiry-page) .site-main{float:none!important;width:100%!important;max-width:none!important}
+body:has(.baa-enquiry-page) .content-wrapper.container{width:calc(100% - 48px)!important;max-width:1320px!important;padding:0!important;margin-left:auto!important;margin-right:auto!important}
+body:has(.baa-enquiry-page) .content-wrapper.container>.row{display:block!important;width:100%!important;margin:0!important;padding:0!important}
+body:has(.baa-enquiry-page) .content-wrapper.container .content-inner,body:has(.baa-enquiry-page) .entry-content{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+body:has(.baa-enquiry-page) .entry-content>.wp-block-html,body:has(.baa-enquiry-page) .entry-content>.wp-block-group{width:100%!important;max-width:none!important}
+.baa-enquiry-page{--ink:#102744;--navy:#17365d;--gold:#d7aa35;--muted:#64748b;--line:#e2e8f0;max-width:100%;overflow:hidden;color:#172b4d;font:400 16px/1.7 Inter,Arial,sans-serif;background:linear-gradient(180deg,#fff,#f5f7fa 100%);-webkit-font-smoothing:antialiased}
+.baa-enquiry-page *,.baa-enquiry-main *{box-sizing:border-box}
+.baa-enquiry-page h1,.baa-enquiry-main h2,.baa-enquiry-main h3{font-family:Manrope,Inter,Arial,sans-serif;color:var(--ink);font-weight:750;letter-spacing:-.04em;line-height:1.12;margin:0 0 16px}
+.baa-enquiry-page h1{font-size:clamp(2.5rem,5vw,4.5rem);color:#fff;max-width:720px}
+.baa-enquiry-page h1 em{color:var(--gold);font-style:normal}
+.baa-enquiry-page p,.baa-enquiry-main p{color:var(--muted);margin:0 0 16px}
+.baa-enquiry-hero{position:relative;isolation:isolate;overflow:hidden;width:100%;padding:clamp(52px,7vw,90px) clamp(24px,7vw,96px);background:radial-gradient(ellipse at 83% 10%,rgba(108,150,190,.3),transparent 40%),linear-gradient(120deg,#091c32,#102744 58%,#1b4168);border-radius:0 0 18px 18px}
+.baa-enquiry-hero:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,transparent 49%,#ffffff09 50%,transparent 51%),linear-gradient(0deg,transparent 49%,#ffffff09 50%,transparent 51%);background-size:58px 58px;mask-image:linear-gradient(100deg,transparent,#000)}
+.baa-enquiry-kicker{font-size:.7rem;font-weight:800;letter-spacing:.18em;color:var(--gold);margin:0 0 18px}
+.baa-enquiry-hero p{max-width:650px;color:#d5dfeb;font-size:1.04rem;line-height:1.8;margin:0}
+.baa-enquiry-main{display:grid!important;grid-template-columns:minmax(280px,.72fr) minmax(0,1.28fr);gap:clamp(28px,5vw,70px);align-items:start;width:100%;max-width:1320px;margin:0 auto!important;padding:clamp(44px,6vw,78px) clamp(18px,5vw,70px) 90px;background:linear-gradient(180deg,#fff,#f5f7fa)}
+.baa-enquiry-aside{padding:30px 27px;background:linear-gradient(145deg,#102744,#1b4168);border-radius:12px;box-shadow:0 18px 45px rgba(16,39,68,.12)}
+.baa-enquiry-aside h2{color:#fff;font-size:1.55rem}
+.baa-enquiry-aside p{color:#c6d3e1;font-size:.9rem}
+.baa-enquiry-aside ul{list-style:none;padding:0;margin:22px 0 0}
+.baa-enquiry-aside li{position:relative;padding:11px 0 11px 25px;border-bottom:1px solid #ffffff20;color:#e0e8f0;font-size:.86rem}
+.baa-enquiry-aside li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:800}
+.baa-enquiry-contact{margin-top:25px;padding-top:20px;border-top:1px solid #ffffff24;color:#c6d3e1;font-size:.84rem}
+.baa-enquiry-contact a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.baa-enquiry-form-panel{min-width:0;padding:clamp(24px,4vw,42px);background:#fff;border:1px solid #e5eaf0;border-radius:12px;box-shadow:0 18px 55px rgba(16,39,68,.07)}
+.baa-enquiry-form-panel h2{font-size:clamp(1.7rem,3vw,2.25rem);margin-bottom:9px}
+.baa-enquiry-form-panel .baa-enquiry-form-intro{font-size:.92rem;margin-bottom:28px}
+body:has(.baa-enquiry-page) .wpforms-container{width:100%!important;max-width:none!important;margin:0!important}
+body:has(.baa-enquiry-page) .wpforms-container .wpforms-field-label{font-family:Inter,Arial,sans-serif!important;font-size:.86rem!important;font-weight:700!important;color:#17365d!important;margin-bottom:8px!important}
+body:has(.baa-enquiry-page) .wpforms-container .wpforms-field-description{font-size:.76rem!important;color:#718096!important}
+body:has(.baa-enquiry-page) .wpforms-container .wpforms-field input:not([type=checkbox]):not([type=radio]),body:has(.baa-enquiry-page) .wpforms-container .wpforms-field select,body:has(.baa-enquiry-page) .wpforms-container .wpforms-field textarea{width:100%!important;max-width:100%!important;min-height:48px!important;border:1px solid #dce3eb!important;border-radius:6px!important;background:#fbfcfe!important;color:#172b4d!important;padding:11px 13px!important;font:400 .9rem Inter,Arial,sans-serif!important;box-shadow:none!important;transition:border-color .2s,box-shadow .2s!important}
+body:has(.baa-enquiry-page) .wpforms-container .wpforms-field textarea{min-height:120px!important}
+body:has(.baa-enquiry-page) .wpforms-container .wpforms-field input:focus,body:has(.baa-enquiry-page) .wpforms-container .wpforms-field select:focus,body:has(.baa-enquiry-page) .wpforms-container .wpforms-field textarea:focus{border-color:#b58a27!important;box-shadow:0 0 0 3px rgba(215,170,53,.15)!important;outline:none!important}
+body:has(.baa-enquiry-page) .wpforms-container .wpforms-field{padding:0 0 19px!important}
+body:has(.baa-enquiry-page) .wpforms-container .wpforms-submit{min-height:50px!important;padding:13px 25px!important;border:1px solid #e7c96f!important;border-radius:5px!important;background:linear-gradient(135deg,#e5c15e,#d7aa35 55%,#c79622)!important;color:#102744!important;font-weight:800!important;font-size:.92rem!important;box-shadow:0 8px 22px rgba(215,170,53,.2)!important;transition:transform .2s,box-shadow .2s,background .2s!important}
+body:has(.baa-enquiry-page) .wpforms-container .wpforms-submit:hover{transform:translateY(-2px);background:linear-gradient(135deg,#1d426b,#102744)!important;color:#fff!important;box-shadow:0 12px 26px rgba(5,20,38,.2)!important}
+@media(max-width:800px){.baa-enquiry-main{grid-template-columns:1fr!important;padding:38px 18px 60px!important;gap:22px!important}.baa-enquiry-hero{padding:52px 25px 58px}}
+@media(prefers-reduced-motion:reduce){.baa-enquiry-main *{transition:none!important}}
+
+/* ACCOUNTING ENQUIRY — SYDNEY WRAPPER + GRID WIDTH FIX
+   Uses the actual Sydney DOM: #content > .content-wrapper.container > .row > #primary.
+   Header and footer are deliberately untouched. */
+body:has(.baa-enquiry-page) #content.page-wrap{
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+}
+body:has(.baa-enquiry-page) .content-wrapper.container{
+  float:none!important;
+  width:calc(100% - 48px)!important;
+  max-width:1320px!important;
+  margin:0 auto!important;
+  padding:0!important;
+}
+body:has(.baa-enquiry-page) .content-wrapper.container>.row{
+  display:block!important;
+  width:100%!important;
+  margin:0!important;
+  padding:0!important;
+}
+body:has(.baa-enquiry-page) #primary.content-area{
+  float:none!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+}
+body:has(.baa-enquiry-page) #main.post-wrap,
+body:has(.baa-enquiry-page) article#post-1571,
+body:has(.baa-enquiry-page) article#post-1571 .content-inner,
+body:has(.baa-enquiry-page) article#post-1571 .entry-content{
+  display:block;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-page{
+  display:block;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-hero{
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-main{
+  display:grid!important;
+  width:100%!important;
+  max-width:1320px!important;
+  grid-template-columns:minmax(280px,.72fr) minmax(0,1.28fr)!important;
+  align-items:start!important;
+  margin:0 auto!important;
+  box-sizing:border-box!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-main.is-layout-constrained>.baa-enquiry-aside,
+body:has(.baa-enquiry-page) .baa-enquiry-main.is-layout-constrained>.baa-enquiry-form-panel{
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  margin:0!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-form-panel{
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+}
+body:has(.baa-enquiry-page) #wpforms-1553,
+body:has(.baa-enquiry-page) #wpforms-1553 form,
+body:has(.baa-enquiry-page) #wpforms-1553 .wpforms-field-container{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+}
+body:has(.baa-enquiry-page) #wpforms-1553 .wpforms-field{
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+}
+body:has(.baa-enquiry-page) #wpforms-1553 .wpforms-field input:not([type=checkbox]):not([type=radio]),
+body:has(.baa-enquiry-page) #wpforms-1553 .wpforms-field select,
+body:has(.baa-enquiry-page) #wpforms-1553 .wpforms-field textarea{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  box-sizing:border-box!important;
+}
+
+/* Preserve the Sydney header's native full-width background and inner alignment. */
+@media(max-width:800px){
+  body:has(.baa-enquiry-page) .content-wrapper.container{
+    width:calc(100% - 32px)!important;
+  }
+  body:has(.baa-enquiry-page) .baa-enquiry-main{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+}
+
+/* ENQUIRY LAYOUT REFINEMENT — full-width backdrop, centred content.
+   Keep the hero full-bleed; keep the enquiry columns on a centred 1320px grid.
+   This avoids the Gutenberg constrained-layout width shrink seen previously. */
+body:has(.baa-enquiry-page) .baa-enquiry-page{
+  position:relative!important;
+  left:50%!important;
+  width:100vw!important;
+  max-width:100vw!important;
+  margin-left:-50vw!important;
+  overflow:visible!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-hero{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  min-height:clamp(360px,42vw,560px)!important;
+  padding:clamp(64px,7vw,104px) max(24px,calc((100vw - 1320px)/2))!important;
+  border-radius:0 0 18px 18px!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-main.wp-block-group{
+  position:relative!important;
+  isolation:isolate!important;
+  left:auto!important;
+  width:min(1320px,calc(100% - 48px))!important;
+  max-width:1320px!important;
+  margin:0 auto!important;
+  padding:clamp(42px,5vw,76px) 0 90px!important;
+  display:grid!important;
+  grid-template-columns:minmax(280px,.72fr) minmax(0,1.28fr)!important;
+  align-items:start!important;
+  gap:clamp(28px,3.5vw,56px)!important;
+  background:transparent!important;
+  box-sizing:border-box!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-main.wp-block-group::before{
+  content:""!important;
+  position:absolute!important;
+  z-index:-1!important;
+  top:0!important;
+  bottom:0!important;
+  left:50%!important;
+  width:100vw!important;
+  max-width:100vw!important;
+  transform:translateX(-50%)!important;
+  background:linear-gradient(180deg,#fff 0%,#f5f7fa 100%)!important;
+  pointer-events:none!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-main.wp-block-group > .baa-enquiry-aside,
+body:has(.baa-enquiry-page) .baa-enquiry-main.wp-block-group > .baa-enquiry-form-panel{
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  margin:0!important;
+  justify-self:stretch!important;
+}
+body:has(.baa-enquiry-page) .baa-enquiry-main.wp-block-group > .baa-enquiry-form-panel{
+  box-sizing:border-box!important;
+}
+@media(max-width:800px){
+  body:has(.baa-enquiry-page) .baa-enquiry-hero{
+    min-height:0!important;
+    padding:58px 24px 64px!important;
+  }
+  body:has(.baa-enquiry-page) .baa-enquiry-main.wp-block-group{
+    width:calc(100% - 36px)!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    padding:36px 0 60px!important;
+    gap:22px!important;
+  }
+}
+
+
+/* PREMIUM ACCOUNTING WORKFLOW VISUAL — page 1571 only */
+body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero{
+  min-height:clamp(480px,42vw,590px)!important;
+  display:flex!important;flex-direction:column!important;justify-content:center!important;
+}
+body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero>.baa-enquiry-kicker,
+body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero>h1,
+body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero>p{
+  position:relative!important;z-index:3!important;max-width:min(650px,56%)!important;
+}
+body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero>h1{
+  font-size:clamp(2.8rem,5vw,4.5rem)!important;
+}
+body.page-id-1571 .baa-accounting-visual{
+  position:absolute!important;z-index:2!important;top:50%!important;
+  right:max(5.5%,calc((100vw - 1480px)/2))!important;
+  width:clamp(350px,37vw,530px)!important;height:clamp(300px,28vw,390px)!important;
+  transform:translateY(-48%)!important;pointer-events:none!important;
+}
+body.page-id-1571 .baa-accounting-visual .accounting-board{
+  position:absolute!important;inset:7% 5% 7% 7%!important;padding:22px!important;
+  border:1px solid rgba(255,255,255,.2)!important;border-radius:18px!important;
+  background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.055))!important;
+  box-shadow:0 28px 80px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.16)!important;
+  backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;
+  animation:baaAccountingFloat 7s ease-in-out infinite!important;
+}
+body.page-id-1571 .baa-accounting-visual .board-head{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  gap:12px!important;padding-bottom:16px!important;border-bottom:1px solid rgba(255,255,255,.16)!important;
+  color:#eef4fa!important;font:700 10px/1.2 Inter,Arial,sans-serif!important;letter-spacing:.13em!important;text-transform:uppercase!important;
+}
+body.page-id-1571 .baa-accounting-visual .board-period{
+  color:#c4d3e1!important;font:500 9px/1.2 Inter,Arial,sans-serif!important;letter-spacing:.04em!important;
+}
+body.page-id-1571 .baa-accounting-visual .workflow-title{
+  margin:18px 0 12px!important;color:#fff!important;font:700 16px/1.2 Manrope,Inter,Arial,sans-serif!important;letter-spacing:-.02em!important;
+}
+body.page-id-1571 .baa-accounting-visual .workflow-subtitle{
+  margin:0 0 17px!important;color:#c2d1df!important;font:400 10px/1.4 Inter,Arial,sans-serif!important;
+}
+body.page-id-1571 .baa-accounting-visual .workflow-steps{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:9px!important;
+}
+body.page-id-1571 .baa-accounting-visual .workflow-step{
+  position:relative!important;min-height:112px!important;padding:14px 11px!important;
+  border:1px solid rgba(255,255,255,.14)!important;border-radius:10px!important;
+  background:rgba(5,21,40,.26)!important;overflow:hidden!important;
+}
+body.page-id-1571 .baa-accounting-visual .step-icon{
+  display:grid!important;place-items:center!important;width:29px!important;height:29px!important;
+  margin-bottom:13px!important;border:1px solid rgba(215,170,53,.5)!important;border-radius:8px!important;
+  color:#f0cc70!important;background:rgba(215,170,53,.12)!important;font:700 13px/1 Inter,Arial,sans-serif!important;
+}
+body.page-id-1571 .baa-accounting-visual .step-name{
+  display:block!important;color:#fff!important;font:700 10px/1.3 Inter,Arial,sans-serif!important;
+}
+body.page-id-1571 .baa-accounting-visual .step-detail{
+  display:block!important;margin-top:5px!important;color:#b9c9d8!important;font:400 8px/1.45 Inter,Arial,sans-serif!important;
+}
+body.page-id-1571 .baa-accounting-visual .workflow-track{
+  position:relative!important;height:3px!important;margin:17px 7px 14px!important;
+  border-radius:9px!important;background:rgba(255,255,255,.16)!important;overflow:hidden!important;
+}
+body.page-id-1571 .baa-accounting-visual .workflow-track:after{
+  content:""!important;position:absolute!important;inset:0!important;width:0!important;
+  border-radius:inherit!important;background:linear-gradient(90deg,#d7aa35,#f3d57e)!important;
+  box-shadow:0 0 12px rgba(215,170,53,.7)!important;animation:baaAccountingProgress 3.2s ease-in-out .4s infinite alternate!important;
+}
+body.page-id-1571 .baa-accounting-visual .board-foot{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;
+  color:#c2d1df!important;font:500 9px/1.3 Inter,Arial,sans-serif!important;
+}
+body.page-id-1571 .baa-accounting-visual .board-foot strong{
+  color:#e9c66a!important;font-weight:700!important;letter-spacing:.04em!important;
+}
+body.page-id-1571 .baa-accounting-visual .floating-note{
+  position:absolute!important;display:flex!important;align-items:center!important;gap:9px!important;
+  padding:11px 14px!important;border:1px solid rgba(255,255,255,.23)!important;border-radius:10px!important;
+  background:rgba(13,37,63,.9)!important;box-shadow:0 14px 34px rgba(0,0,0,.25)!important;
+  color:#f4f7fb!important;font:600 10px/1.2 Inter,Arial,sans-serif!important;
+  backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important;
+}
+body.page-id-1571 .baa-accounting-visual .floating-note:before{
+  content:""!important;width:8px!important;height:8px!important;flex:none!important;border-radius:50%!important;
+  background:#7ed8b4!important;box-shadow:0 0 12px rgba(126,216,180,.8)!important;
+}
+body.page-id-1571 .baa-accounting-visual .note-records{top:1%!important;right:-2%!important;animation:baaAccountingChip 5.5s ease-in-out infinite!important}
+body.page-id-1571 .baa-accounting-visual .note-report{bottom:0!important;left:-3%!important;animation:baaAccountingChip 6.5s ease-in-out .8s infinite!important}
+body.page-id-1571 .baa-accounting-visual .accounting-orbit{
+  position:absolute!important;border:1px solid rgba(215,170,53,.22)!important;border-radius:50%!important;
+  animation:baaAccountingOrbit 20s linear infinite!important;
+}
+body.page-id-1571 .baa-accounting-visual .accounting-orbit:after{
+  content:""!important;position:absolute!important;top:14%!important;left:13%!important;width:7px!important;height:7px!important;
+  border-radius:50%!important;background:#e7c15a!important;box-shadow:0 0 16px #e7c15a!important;
+}
+body.page-id-1571 .baa-accounting-visual .orbit-a{inset:-5% 0 0 -4%!important}
+body.page-id-1571 .baa-accounting-visual .orbit-b{inset:4% -5% -8% 6%!important;border-style:dashed!important;animation-direction:reverse!important;animation-duration:27s!important}
+@keyframes baaAccountingFloat{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes baaAccountingChip{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes baaAccountingProgress{0%{width:18%}100%{width:100%}}
+@keyframes baaAccountingOrbit{to{rotate:360deg}}
+@media(max-width:1050px){
+ body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero{min-height:0!important;padding-top:66px!important;padding-bottom:66px!important}
+ body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero>.baa-enquiry-kicker,
+ body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero>h1,
+ body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero>p{max-width:100%!important}
+ body.page-id-1571 .baa-enquiry-page>.baa-enquiry-hero>.baa-accounting-visual{display:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1571 .baa-accounting-visual *,
+ body.page-id-1571 .baa-accounting-visual .workflow-track:after{animation:none!important}
+ body.page-id-1571 .baa-accounting-visual .workflow-track:after{width:100%!important}
+}

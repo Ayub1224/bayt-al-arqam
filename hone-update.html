@@ -1,0 +1,3008 @@
+<style id="baa-homepage-premium-styles">
+  /* =====================================================
+   BAYT AL ARQAM — PREMIUM HOMEPAGE
+   Scoped to .baa-home; theme header/footer remain intact.
+===================================================== */
+
+  body:has(.baa-home) .entry-header,
+  body:has(.baa-home) .page-header,
+  body:has(.baa-home) #secondary,
+  body:has(.baa-home) .sidebar,
+  body:has(.baa-home) .widget-area {
+    display: none !important;
+  }
+
+  body:has(.baa-home) #content,
+  body:has(.baa-home) .site-content,
+  body:has(.baa-home) .content-wrapper,
+  body:has(.baa-home) #primary,
+  body:has(.baa-home) .content-area,
+  body:has(.baa-home) .post-wrap,
+  body:has(.baa-home) .hentry,
+  body:has(.baa-home) .entry-content,
+  body:has(.baa-home) .site-content > .container,
+  body:has(.baa-home) .site-content .container {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+  }
+
+  .baa-home {
+    --navy: #102744;
+    --navy2: #17365d;
+    --gold: #d7aa35;
+    --gold-light: #e8c66b;
+    --ink: #172b4d;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --paper: #f5f7fa;
+    color: var(--ink);
+    background: #fff;
+    font-family: Inter, Arial, sans-serif;
+    line-height: 1.7;
+    overflow: hidden;
+  }
+  .baa-home *,
+  .baa-home *::before,
+  .baa-home *::after {
+    box-sizing: border-box;
+  }
+  .baa-home h1,
+  .baa-home h2,
+  .baa-home h3,
+  .baa-home h4 {
+    font-family: Manrope, Inter, Arial, sans-serif;
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+    font-weight: 800;
+  }
+  .baa-home p {
+    color: var(--muted);
+    margin: 0 0 16px;
+  }
+  .baa-home a {
+    text-decoration: none;
+  }
+  .baa-home .wrap {
+    width: min(1160px, calc(100% - 48px));
+    margin-inline: auto;
+  }
+  .baa-home .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #b58a27;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.19em;
+    text-transform: uppercase;
+    margin-bottom: 17px;
+  }
+  .baa-home .eyebrow::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 0 5px #d7aa351c;
+  }
+  .baa-home .section-heading {
+    max-width: 720px;
+    margin-bottom: 38px;
+  }
+  .baa-home .section-heading h2 {
+    font-size: clamp(30px, 3.5vw, 43px);
+    color: var(--navy);
+    margin: 0 0 15px;
+  }
+  .baa-home .section-heading h2 span {
+    color: #b58a27;
+  }
+  .baa-home .section-heading p:last-child {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  /* Buttons */
+  .baa-home .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+  .baa-home .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 49px;
+    padding: 13px 22px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 800;
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      background 0.25s ease;
+  }
+  .baa-home .btn-gold {
+    color: #102744 !important;
+    background: linear-gradient(135deg, #e8c66b, #d7aa35 58%, #c99720);
+    border: 1px solid #f4d98a;
+    box-shadow: 0 9px 23px #d7aa3540;
+  }
+  .baa-home .btn-gold:hover {
+    color: #102744 !important;
+    background: linear-gradient(135deg, #f4d982, #e6bd56);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px #d7aa3550;
+  }
+  .baa-home .btn-outline {
+    color: #fff !important;
+    background: #ffffff0b;
+    border: 1px solid #ffffff70;
+  }
+  .baa-home .btn-outline:hover {
+    color: var(--navy) !important;
+    background: #fff;
+    transform: translateY(-3px);
+  }
+  .baa-home a:focus-visible {
+    outline: 3px solid #3987c3;
+    outline-offset: 4px;
+  }
+
+  /* 01 — Hero video: corrected full-bleed cinematic presentation */
+  .baa-home .hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: clamp(760px, 88vh, 920px);
+    min-height: clamp(760px, 88svh, 920px);
+    padding: 135px 0 100px;
+    overflow: hidden;
+    background: #102744;
+    color: #fff;
+  }
+
+  .baa-home .hero-video {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center 46%;
+    transform: scale(1.04);
+    transform-origin: center center;
+    filter: brightness(1.08) saturate(1.07);
+  }
+
+  .baa-home .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(
+        90deg,
+        rgba(7, 25, 46, 0.78) 0%,
+        rgba(12, 34, 59, 0.56) 38%,
+        rgba(12, 34, 59, 0.28) 70%,
+        rgba(12, 34, 59, 0.16) 100%
+      ),
+      linear-gradient(0deg, rgba(7, 25, 46, 0.4) 0%, transparent 60%);
+  }
+
+  .baa-home .hero::after {
+    content: none;
+    display: none;
+  }
+
+  .baa-home .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 610px;
+  }
+
+  .baa-home .hero .eyebrow {
+    color: var(--gold-light);
+    margin-bottom: 23px;
+  }
+
+  .baa-home .hero h1 {
+    max-width: 600px;
+    margin: 0 0 24px;
+    color: #fff;
+    font-size: clamp(46px, 4.8vw, 66px);
+    line-height: 1.09;
+    letter-spacing: -0.045em;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.12);
+  }
+
+  .baa-home .hero h1 span {
+    color: var(--gold-light);
+  }
+
+  .baa-home .hero-copy {
+    max-width: 590px;
+    color: #e0e7ef;
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 29px;
+  }
+
+  .baa-home .hero .actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .baa-home .hero .btn {
+    min-height: 51px;
+    padding: 14px 23px;
+    font-size: 13px;
+    border-radius: 5px;
+  }
+
+  .baa-home .hero-note {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-top: 28px;
+    color: #d4dfe9;
+    font-size: 12px;
+  }
+
+  .baa-home .hero-note::before {
+    content: "";
+    flex: 0 0 8px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #8fc9a5;
+    box-shadow: 0 0 0 5px #8fc9a520;
+  }
+
+  /* =====================================================
+   03 — WHO WE ARE
+   EXECUTIVE LUXURY EDITORIAL DESIGN
+===================================================== */
+
+  .baa-home .about {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 115px 0;
+    background: #f5f3ef;
+  }
+
+  .baa-home .about-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 85px;
+    align-items: center;
+  }
+
+  /* LEFT CONTENT */
+
+  .baa-home .about-copy {
+    max-width: 570px;
+  }
+
+  .baa-home .about-copy .eyebrow {
+    color: #a78342;
+    margin-bottom: 23px;
+  }
+
+  .baa-home .about-copy h2 {
+    max-width: 570px;
+    margin: 0 0 25px;
+
+    color: #071b33;
+    font-family: Manrope, sans-serif;
+    font-size: clamp(36px, 4vw, 51px);
+    font-weight: 700;
+    line-height: 1.17;
+    letter-spacing: -0.045em;
+  }
+
+  .baa-home .about-highlight {
+    color: #a78342;
+  }
+
+  .baa-home .about-copy p {
+    color: #657184;
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+  }
+
+  .baa-home .about-copy .about-intro {
+    color: #263b53;
+    font-size: 16px;
+    line-height: 1.85;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  /* SIGNATURE DIVIDER */
+
+  .baa-home .about-divider {
+    width: 100%;
+    height: 1px;
+    margin: 30px 0 23px;
+    background: #dcd7ce;
+  }
+
+  /* BRAND SIGNATURE */
+
+  .baa-home .about-signature {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 27px;
+  }
+
+  .baa-home .about-signature-mark {
+    width: 43px;
+    height: 43px;
+    flex: 0 0 43px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid #c5a46d;
+    color: #a78342;
+    font-family: Manrope, sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+  }
+
+  .baa-home .about-signature strong {
+    display: block;
+    color: #102744;
+    font-family: Manrope, sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+
+  .baa-home .about-signature div > span {
+    display: block;
+    margin-top: 3px;
+    color: #8993a0;
+    font-size: 10px;
+    letter-spacing: 0.06em;
+  }
+
+  .baa-home .about-cta {
+    min-height: 49px;
+  }
+
+  /* RIGHT IMAGE */
+
+  .baa-home .about-image-wrap {
+    position: relative;
+    padding: 0 0 24px 24px;
+  }
+
+  .baa-home .about-image-frame {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    height: 490px;
+    overflow: hidden;
+
+    background: #102744;
+    box-shadow: 0 25px 60px rgba(7, 27, 51, 0.16);
+  }
+
+  .baa-home .about-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.8s ease;
+  }
+
+  .baa-home .about-image-wrap:hover .about-image {
+    transform: scale(1.035);
+  }
+
+  /* IMAGE CAPTION */
+
+  .baa-home .about-image-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 3;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding: 45px 30px 26px;
+
+    background: linear-gradient(
+      0deg,
+      rgba(7, 27, 51, 0.94),
+      rgba(7, 27, 51, 0.55) 65%,
+      transparent
+    );
+  }
+
+  .baa-home .about-image-caption span {
+    color: #e8c66b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.19em;
+  }
+
+  .baa-home .about-image-caption strong {
+    color: #ffffff;
+    font-family: Manrope, sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  /* GOLD IMAGE FRAME */
+
+  .baa-home .about-image-decoration {
+    position: absolute;
+    z-index: 1;
+
+    top: -17px;
+    right: -17px;
+
+    width: 75%;
+    height: 75%;
+
+    border-top: 2px solid #c5a46d;
+    border-right: 2px solid #c5a46d;
+
+    pointer-events: none;
+  }
+
+  /* TABLET */
+
+  @media (max-width: 1000px) {
+    .baa-home .about-grid {
+      gap: 45px;
+    }
+
+    .baa-home .about-image-frame {
+      height: 420px;
+    }
+  }
+
+  /* MOBILE */
+
+  @media (max-width: 700px) {
+    .baa-home .about {
+      padding: 75px 0;
+    }
+
+    .baa-home .about-grid {
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+
+    .baa-home .about-copy {
+      max-width: 100%;
+    }
+
+    .baa-home .about-copy h2 {
+      font-size: clamp(34px, 8vw, 42px);
+    }
+
+    .baa-home .about-copy .about-intro {
+      font-size: 15px;
+    }
+
+    .baa-home .about-image-wrap {
+      padding: 0 12px 15px 0;
+    }
+
+    .baa-home .about-image-frame {
+      height: 350px;
+    }
+
+    .baa-home .about-image-decoration {
+      top: -10px;
+      right: -10px;
+    }
+
+    .baa-home .about-image-caption {
+      padding: 35px 20px 22px;
+    }
+
+    .baa-home .about-image-caption strong {
+      font-size: 17px;
+    }
+  }
+
+  /* SMALL MOBILE */
+
+  @media (max-width: 380px) {
+    .baa-home .about-image-frame {
+      height: 290px;
+    }
+
+    .baa-home .about-copy h2 {
+      font-size: 32px;
+    }
+  }
+
+  /* =====================================================
+   04 — OUR SERVICES
+   EXECUTIVE LUXURY EDITORIAL LAYOUT
+===================================================== */
+
+  .baa-home .services {
+    position: relative;
+    padding: 115px 0 105px;
+    background: #f5f3ef;
+  }
+
+  /* SECTION INTRO */
+
+  .baa-home .services-intro {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 65px;
+    align-items: end;
+    margin-bottom: 65px;
+  }
+
+  .baa-home .services-heading {
+    max-width: 700px;
+  }
+
+  .baa-home .services-heading .eyebrow {
+    color: #a78342;
+    margin-bottom: 22px;
+  }
+
+  .baa-home .services-heading h2 {
+    margin: 0;
+    color: #071b33;
+    font-family: Manrope, sans-serif;
+    font-size: clamp(36px, 4.2vw, 54px);
+    font-weight: 750;
+    line-height: 1.17;
+    letter-spacing: -0.045em;
+  }
+
+  .baa-home .services-heading h2 span {
+    color: #a78342;
+  }
+
+  .baa-home .services-intro-copy {
+    padding-bottom: 5px;
+    border-left: 2px solid #c5a46d;
+    padding-left: 24px;
+  }
+
+  .baa-home .services-intro-copy p {
+    margin: 0;
+    color: #657184;
+    font-size: 14px;
+    line-height: 1.95;
+  }
+
+  /* SERVICE ROWS */
+
+  .baa-home .service-list {
+    border-top: 1px solid #dad6cd;
+  }
+
+  .baa-home .service-row {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+
+    padding: 42px 0;
+    border-bottom: 1px solid #dad6cd;
+  }
+
+  /* SERVICE CONTENT */
+
+  .baa-home .service-content {
+    position: relative;
+    padding-left: 78px;
+  }
+
+  .baa-home .service-number {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    color: #c5a46d;
+    font-family: Manrope, sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.06em;
+  }
+
+  .baa-home .service-category {
+    display: block;
+    margin-bottom: 17px;
+
+    color: #a78342;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 0.18em;
+  }
+
+  .baa-home .service-content h3 {
+    margin: 0 0 15px;
+    color: #071b33;
+
+    font-family: Manrope, sans-serif;
+    font-size: clamp(23px, 2.4vw, 31px);
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -0.035em;
+  }
+
+  .baa-home .service-content p {
+    max-width: 470px;
+    margin: 0 0 25px;
+
+    color: #657184;
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  /* SERVICE LINK */
+
+  .baa-home .service-discover {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+
+    color: #102744 !important;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.07em;
+
+    transition: color 0.25s ease;
+  }
+
+  .baa-home .service-discover span {
+    display: grid;
+    place-items: center;
+
+    width: 32px;
+    height: 32px;
+
+    border: 1px solid #c5a46d;
+    border-radius: 50%;
+
+    color: #a78342;
+    font-size: 15px;
+
+    transition: all 0.25s ease;
+  }
+
+  .baa-home .service-discover:hover {
+    color: #a78342 !important;
+  }
+
+  .baa-home .service-discover:hover span {
+    color: #ffffff;
+    background: #102744;
+    border-color: #102744;
+    transform: translate(3px, -3px);
+  }
+
+  /* SERVICE IMAGE */
+
+  .baa-home .service-visual {
+    position: relative;
+    height: 245px;
+    overflow: hidden;
+    background: #102744;
+  }
+
+  .baa-home .service-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    transition: transform 0.7s ease;
+  }
+
+  .baa-home .service-row:hover .service-visual img {
+    transform: scale(1.055);
+  }
+
+  .baa-home .service-visual::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(0deg, rgba(7, 27, 51, 0.45), transparent 55%);
+
+    pointer-events: none;
+  }
+
+  .baa-home .service-image-index {
+    position: absolute;
+    z-index: 2;
+    bottom: 17px;
+    right: 19px;
+
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+  }
+
+  /* FOOTER LINK */
+
+  .baa-home .services-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding-top: 35px;
+  }
+
+  .baa-home .services-footer p {
+    margin: 0;
+    color: #657184;
+    font-size: 13px;
+  }
+
+  .baa-home .services-all-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+
+    color: #102744 !important;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.09em;
+  }
+
+  .baa-home .services-all-link span {
+    color: #a78342;
+    font-size: 17px;
+    transition: transform 0.25s ease;
+  }
+
+  .baa-home .services-all-link:hover span {
+    transform: translate(4px, -4px);
+  }
+
+  /* TABLET */
+
+  @media (max-width: 900px) {
+    .baa-home .services {
+      padding: 90px 0;
+    }
+
+    .baa-home .services-intro {
+      gap: 35px;
+      margin-bottom: 48px;
+    }
+
+    .baa-home .service-row {
+      gap: 30px;
+    }
+
+    .baa-home .service-content {
+      padding-left: 62px;
+    }
+
+    .baa-home .service-number {
+      font-size: 33px;
+    }
+
+    .baa-home .service-visual {
+      height: 215px;
+    }
+  }
+
+  /* MOBILE */
+
+  @media (max-width: 700px) {
+    .baa-home .services {
+      padding: 75px 0;
+    }
+
+    .baa-home .services-intro {
+      grid-template-columns: 1fr;
+      gap: 22px;
+      margin-bottom: 38px;
+    }
+
+    .baa-home .services-heading h2 {
+      font-size: clamp(34px, 8vw, 42px);
+    }
+
+    .baa-home .services-intro-copy {
+      padding-left: 17px;
+    }
+
+    .baa-home .service-row {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 32px 0;
+    }
+
+    .baa-home .service-content {
+      padding-left: 57px;
+    }
+
+    .baa-home .service-number {
+      font-size: 31px;
+    }
+
+    .baa-home .service-category {
+      margin-bottom: 12px;
+    }
+
+    .baa-home .service-content h3 {
+      font-size: 25px;
+    }
+
+    .baa-home .service-content p {
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .baa-home .service-visual {
+      height: 230px;
+    }
+
+    .baa-home .services-footer {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 15px;
+    }
+  }
+
+  /* SMALL MOBILE */
+
+  @media (max-width: 380px) {
+    .baa-home .service-content {
+      padding-left: 49px;
+    }
+
+    .baa-home .service-number {
+      font-size: 27px;
+    }
+
+    .baa-home .service-content h3 {
+      font-size: 22px;
+    }
+
+    .baa-home .service-visual {
+      height: 195px;
+    }
+  }
+
+  /* =====================================================
+   05 — WHO WE SERVE
+   EXECUTIVE LUXURY / DARK NAVY EDITION
+===================================================== */
+
+  .baa-home .audience {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 110px 0 95px;
+
+    background:
+      radial-gradient(
+        ellipse at 90% 10%,
+        rgba(45, 76, 108, 0.42),
+        transparent 38%
+      ),
+      linear-gradient(135deg, #071b33 0%, #102744 55%, #0a1e35 100%);
+  }
+
+  /* BACKGROUND ARCHITECTURAL DETAIL */
+
+  .baa-home .audience::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    top: -280px;
+    right: -220px;
+
+    width: 620px;
+    height: 620px;
+
+    border: 1px solid rgba(197, 164, 109, 0.2);
+    border-radius: 50%;
+
+    box-shadow:
+      0 0 0 38px rgba(197, 164, 109, 0.035),
+      0 0 0 78px rgba(197, 164, 109, 0.025),
+      0 0 0 120px rgba(197, 164, 109, 0.015);
+
+    pointer-events: none;
+  }
+
+  .baa-home .audience::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    bottom: -230px;
+    left: -180px;
+
+    width: 440px;
+    height: 440px;
+
+    border: 1px solid rgba(197, 164, 109, 0.13);
+    border-radius: 50%;
+
+    box-shadow:
+      0 0 0 30px rgba(197, 164, 109, 0.025),
+      0 0 0 65px rgba(197, 164, 109, 0.018);
+
+    pointer-events: none;
+  }
+
+  /* SECTION HEADING */
+
+  .baa-home .audience-heading {
+    max-width: 780px;
+    margin: 0 auto 58px;
+    text-align: center;
+  }
+
+  .baa-home .audience-heading .eyebrow {
+    justify-content: center;
+    color: #d7b978;
+    margin-bottom: 22px;
+  }
+
+  .baa-home .audience-heading h2 {
+    margin: 0 0 19px;
+
+    color: #ffffff;
+    font-family: Manrope, sans-serif;
+    font-size: clamp(36px, 4.2vw, 53px);
+    font-weight: 750;
+    line-height: 1.17;
+    letter-spacing: -0.045em;
+  }
+
+  .baa-home .audience-heading h2 span {
+    display: block;
+    color: #d7b978;
+  }
+
+  .baa-home .audience-heading > p:last-child {
+    max-width: 620px;
+    margin: 0 auto;
+
+    color: #b7c3d0;
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  /* AUDIENCE GRID */
+
+  .baa-home .audience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  /* AUDIENCE CARDS */
+
+  .baa-home .audience-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 245px;
+    padding: 32px 34px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+
+    transition:
+      background 0.35s ease,
+      border-color 0.35s ease,
+      transform 0.35s ease,
+      box-shadow 0.35s ease;
+  }
+
+  /* SUBTLE CARD BACKGROUND */
+
+  .baa-home .audience-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    inset: 0;
+
+    background: linear-gradient(
+      135deg,
+      rgba(197, 164, 109, 0.1),
+      transparent 65%
+    );
+
+    opacity: 0;
+    transition: opacity 0.35s ease;
+  }
+
+  /* CARD HOVER */
+
+  .baa-home .audience-card:hover {
+    transform: translateY(-5px);
+
+    background: rgba(255, 255, 255, 0.075);
+    border-color: rgba(197, 164, 109, 0.65);
+
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+  }
+
+  .baa-home .audience-card:hover::before {
+    opacity: 1;
+  }
+
+  /* TOPLINE */
+
+  .baa-home .audience-topline {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    margin-bottom: 27px;
+  }
+
+  .baa-home .audience-number {
+    display: grid;
+    place-items: center;
+
+    width: 39px;
+    height: 39px;
+
+    border: 1px solid #c5a46d;
+
+    color: #e4c787;
+    font-family: Manrope, sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+  }
+
+  .baa-home .audience-kicker {
+    color: #c5a46d;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+  }
+
+  /* CARD CONTENT */
+
+  .baa-home .audience-card h3 {
+    max-width: 430px;
+
+    margin: 0 0 13px;
+
+    color: #ffffff;
+    font-family: Manrope, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.025em;
+  }
+
+  .baa-home .audience-card p {
+    position: relative;
+    z-index: 1;
+
+    max-width: 440px;
+    margin: 0;
+
+    color: #b7c3d0;
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  /* LARGE DECORATIVE NUMBER */
+
+  .baa-home .audience-decoration {
+    position: absolute;
+    z-index: -1;
+
+    right: 18px;
+    bottom: -30px;
+
+    color: rgba(255, 255, 255, 0.035);
+
+    font-family: Manrope, sans-serif;
+    font-size: 125px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.09em;
+
+    pointer-events: none;
+  }
+
+  /* BOTTOM STATEMENT */
+
+  .baa-home .audience-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+
+    margin-top: 55px;
+  }
+
+  .baa-home .audience-footer p {
+    margin: 0;
+    color: #b7c3d0;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-align: center;
+  }
+
+  .baa-home .audience-footer strong {
+    color: #e4c787;
+    font-weight: 700;
+  }
+
+  .baa-home .audience-footer-line {
+    width: 55px;
+    height: 1px;
+    background: #c5a46d;
+    opacity: 0.65;
+  }
+
+  /* TABLET */
+
+  @media (max-width: 900px) {
+    .baa-home .audience {
+      padding: 90px 0;
+    }
+
+    .baa-home .audience-card {
+      min-height: 255px;
+      padding: 27px;
+    }
+
+    .baa-home .audience-card h3 {
+      font-size: 20px;
+    }
+  }
+
+  /* MOBILE */
+
+  @media (max-width: 700px) {
+    .baa-home .audience {
+      padding: 75px 0;
+    }
+
+    .baa-home .audience-heading {
+      margin-bottom: 38px;
+    }
+
+    .baa-home .audience-heading h2 {
+      font-size: clamp(33px, 8vw, 41px);
+    }
+
+    .baa-home .audience-heading h2 span {
+      display: inline;
+    }
+
+    .baa-home .audience-heading > p:last-child {
+      font-size: 13px;
+    }
+
+    .baa-home .audience-grid {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .baa-home .audience-card {
+      min-height: 0;
+      padding: 25px 23px;
+    }
+
+    .baa-home .audience-topline {
+      margin-bottom: 22px;
+    }
+
+    .baa-home .audience-card h3 {
+      font-size: 21px;
+    }
+
+    .baa-home .audience-card p {
+      font-size: 12px;
+    }
+
+    .baa-home .audience-decoration {
+      font-size: 100px;
+    }
+
+    .baa-home .audience-footer {
+      margin-top: 38px;
+      gap: 12px;
+    }
+
+    .baa-home .audience-footer-line {
+      width: 25px;
+      flex-shrink: 0;
+    }
+  }
+
+  /* SMALL MOBILE */
+
+  @media (max-width: 380px) {
+    .baa-home .audience-card {
+      padding: 22px 19px;
+    }
+
+    .baa-home .audience-kicker {
+      font-size: 8px;
+      letter-spacing: 0.12em;
+    }
+
+    .baa-home .audience-card h3 {
+      font-size: 19px;
+    }
+  }
+
+  /* =====================================================
+   06 — HOW WE WORK
+   EXECUTIVE LUXURY PROCESS TIMELINE
+===================================================== */
+
+  .baa-home .process {
+    position: relative;
+    overflow: hidden;
+
+    padding: 110px 0 100px;
+    background: #f5f3ef;
+  }
+
+  /* INTRO */
+
+  .baa-home .process-intro {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: end;
+    gap: 65px;
+
+    margin-bottom: 75px;
+  }
+
+  .baa-home .process-intro .eyebrow {
+    color: #a78342;
+    margin-bottom: 21px;
+  }
+
+  .baa-home .process-intro h2 {
+    max-width: 650px;
+    margin: 0;
+
+    color: #071b33;
+    font-family: Manrope, sans-serif;
+    font-size: clamp(35px, 4vw, 49px);
+    font-weight: 750;
+    line-height: 1.18;
+    letter-spacing: -0.045em;
+  }
+
+  .baa-home .process-intro h2 span {
+    display: block;
+    color: #a78342;
+  }
+
+  .baa-home .process-intro-copy {
+    padding: 5px 0 5px 23px;
+    border-left: 2px solid #c5a46d;
+  }
+
+  .baa-home .process-intro-copy p {
+    margin: 0;
+    color: #657184;
+    font-size: 13px;
+    line-height: 1.95;
+  }
+
+  /* PROCESS GRID */
+
+  .baa-home .process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+  }
+
+  /* PROCESS CARD */
+
+  .baa-home .process-card {
+    position: relative;
+    min-width: 0;
+
+    padding: 30px 27px 27px;
+
+    background: #ffffff;
+    border: 1px solid #e4ded2;
+    border-top: 2px solid #c5a46d;
+
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease,
+      border-color 0.3s ease;
+  }
+
+  .baa-home .process-card:hover {
+    transform: translateY(-6px);
+    border-color: #c5a46d;
+    box-shadow: 0 20px 40px rgba(7, 27, 51, 0.09);
+  }
+
+  /* NUMBER AND LABEL */
+
+  .baa-home .process-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .baa-home .process-number {
+    display: block;
+
+    color: #b58a45;
+    font-family: Manrope, sans-serif;
+    font-size: 43px;
+    font-weight: 750;
+    line-height: 1;
+    letter-spacing: -0.07em;
+  }
+
+  .baa-home .process-step-label {
+    color: #a78342;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: 0.16em;
+  }
+
+  /* DIVIDER */
+
+  .baa-home .process-line {
+    width: 100%;
+    height: 1px;
+    margin: 27px 0 24px;
+
+    background: #e6e0d5;
+    position: relative;
+  }
+
+  .baa-home .process-line::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -2px;
+
+    width: 35px;
+    height: 3px;
+
+    background: #c5a46d;
+  }
+
+  /* CARD CONTENT */
+
+  .baa-home .process-card h3 {
+    margin: 0 0 13px;
+
+    color: #102744;
+    font-family: Manrope, sans-serif;
+    font-size: 19px;
+    font-weight: 750;
+    line-height: 1.4;
+    letter-spacing: -0.025em;
+  }
+
+  .baa-home .process-card p {
+    min-height: 75px;
+    margin: 0;
+
+    color: #657184;
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  /* BOTTOM LABEL */
+
+  .baa-home .process-card-index {
+    display: block;
+    margin-top: 27px;
+
+    color: #a78342;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 0.17em;
+  }
+
+  /* FOOTER */
+
+  .baa-home .process-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    margin-top: 55px;
+  }
+
+  .baa-home .process-footer p {
+    margin: 0;
+
+    color: #657184;
+    font-size: 11px;
+    text-align: center;
+    letter-spacing: 0.025em;
+  }
+
+  .baa-home .process-footer strong {
+    color: #a78342;
+    font-weight: 800;
+  }
+
+  .baa-home .process-footer-line {
+    width: 55px;
+    height: 1px;
+    flex-shrink: 0;
+    background: #c5a46d;
+  }
+
+  /* TABLET */
+
+  @media (max-width: 900px) {
+    .baa-home .process {
+      padding: 90px 0;
+    }
+
+    .baa-home .process-intro {
+      gap: 35px;
+      margin-bottom: 55px;
+    }
+
+    .baa-home .process-grid {
+      gap: 15px;
+    }
+
+    .baa-home .process-card {
+      padding: 25px 20px;
+    }
+
+    .baa-home .process-card h3 {
+      font-size: 17px;
+    }
+  }
+
+  /* MOBILE */
+
+  @media (max-width: 700px) {
+    .baa-home .process {
+      padding: 75px 0;
+    }
+
+    .baa-home .process-intro {
+      grid-template-columns: 1fr;
+      gap: 22px;
+      margin-bottom: 38px;
+    }
+
+    .baa-home .process-intro h2 {
+      font-size: clamp(34px, 8vw, 42px);
+    }
+
+    .baa-home .process-intro h2 span {
+      display: inline;
+    }
+
+    .baa-home .process-grid {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+
+    .baa-home .process-card {
+      padding: 26px 23px;
+    }
+
+    .baa-home .process-number {
+      font-size: 38px;
+    }
+
+    .baa-home .process-line {
+      margin: 21px 0;
+    }
+
+    .baa-home .process-card h3 {
+      font-size: 19px;
+    }
+
+    .baa-home .process-card p {
+      min-height: 0;
+    }
+
+    .baa-home .process-card-index {
+      margin-top: 20px;
+    }
+
+    .baa-home .process-footer {
+      margin-top: 35px;
+      gap: 10px;
+    }
+
+    .baa-home .process-footer-line {
+      width: 25px;
+    }
+  }
+
+  /* SMALL MOBILE */
+
+  @media (max-width: 380px) {
+    .baa-home .process-card {
+      padding: 23px 19px;
+    }
+
+    .baa-home .process-step-label {
+      font-size: 7px;
+    }
+  }
+
+  /* =====================================================
+   07 — FREQUENTLY ASKED QUESTIONS
+   EXECUTIVE LUXURY EDITORIAL DESIGN
+===================================================== */
+
+  .baa-home .faq {
+    position: relative;
+    overflow: hidden;
+    padding: 110px 0;
+    background: #f5f3ef;
+  }
+
+  .baa-home .faq-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 85px;
+    align-items: start;
+  }
+
+  /* LEFT INTRO */
+
+  .baa-home .faq-intro {
+    max-width: 440px;
+  }
+
+  .baa-home .faq-intro .eyebrow {
+    color: #a78342;
+    margin-bottom: 22px;
+  }
+
+  .baa-home .faq-intro h2 {
+    margin: 0 0 20px;
+
+    color: #071b33;
+    font-family: Manrope, sans-serif;
+    font-size: clamp(37px, 4vw, 49px);
+    font-weight: 750;
+    line-height: 1.16;
+    letter-spacing: -0.045em;
+  }
+
+  .baa-home .faq-intro h2 span {
+    display: block;
+    color: #a78342;
+  }
+
+  .baa-home .faq-description {
+    margin: 0;
+    color: #657184;
+    font-size: 13px;
+    line-height: 1.95;
+  }
+
+  /* CONTACT PANEL */
+
+  .baa-home .faq-contact {
+    margin-top: 38px;
+    padding: 28px;
+
+    background: #071b33;
+    border: 1px solid #c5a46d;
+    border-radius: 0;
+  }
+
+  .baa-home .faq-contact-label {
+    display: block;
+    margin-bottom: 15px;
+
+    color: #d7b978;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 0.16em;
+  }
+
+  .baa-home .faq-contact h3 {
+    margin: 0 0 12px;
+
+    color: #ffffff;
+    font-family: Manrope, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .baa-home .faq-contact p {
+    margin: 0 0 22px;
+    color: #b7c3d0;
+    font-size: 12px;
+    line-height: 1.85;
+  }
+
+  .baa-home .faq-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+
+    color: #e8c66b !important;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.09em;
+
+    transition: color 0.25s ease;
+  }
+
+  .baa-home .faq-contact-link span {
+    font-size: 17px;
+    transition: transform 0.25s ease;
+  }
+
+  .baa-home .faq-contact-link:hover {
+    color: #ffffff !important;
+  }
+
+  .baa-home .faq-contact-link:hover span {
+    transform: translate(4px, -4px);
+  }
+
+  /* FAQ LIST */
+
+  .baa-home .faq-list {
+    display: block;
+    border-top: 1px solid #d8d2c7;
+  }
+
+  .baa-home .faq-list details {
+    border-bottom: 1px solid #d8d2c7;
+  }
+
+  /* QUESTION */
+
+  .baa-home .faq-list summary {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    min-height: 78px;
+    padding: 20px 42px 20px 0;
+
+    color: #102744;
+    font-family: Manrope, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .baa-home .faq-list summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .baa-home .faq-list summary > span {
+    flex: 0 0 28px;
+
+    color: #a78342;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+  }
+
+  /* PLUS / MINUS ICON */
+
+  .baa-home .faq-list summary::after {
+    content: "+";
+
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: grid;
+    place-items: center;
+
+    width: 27px;
+    height: 27px;
+
+    border: 1px solid #c5a46d;
+    border-radius: 50%;
+
+    color: #a78342;
+    font-family: Inter, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+
+    transition: all 0.25s ease;
+  }
+
+  .baa-home .faq-list details[open] summary::after {
+    content: "−";
+    background: #102744;
+    border-color: #102744;
+    color: #ffffff;
+  }
+
+  .baa-home .faq-list summary:hover {
+    color: #a78342;
+  }
+
+  /* ANSWER */
+
+  .baa-home .faq-answer {
+    padding: 0 48px 24px;
+
+    color: #657184;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 620px;
+  }
+
+  .baa-home .faq-list summary:focus-visible {
+    outline: 2px solid #c5a46d;
+    outline-offset: 4px;
+  }
+
+  /* TABLET */
+
+  @media (max-width: 900px) {
+    .baa-home .faq {
+      padding: 90px 0;
+    }
+
+    .baa-home .faq-grid {
+      gap: 40px;
+    }
+
+    .baa-home .faq-contact {
+      padding: 23px;
+    }
+  }
+
+  /* MOBILE */
+
+  @media (max-width: 700px) {
+    .baa-home .faq {
+      padding: 75px 0;
+    }
+
+    .baa-home .faq-grid {
+      grid-template-columns: 1fr;
+      gap: 42px;
+    }
+
+    .baa-home .faq-intro {
+      max-width: 100%;
+    }
+
+    .baa-home .faq-intro h2 {
+      font-size: clamp(35px, 8vw, 42px);
+    }
+
+    .baa-home .faq-intro h2 span {
+      display: inline;
+    }
+
+    .baa-home .faq-contact {
+      margin-top: 27px;
+    }
+
+    .baa-home .faq-list summary {
+      min-height: 72px;
+      gap: 13px;
+      font-size: 13px;
+    }
+
+    .baa-home .faq-answer {
+      padding: 0 35px 22px 41px;
+      font-size: 12px;
+    }
+  }
+
+  /* SMALL MOBILE */
+
+  @media (max-width: 380px) {
+    .baa-home .faq-list summary {
+      font-size: 12px;
+      padding-right: 35px;
+    }
+
+    .baa-home .faq-list summary > span {
+      flex-basis: 23px;
+    }
+  }
+
+  /* =====================================================
+   08 — FINAL CALL TO ACTION
+   EXECUTIVE LUXURY CLOSING SECTION
+===================================================== */
+
+  .baa-home .final-cta {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 110px 24px 100px;
+    text-align: center;
+
+    background:
+      radial-gradient(
+        ellipse at 80% 10%,
+        rgba(49, 84, 119, 0.55),
+        transparent 42%
+      ),
+      linear-gradient(120deg, #071b33 0%, #102744 55%, #0a1e35 100%);
+  }
+
+  /* ARCHITECTURAL DECORATION */
+
+  .baa-home .final-cta-decoration {
+    position: absolute;
+    z-index: -1;
+
+    top: -330px;
+    right: -170px;
+
+    width: 680px;
+    height: 680px;
+
+    border: 1px solid rgba(197, 164, 109, 0.24);
+    border-radius: 50%;
+
+    box-shadow:
+      0 0 0 40px rgba(197, 164, 109, 0.045),
+      0 0 0 85px rgba(197, 164, 109, 0.025),
+      0 0 0 135px rgba(197, 164, 109, 0.015);
+
+    pointer-events: none;
+  }
+
+  /* CONTENT */
+
+  .baa-home .final-cta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+  }
+
+  .baa-home .final-cta .eyebrow {
+    justify-content: center;
+    color: #d7b978;
+    margin-bottom: 25px;
+  }
+
+  .baa-home .final-cta h2 {
+    max-width: 850px;
+    margin: 0 auto 22px;
+
+    color: #ffffff;
+    font-family: Manrope, sans-serif;
+    font-size: clamp(39px, 5vw, 61px);
+    font-weight: 750;
+    line-height: 1.14;
+    letter-spacing: -0.05em;
+  }
+
+  .baa-home .final-cta h2 span {
+    display: block;
+    color: #d7b978;
+  }
+
+  /* DESCRIPTION */
+
+  .baa-home .final-cta-description {
+    max-width: 650px;
+    margin: 0 auto 34px;
+
+    color: #c0cbd7;
+    font-size: 14px;
+    line-height: 1.95;
+  }
+
+  /* BUTTONS */
+
+  .baa-home .final-cta-actions {
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .baa-home .final-cta-actions .btn {
+    min-height: 52px;
+    padding: 15px 25px;
+    font-size: 11px;
+    letter-spacing: 0.035em;
+  }
+
+  .baa-home .final-cta-actions .btn-outline {
+    border-color: rgba(255, 255, 255, 0.45);
+  }
+
+  /* BOTTOM NOTE */
+
+  .baa-home .final-cta-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+
+    margin-top: 37px;
+
+    color: #aebccc;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.17em;
+  }
+
+  .baa-home .final-cta-note span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #c5a46d;
+  }
+
+  /* TABLET */
+
+  @media (max-width: 900px) {
+    .baa-home .final-cta {
+      padding: 95px 24px;
+    }
+  }
+
+  /* MOBILE */
+
+  @media (max-width: 700px) {
+    .baa-home .final-cta {
+      padding: 78px 20px;
+    }
+
+    .baa-home .final-cta h2 {
+      font-size: clamp(35px, 9vw, 45px);
+    }
+
+    .baa-home .final-cta-description {
+      font-size: 13px;
+      margin-bottom: 27px;
+    }
+
+    .baa-home .final-cta-actions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+    }
+
+    .baa-home .final-cta-actions .btn {
+      width: 100%;
+      min-height: 51px;
+    }
+
+    .baa-home .final-cta-note {
+      font-size: 8px;
+      letter-spacing: 0.1em;
+      line-height: 1.7;
+    }
+
+    .baa-home .final-cta-decoration {
+      width: 420px;
+      height: 420px;
+      top: -200px;
+      right: -250px;
+    }
+  }
+
+  /* SMALL MOBILE */
+
+  @media (max-width: 380px) {
+    .baa-home .final-cta h2 {
+      font-size: 33px;
+    }
+
+    .baa-home .final-cta {
+      padding: 68px 17px;
+    }
+  }
+
+  /* =====================================================
+   02 — EXECUTIVE BRAND VALUES
+   BAYT AL ARQAM SIGNATURE STRIP
+===================================================== */
+
+  .baa-home .trust-strip {
+    position: relative;
+    width: 100%;
+    padding: 43px 30px;
+
+    background: #f5f3ef;
+    border-top: 1px solid #d8c9aa;
+    border-bottom: 1px solid #e4ded3;
+  }
+
+.baa-home .trust-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1.35fr repeat(4, 1fr);
+  align-items: center;
+}
+
+  /* INTRODUCTION */
+
+  .baa-home .trust-intro {
+    padding-right: 35px;
+  }
+
+  .baa-home .trust-eyebrow {
+    display: block;
+    margin-bottom: 11px;
+
+    color: #a78342;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 0.16em;
+    line-height: 1.5;
+  }
+
+  .baa-home .trust-intro h2 {
+    max-width: 260px;
+    margin: 0;
+
+    color: #102744;
+    font-family: Manrope, sans-serif;
+    font-size: 19px;
+    font-weight: 750;
+    line-height: 1.4;
+    letter-spacing: -0.035em;
+  }
+
+  .baa-home .trust-intro h2 span {
+    color: #a78342;
+  }
+
+  /* VALUE ITEMS */
+
+  .baa-home .trust-item {
+    position: relative;
+    min-width: 0;
+    min-height: 68px;
+
+    padding: 8px 22px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .baa-home .trust-item:not(:first-child) {
+    border-left: 1px solid #d9d0c1;
+  }
+
+  .baa-home .trust-marker {
+    width: 24px;
+    height: 2px;
+    margin-bottom: 11px;
+
+    background: #c5a46d;
+    transition: width 0.3s ease;
+  }
+
+  .baa-home .trust-item:hover .trust-marker {
+    width: 42px;
+  }
+
+  .baa-home .trust-item h3 {
+    margin: 0 0 5px;
+
+    color: #102744;
+    font-family: Manrope, sans-serif;
+    font-size: 13px;
+    font-weight: 750;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+  }
+
+  .baa-home .trust-item p {
+    margin: 0;
+
+    color: #718096;
+    font-size: 10px;
+    line-height: 1.65;
+  }
+
+  /* TABLET */
+
+  @media (max-width: 1050px) {
+    .baa-home .trust-strip {
+      padding: 34px 25px;
+    }
+
+    .baa-home .trust-inner {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      row-gap: 25px;
+    }
+
+    .baa-home .trust-intro {
+      grid-column: 1 / -1;
+      padding: 0 0 20px;
+      border-bottom: 1px solid #d9d0c1;
+    }
+
+    .baa-home .trust-intro h2 {
+      max-width: 450px;
+    }
+
+    .baa-home .trust-item:first-of-type {
+      border-left: none;
+      padding-left: 0;
+    }
+  }
+
+  /* MOBILE */
+
+  @media (max-width: 700px) {
+    .baa-home .trust-strip {
+      padding: 32px 22px;
+    }
+
+    .baa-home .trust-inner {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 22px;
+    }
+
+    .baa-home .trust-intro {
+      padding-bottom: 22px;
+    }
+
+    .baa-home .trust-intro h2 {
+      font-size: 21px;
+    }
+
+    .baa-home .trust-item {
+      min-height: 75px;
+      padding: 8px 14px;
+    }
+
+    .baa-home .trust-item:nth-of-type(odd) {
+      border-left: none;
+      padding-left: 0;
+    }
+
+    .baa-home .trust-item h3 {
+      font-size: 12px;
+    }
+
+    .baa-home .trust-item p {
+      font-size: 10px;
+    }
+  }
+
+  /* SMALL MOBILE */
+
+  @media (max-width: 380px) {
+    .baa-home .trust-strip {
+      padding: 28px 17px;
+    }
+
+    .baa-home .trust-item {
+      padding-right: 8px;
+    }
+
+    .baa-home .trust-intro h2 {
+      font-size: 19px;
+    }
+  }
+
+  /* TRUST INTRO */
+  .baa-home .trust-eyebrow {
+    font-size: 13px;
+  }
+
+  .baa-home .trust-intro h2 {
+    font-size: 24px;
+    line-height: 1.4;
+  }
+
+  /* TRUST ITEMS */
+  .baa-home .trust-item h3 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .baa-home .trust-item p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  /* TABLET */
+  @media (max-width: 1050px) {
+    .baa-home .trust-intro h2 {
+      font-size: 23px;
+    }
+
+    .baa-home .trust-item h3 {
+      font-size: 15px;
+    }
+
+    .baa-home .trust-item p {
+      font-size: 12px;
+    }
+  }
+
+  /* MOBILE */
+  @media (max-width: 700px) {
+    .baa-home .trust-intro h2 {
+      font-size: 23px;
+    }
+
+    .baa-home .trust-item h3 {
+      font-size: 15px;
+    }
+
+    .baa-home .trust-item p {
+      font-size: 12px;
+    }
+  }
+
+  /* SMALL MOBILE */
+  @media (max-width: 380px) {
+    .baa-home .trust-intro h2 {
+      font-size: 21px;
+    }
+
+    .baa-home .trust-item h3 {
+      font-size: 14px;
+    }
+
+    .baa-home .trust-item p {
+      font-size: 11px;
+    }
+  }
+
+  /* =====================================================
+   GLOBAL HORIZONTAL OVERFLOW FIX
+   BAYT AL ARQAM HOMEPAGE
+===================================================== */
+
+  /* Prevent horizontal page scrolling */
+  html {
+    overflow-x: clip !important;
+  }
+
+  body:has(.baa-home) {
+    overflow-x: clip !important;
+    max-width: 100%;
+  }
+
+  /* Keep homepage within viewport */
+  .baa-home {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip !important;
+  }
+
+  /* Prevent grid and flex children from expanding */
+  .baa-home .wrap,
+  .baa-home .trust-inner,
+  .baa-home .about-grid,
+  .baa-home .services-intro,
+  .baa-home .service-row,
+  .baa-home .audience-grid,
+  .baa-home .process-grid,
+  .baa-home .faq-grid {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Media should never exceed their containers */
+  .baa-home img,
+  .baa-home video {
+    max-width: 100%;
+  }
+
+  /* Prevent oversized grid content */
+  .baa-home .trust-item,
+  .baa-home .trust-intro,
+  .baa-home .service-content,
+  .baa-home .service-visual,
+  .baa-home .audience-card,
+  .baa-home .process-card {
+    min-width: 0;
+  }
+
+  /* Keep trust strip inside viewport */
+  .baa-home .trust-strip,
+  .baa-home .trust-inner {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Mobile viewport protection */
+  @media (max-width: 700px) {
+    .baa-home .wrap {
+      width: calc(100% - 36px);
+      max-width: 100%;
+    }
+
+    .baa-home .trust-strip {
+      width: 100%;
+      padding-left: 18px;
+      padding-right: 18px;
+    }
+  }
+</style>
+
+<main class="baa-home">
+  <!-- 01 — HERO VIDEO -->
+  <section class="hero">
+    <video class="hero-video" autoplay="" muted="" loop="" playsinline="" preload="metadata" aria-hidden="true">
+      <source src="https://baytalarqam.com/wp-content/uploads/2026/11/hero-section-bayt-al-arqam.mp4" type="video/mp4">
+    </video>
+    <div class="wrap">
+      <div class="hero-content">
+        <p class="eyebrow">BUSINESS SUPPORT SERVICES · UAE</p>
+        <h1>
+          Practical support for the work behind your <span>business.</span>
+        </h1>
+        <p class="hero-copy">
+          From accounting and bookkeeping to digital marketing and business
+          documentation, Bayt Al Arqam brings together practical support
+          services to help businesses organise essential work and manage their
+          evolving requirements.
+        </p>
+        <div class="actions">
+          <a class="btn btn-gold" href="/services/">Explore our services <span>→</span></a>
+          <a class="btn btn-outline" href="/contact-2/">Discuss your requirements</a>
+        </div>
+        <div class="hero-note">
+          Practical business support for companies in Dubai and across the UAE
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 — EXECUTIVE BRAND VALUES -->
+  <section class="trust-strip" aria-label="The Bayt Al Arqam difference">
+    <div class="trust-inner">
+      <!-- INTRODUCTION -->
+      <div class="trust-intro">
+        <span class="trust-eyebrow">THE BAYT AL ARQAM DIFFERENCE</span>
+        <h2>Business support, <span>thoughtfully delivered.</span></h2>
+      </div>
+
+      <!-- VALUE 01 -->
+      <div class="trust-item">
+        <span class="trust-marker"></span>
+        <h3>Business-focused</h3>
+        <p>Solutions shaped around your priorities.</p>
+      </div>
+
+      <!-- VALUE 02 -->
+      <div class="trust-item">
+        <span class="trust-marker"></span>
+        <h3>Tailored support</h3>
+        <p>Services aligned with your requirements.</p>
+      </div>
+
+      <!-- VALUE 03 -->
+      <div class="trust-item">
+        <span class="trust-marker"></span>
+        <h3>Clear processes</h3>
+        <p>Defined scopes and practical deliverables.</p>
+      </div>
+
+      <!-- VALUE 04 -->
+      <div class="trust-item">
+        <span class="trust-marker"></span>
+        <h3>Growth-oriented</h3>
+        <p>Support as your business evolves.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 — ABOUT -->
+
+  <!-- 03 — WHO WE ARE -->
+  <section class="about">
+    <div class="wrap about-grid">
+      <!-- LEFT: CONTENT -->
+      <div class="about-copy">
+        <p class="eyebrow">WHO WE ARE</p>
+
+        <h2>
+          Thoughtful support for
+          <span class="about-highlight">the business behind your ambition.</span>
+        </h2>
+
+        <p class="about-intro">
+          Bayt Al Arqam brings together practical business support services
+          designed to help companies manage the essential work behind their
+          operations.
+        </p>
+
+        <p>
+          Our services span accounting and bookkeeping, digital marketing and
+          SEO, company profile development, and procurement and tender
+          documentation.
+        </p>
+
+        <p>
+          We believe good business support begins with understanding your
+          requirements, defining a clear scope and focusing on meaningful
+          deliverables.
+        </p>
+
+        <div class="about-divider"></div>
+
+        <div class="about-signature">
+          <span class="about-signature-mark">BA</span>
+          <div>
+            <strong>Bayt Al Arqam</strong>
+            <span>Business Support Services · UAE</span>
+          </div>
+        </div>
+
+        <a class="btn btn-gold about-cta" href="/about/">
+          Discover Our Story <span>→</span>
+        </a>
+      </div>
+
+      <!-- RIGHT: IMAGE -->
+      <div class="about-image-wrap">
+        <div class="about-image-frame">
+          <img class="about-image" src="https://baytalarqam.com/wp-content/uploads/2026/11/Corporate-Analytics-by-the-Skyline-1.png" alt="Business professional reviewing financial reports in a modern Dubai office" loading="lazy">
+
+          <div class="about-image-caption">
+            <span>01 / OUR APPROACH</span>
+            <strong>Clarity in every business decision.</strong>
+          </div>
+        </div>
+
+        <div class="about-image-decoration" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 — SERVICES -->
+
+  <!-- 04 — OUR SERVICES -->
+  <section class="services">
+    <div class="wrap">
+      <!-- SECTION INTRO -->
+      <div class="services-intro">
+        <div class="services-heading">
+          <p class="eyebrow">OUR EXPERTISE</p>
+
+          <h2>
+            The right support for
+            <span>what moves your business forward.</span>
+          </h2>
+        </div>
+
+        <div class="services-intro-copy">
+          <p>
+            From financial organisation to digital visibility and business
+            documentation, explore practical services designed around your
+            business requirements.
+          </p>
+        </div>
+      </div>
+
+      <!-- SERVICE LIST -->
+      <div class="service-list">
+        <!-- SERVICE 01 -->
+        <article class="service-row">
+          <div class="service-content">
+            <span class="service-number">01</span>
+
+            <span class="service-category"> FINANCIAL MANAGEMENT </span>
+
+            <h3>Accounting &amp; Bookkeeping</h3>
+
+            <p>
+              Maintain organised financial records with bookkeeping, account
+              reconciliation and structured financial reporting support.
+            </p>
+
+            <a href="/services/accounting-bookkeeping/" class="service-discover">
+              EXPLORE ACCOUNTING SERVICES
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="service-visual">
+            <img src="https://baytalarqam.com/wp-content/uploads/2026/11/Corporate-Analytics-by-the-Skyline-1.png" alt="Accounting and financial reporting workspace" loading="lazy">
+            <span class="service-image-index">01 / 04</span>
+          </div>
+        </article>
+
+        <!-- SERVICE 02 -->
+        <article class="service-row">
+          <div class="service-content">
+            <span class="service-number">02</span>
+
+            <span class="service-category"> DIGITAL PRESENCE </span>
+
+            <h3>Digital Marketing &amp; SEO</h3>
+
+            <p>
+              Strengthen your online presence through digital marketing support,
+              search engine optimisation and visibility-focused strategies.
+            </p>
+
+            <a href="/services/digital-marketing-seo/" class="service-discover">
+              EXPLORE DIGITAL MARKETING
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="service-visual">
+            <img src="https://baytalarqam.com/wp-content/uploads/2026/11/Digital-Marketing-Analytics-Workspace.png" alt="Digital marketing and SEO analytics workspace" loading="lazy">
+            <span class="service-image-index">02 / 04</span>
+          </div>
+        </article>
+
+        <!-- SERVICE 03 -->
+        <article class="service-row">
+          <div class="service-content">
+            <span class="service-number">03</span>
+
+            <span class="service-category"> BUSINESS PRESENTATION </span>
+
+            <h3>Company Profile Development</h3>
+
+            <p>
+              Present your organisation with professionally structured company
+              profiles, business introductions and corporate presentations.
+            </p>
+
+            <a href="/services/company-profile-development/" class="service-discover">
+              EXPLORE COMPANY PROFILES
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="service-visual">
+            <img src="https://baytalarqam.com/wp-content/uploads/2026/11/Professional-Company-Profile-Workspace.png" alt="Professional company profile development workspace" loading="lazy">
+            <span class="service-image-index">03 / 04</span>
+          </div>
+        </article>
+
+        <!-- SERVICE 04 -->
+        <article class="service-row">
+          <div class="service-content">
+            <span class="service-number">04</span>
+
+            <span class="service-category"> PROCUREMENT SUPPORT </span>
+
+            <h3>Procurement &amp; Tender Documentation</h3>
+
+            <p>
+              Organise procurement requirements through structured
+              documentation, editable templates and tender documentation
+              support.
+            </p>
+
+            <a href="/services/procurement-tender-documentation/" class="service-discover">
+              EXPLORE PROCUREMENT
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="service-visual">
+            <img src="https://baytalarqam.com/wp-content/uploads/2026/11/Procurement-Tender-Documentation-Workspace.png" alt="Procurement and tender documentation workspace" loading="lazy">
+            <span class="service-image-index">04 / 04</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- ALL SERVICES CTA -->
+      <div class="services-footer">
+        <p>Looking for a specific business support solution?</p>
+
+        <a href="/services/" class="services-all-link">
+          VIEW ALL SERVICES <span>↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 — WHO WE SERVE -->
+  <section class="audience">
+    <div class="wrap">
+      <!-- SECTION INTRO -->
+      <div class="audience-heading">
+        <p class="eyebrow">WHO WE WORK WITH</p>
+
+        <h2>
+          Supporting businesses
+          <span>at every stage of their journey.</span>
+        </h2>
+
+        <p>
+          Every business has different priorities. We provide practical support
+          shaped around your organisation, operations and evolving requirements.
+        </p>
+      </div>
+
+      <!-- AUDIENCE GRID -->
+      <div class="audience-grid">
+        <!-- 01 -->
+        <article class="audience-card">
+          <div class="audience-topline">
+            <span class="audience-number">01</span>
+            <span class="audience-kicker">BUILDING THE FOUNDATIONS</span>
+          </div>
+
+          <h3>Startups &amp; New Businesses</h3>
+
+          <p>
+            Establish organised financial records, present your business
+            professionally and identify the support needed as your operations
+            take shape.
+          </p>
+
+          <span class="audience-decoration" aria-hidden="true">01</span>
+        </article>
+
+        <!-- 02 -->
+        <article class="audience-card">
+          <div class="audience-topline">
+            <span class="audience-number">02</span>
+            <span class="audience-kicker">MANAGING DAY-TO-DAY GROWTH</span>
+          </div>
+
+          <h3>Small &amp; Medium Businesses</h3>
+
+          <p>
+            Bring together bookkeeping, digital visibility and business
+            documentation support around your current business priorities.
+          </p>
+
+          <span class="audience-decoration" aria-hidden="true">02</span>
+        </article>
+
+        <!-- 03 -->
+        <article class="audience-card">
+          <div class="audience-topline">
+            <span class="audience-number">03</span>
+            <span class="audience-kicker">SUPPORTING OPERATIONS</span>
+          </div>
+
+          <h3>Established Businesses</h3>
+
+          <p>
+            Address ongoing financial record, marketing and documentation
+            requirements with a clearly agreed service scope.
+          </p>
+
+          <span class="audience-decoration" aria-hidden="true">03</span>
+        </article>
+
+        <!-- 04 -->
+        <article class="audience-card">
+          <div class="audience-topline">
+            <span class="audience-number">04</span>
+            <span class="audience-kicker">FOCUSED BUSINESS SUPPORT</span>
+          </div>
+
+          <h3>Entrepreneurs &amp; Business Owners</h3>
+
+          <p>
+            Discuss the practical work behind your business, from financial
+            organisation and company profiles to digital and tender
+            documentation.
+          </p>
+
+          <span class="audience-decoration" aria-hidden="true">04</span>
+        </article>
+      </div>
+
+      <!-- BOTTOM STATEMENT -->
+      <div class="audience-footer">
+        <span class="audience-footer-line"></span>
+        <p>
+          Different businesses. Different priorities.
+          <strong>One practical approach.</strong>
+        </p>
+        <span class="audience-footer-line"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 — HOW WE WORK -->
+  <section class="process">
+    <div class="wrap">
+      <!-- INTRO -->
+      <div class="process-intro">
+        <div>
+          <p class="eyebrow">OUR APPROACH</p>
+
+          <h2>
+            A thoughtful process.
+            <span>Clear business outcomes.</span>
+          </h2>
+        </div>
+
+        <div class="process-intro-copy">
+          <p>
+            Every engagement begins with understanding your requirements. We
+            follow a straightforward approach to identify the right support and
+            establish clear expectations from the beginning.
+          </p>
+        </div>
+      </div>
+
+      <!-- PROCESS TIMELINE -->
+      <div class="process-grid">
+        <!-- STEP 01 -->
+        <article class="process-card">
+          <div class="process-card-top">
+            <span class="process-number">01</span>
+            <span class="process-step-label">FIRST STEP</span>
+          </div>
+
+          <div class="process-line"></div>
+
+          <h3>Understand Your Requirements</h3>
+
+          <p>
+            We take the time to understand your business, current priorities and
+            the support you need.
+          </p>
+
+          <span class="process-card-index">DISCOVER</span>
+        </article>
+
+        <!-- STEP 02 -->
+        <article class="process-card">
+          <div class="process-card-top">
+            <span class="process-number">02</span>
+            <span class="process-step-label">SECOND STEP</span>
+          </div>
+
+          <div class="process-line"></div>
+
+          <h3>Identify the Right Services</h3>
+
+          <p>
+            We identify relevant services, discuss the requirements and
+            establish a clearly defined scope.
+          </p>
+
+          <span class="process-card-index">STRATEGISE</span>
+        </article>
+
+        <!-- STEP 03 -->
+        <article class="process-card">
+          <div class="process-card-top">
+            <span class="process-number">03</span>
+            <span class="process-step-label">FINAL STEP</span>
+          </div>
+
+          <div class="process-line"></div>
+
+          <h3>Agree on the Next Steps</h3>
+
+          <p>
+            We clarify deliverables, establish expectations and agree on how to
+            move forward together.
+          </p>
+
+          <span class="process-card-index">PROCEED</span>
+        </article>
+      </div>
+
+      <!-- BOTTOM NOTE -->
+      <div class="process-footer">
+        <span class="process-footer-line"></span>
+
+        <p>
+          A clear understanding.
+          <strong>A defined direction.</strong>
+          A practical way forward.
+        </p>
+
+        <span class="process-footer-line"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 — FREQUENTLY ASKED QUESTIONS -->
+  <section class="faq">
+    <div class="wrap faq-grid">
+      <!-- LEFT INTRODUCTION -->
+      <div class="faq-intro">
+        <p class="eyebrow">GOOD TO KNOW</p>
+
+        <h2>
+          Questions worth
+          <span>answering.</span>
+        </h2>
+
+        <p class="faq-description">
+          Explore answers to common questions about Bayt Al Arqam, our services
+          and how we work with businesses across the UAE.
+        </p>
+
+        <div class="faq-contact">
+          <span class="faq-contact-label">NEED MORE INFORMATION?</span>
+
+          <h3>Let's talk about your requirements.</h3>
+
+          <p>
+            Have a specific question or need help identifying the right service?
+            Our team would be happy to hear from you.
+          </p>
+
+          <a href="/contact-2/" class="faq-contact-link">
+            CONTACT OUR TEAM <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT FAQ ACCORDION -->
+      <div class="faq-list">
+        <details>
+          <summary>
+            <span>01</span>
+            What services does Bayt Al Arqam provide?
+          </summary>
+          <div class="faq-answer">
+            Bayt Al Arqam offers accounting and bookkeeping, digital marketing
+            and SEO, company profile development, and procurement and tender
+            documentation support.
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span>02</span>
+            Which businesses do you support?
+          </summary>
+          <div class="faq-answer">
+            We aim to support startups, small and medium businesses, established
+            organisations and entrepreneurs with relevant business support
+            requirements.
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span>03</span>
+            Do you support businesses in Dubai?
+          </summary>
+          <div class="faq-answer">
+            Our services are positioned for businesses in Dubai and across the
+            UAE. Contact us to discuss your requirements.
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span>04</span>
+            Can I enquire about an individual service?
+          </summary>
+          <div class="faq-answer">
+            Yes. You can enquire about any individual service through its
+            dedicated service page or contact us directly.
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span>05</span>
+            Do you offer services beyond accounting?
+          </summary>
+          <div class="faq-answer">
+            Yes. Our services also include digital marketing and SEO, company
+            profile development, and procurement and tender documentation.
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span>06</span>
+            How can I get started?
+          </summary>
+          <div class="faq-answer">
+            Contact us with a brief description of your business and
+            requirements. We can discuss the relevant services, scope and next
+            steps.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 — FINAL CALL TO ACTION -->
+  <section class="final-cta">
+    <div class="final-cta-decoration" aria-hidden="true"></div>
+
+    <div class="wrap final-cta-content">
+      <p class="eyebrow">LET'S MOVE FORWARD</p>
+
+      <h2>
+        Your business deserves
+        <span>the right support.</span>
+      </h2>
+
+      <p class="final-cta-description">
+        Whether you need financial organisation, stronger digital visibility or
+        professional business documentation, let's discuss how we can support
+        your next steps.
+      </p>
+
+      <div class="actions final-cta-actions">
+        <a class="btn btn-gold" href="/contact-2/">
+          Discuss Your Requirements
+          <span>↗</span>
+        </a>
+
+        <a class="btn btn-outline" href="/services/"> Explore Our Services </a>
+      </div>
+
+      <div class="final-cta-note">
+        <span></span>
+        PRACTICAL BUSINESS SUPPORT · DUBAI &amp; UAE
+      </div>
+    </div>
+  </section>
+</main>

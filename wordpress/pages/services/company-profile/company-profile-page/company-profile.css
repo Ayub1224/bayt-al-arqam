@@ -1,0 +1,577 @@
+body:has(.baa-company-page) .entry-header,body:has(.baa-company-page) .page-header{display:none!important}
+body:has(.baa-company-page) #secondary,body:has(.baa-company-page) .widget-area{display:none!important}
+body:has(.baa-company-page) #primary,body:has(.baa-company-page) .content-area{float:none!important;width:100%!important;max-width:100%!important}
+body:has(.baa-company-page) .site-content .container{width:min(100% - 40px,1320px)!important;max-width:1320px!important;padding:0!important}
+body:has(.baa-company-page) .site-content{padding-top:0!important}
+body:has(.baa-company-page) .entry-content{margin:0!important}
+.baa-company-page{--ink:#102744;--navy:#17365d;--paper:#f5f7fa;--muted:#64748b;--line:#e2e8f0;--gold:#d7aa35;color:#172b4d;font:400 16px/1.75 Inter,Arial,sans-serif;max-width:100%;overflow:hidden;-webkit-font-smoothing:antialiased}
+.baa-company-page *{box-sizing:border-box}
+.baa-company-page h1,.baa-company-page h2,.baa-company-page h3{font-family:Manrope,Inter,Arial,sans-serif;font-weight:750;letter-spacing:-.035em;line-height:1.13;margin:0 0 17px;color:var(--ink)}
+.baa-company-page h1{font-size:clamp(2.8rem,5.4vw,5.1rem);line-height:1.04;letter-spacing:-.052em;color:#fff;max-width:700px}
+.baa-company-page h1 span,.baa-company-page h2 span{color:var(--gold)}
+.baa-company-page h2{font-size:clamp(2rem,3.5vw,3.15rem)}
+.baa-company-page h3{font-size:1.2rem}
+.baa-company-page p{color:var(--muted);margin:0 0 16px}
+.baa-company-page a{text-decoration:none}
+.baa-company-page .eyebrow{font-size:.69rem;letter-spacing:.19em;font-weight:800;color:var(--gold);margin:0 0 19px;text-transform:uppercase}
+.baa-company-page .hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(34px,6vw,82px);min-height:610px;padding:clamp(55px,7vw,94px);margin:0;background:radial-gradient(ellipse at 78% 25%,#41608080,transparent 36%),radial-gradient(ellipse at 10% 100%,#d7aa3520,transparent 38%),linear-gradient(120deg,#081a30,#102744 55%,#1b4168);border-radius:0 0 22px 22px;box-shadow:0 25px 65px #10274420}
+.baa-company-page .hero:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,transparent 49.5%,#ffffff0b 50%,transparent 50.5%),linear-gradient(0deg,transparent 49.5%,#ffffff0b 50%,transparent 50.5%);background-size:62px 62px;mask-image:linear-gradient(90deg,transparent,#000)}
+.baa-company-page .hero-copy>p:not(.eyebrow){font-size:1.06rem;line-height:1.85;color:#d5e0eb;max-width:590px;margin-bottom:29px}
+.baa-company-page .actions{display:flex;align-items:center;flex-wrap:wrap;gap:13px}
+.baa-company-page .btn{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:14px 22px;border-radius:5px;font-size:.9rem;font-weight:750;transition:transform .22s,box-shadow .22s,background .22s}
+.baa-company-page .btn:hover{transform:translateY(-3px);box-shadow:0 13px 28px #06172c45}
+.baa-company-page .btn-gold{background:linear-gradient(135deg,#e7c86d,#d7aa35 60%,#c79520);color:#102744;border:1px solid #f0d98f;box-shadow:0 8px 22px #d7aa3533}
+.baa-company-page .btn-outline{color:#fff;border:1px solid #ffffff70;background:#ffffff0b}
+.baa-company-page .hero-note{margin-top:30px;color:#b9c8d8;font-size:.78rem;letter-spacing:.025em}
+.baa-company-page .hero-visual{position:relative;min-height:430px;display:grid;place-items:center;perspective:1100px}
+.baa-company-page .orbit{position:absolute;width:min(32vw,390px);aspect-ratio:1;border:1px solid #ffffff35;border-radius:50%;box-shadow:0 0 0 30px #ffffff09,0 0 0 62px #ffffff05}
+.baa-company-page .profile-mock{position:relative;z-index:1;width:min(100%,430px);min-height:360px;padding:27px 30px;background:linear-gradient(145deg,#fff,#edf2f6);border:1px solid #ffffffc9;border-radius:13px;box-shadow:0 38px 90px #06172c75;transform:rotate(-4deg);transition:transform .4s,box-shadow .4s}
+.baa-company-page .hero-visual:hover .profile-mock{transform:rotate(0) translateY(-8px);box-shadow:0 48px 100px #06172c80}
+.baa-company-page .mock-top{display:flex;justify-content:space-between;align-items:center;color:#6c7d90;font-size:.58rem;letter-spacing:.15em;font-weight:800}
+.baa-company-page .mock-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#102744;color:#fff;font:800 1rem Manrope}
+.baa-company-page .mock-kicker{margin:36px 0 10px;color:#b18a2b;font-size:.62rem;font-weight:800;letter-spacing:.18em}
+.baa-company-page .mock-title{font:800 clamp(1.65rem,3vw,2.35rem)/1.08 Manrope,sans-serif;letter-spacing:-.045em;color:#102744;max-width:270px}
+.baa-company-page .mock-rule{height:2px;width:52px;background:#d7aa35;margin:22px 0}
+.baa-company-page .mock-lines{display:grid;gap:8px}
+.baa-company-page .mock-lines i{height:5px;border-radius:5px;background:#dce3e9}
+.baa-company-page .mock-lines i:nth-child(1){width:92%}.baa-company-page .mock-lines i:nth-child(2){width:83%}.baa-company-page .mock-lines i:nth-child(3){width:67%}
+.baa-company-page .mock-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:36px;padding-top:14px;border-top:1px solid #dce3e9;color:#8290a0;font-size:.55rem;letter-spacing:.1em;font-weight:800}
+.baa-company-page .float-note{position:absolute;z-index:2;bottom:18px;left:-12px;padding:14px 18px;background:#fff;border:1px solid #e7edf2;border-radius:8px;box-shadow:0 18px 45px #06172c45;color:#102744;font-size:.78rem;font-weight:800}
+.baa-company-page .float-note span{display:block;color:#718196;font-size:.67rem;font-weight:500;margin-top:3px}
+.baa-company-page .section{padding:clamp(65px,7vw,104px) clamp(18px,5vw,70px)}
+.baa-company-page .intro-grid,.baa-company-page .section-head{display:grid;grid-template-columns:1fr .82fr;align-items:end;gap:48px;margin-bottom:42px}
+.baa-company-page .intro-grid>div:last-child p,.baa-company-page .section-head>p{max-width:550px;margin-bottom:7px}
+.baa-company-page .value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.baa-company-page .value-card{padding:27px 25px 24px;background:linear-gradient(145deg,#fff,#f7f9fb);border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:0 0 10px 10px;box-shadow:0 9px 25px #10274408;transition:transform .25s,box-shadow .25s}
+.baa-company-page .value-card:hover{transform:translateY(-6px);box-shadow:0 20px 42px #10274416}
+.baa-company-page .value-card .index{display:block;margin-bottom:25px;color:#b08a25;font-size:.7rem;font-weight:850;letter-spacing:.14em}
+.baa-company-page .value-card p{font-size:.88rem;margin:0}
+.baa-company-page .deliverables{background:linear-gradient(180deg,#f5f7fa,#fbfcfd)}
+.baa-company-page .deliverable-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.baa-company-page .deliverable{display:grid;grid-template-columns:52px 1fr;gap:17px;padding:25px;background:#fff;border:1px solid #e1e7ed;border-radius:9px;box-shadow:0 8px 22px #10274408;transition:transform .25s,border-color .25s,box-shadow .25s}
+.baa-company-page .deliverable:hover{transform:translateY(-5px);border-color:#d7aa3580;box-shadow:0 18px 35px #10274413}
+.baa-company-page .deliverable-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:9px;background:#f7f1df;color:#9b741b;font:800 .82rem Manrope}
+.baa-company-page .deliverable h3{margin:2px 0 8px;font-size:1.08rem}
+.baa-company-page .deliverable p{font-size:.84rem;margin:0}
+.baa-company-page .approach{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(35px,7vw,90px);align-items:center}
+.baa-company-page .approach-panel{padding:34px;background:linear-gradient(145deg,#102744,#1b4168);border-radius:13px;box-shadow:0 24px 60px #10274425}
+.baa-company-page .approach-panel .panel-label{color:#d7aa35;font-size:.67rem;letter-spacing:.17em;font-weight:800}
+.baa-company-page .approach-panel h3{color:#fff;font-size:1.65rem;margin:18px 0}
+.baa-company-page .approach-panel p{color:#c8d5e2;font-size:.9rem;margin:0}
+.baa-company-page .approach-list{display:grid;gap:17px}
+.baa-company-page .approach-item{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+.baa-company-page .approach-item>span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#f7f1df;color:#9b741b;font-size:.72rem;font-weight:850}
+.baa-company-page .approach-item h3{font-size:1rem;margin:0 0 5px}
+.baa-company-page .approach-item p{font-size:.84rem;margin:0}
+.baa-company-page .audience{background:#fbfcfd}
+.baa-company-page .audience-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.baa-company-page .audience-card{padding:22px 18px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.baa-company-page .audience-card strong{display:block;color:#102744;font:750 1rem Manrope;margin-bottom:8px}
+.baa-company-page .audience-card p{font-size:.8rem;margin:0}
+.baa-company-page .faq{background:#f5f7fa}
+.baa-company-page .faq-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(30px,6vw,75px)}
+.baa-company-page .faq-list details{border-bottom:1px solid #d8e0e8;transition:background .2s}
+.baa-company-page .faq-list summary{position:relative;list-style:none;cursor:pointer;padding:20px 42px 20px 0;color:#102744;font:750 .98rem/1.5 Manrope}
+.baa-company-page .faq-list summary::-webkit-details-marker{display:none}
+.baa-company-page .faq-list summary:after{content:"+";position:absolute;right:4px;top:15px;color:#a77d0d;font-size:1.5rem}
+.baa-company-page .faq-list details[open] summary:after{content:"−"}
+.baa-company-page .faq-list details p{font-size:.87rem;padding:0 35px 18px 0;margin:0}
+.baa-company-page .cta{position:relative;overflow:hidden;margin:0 clamp(14px,4vw,54px) clamp(45px,6vw,80px);padding:clamp(48px,6vw,78px) 24px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#315476,transparent 60%),linear-gradient(120deg,#102744,#17365d);border-radius:14px}
+.baa-company-page .cta:after{content:"";position:absolute;width:320px;height:320px;right:-150px;top:-190px;border:1px solid #ffffff20;border-radius:50%;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff05;pointer-events:none}
+.baa-company-page .cta h2{color:#fff;max-width:800px;margin:0 auto 15px}
+.baa-company-page .cta>p:not(.eyebrow){max-width:650px;margin:0 auto 26px;color:#d1dce8}
+.baa-company-page .cta .eyebrow{margin-bottom:15px}
+.baa-company-page a:focus-visible,.baa-company-page summary:focus-visible{outline:3px solid #3987c3;outline-offset:4px}
+@media(max-width:1000px){.baa-company-page .hero{grid-template-columns:1fr .85fr;padding:58px 38px}.baa-company-page .audience-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:740px){.baa-company-page .hero{grid-template-columns:1fr;padding:54px 23px 42px;min-height:0}.baa-company-page .hero-visual{min-height:350px;margin-top:10px}.baa-company-page .profile-mock{width:min(88%,420px)}.baa-company-page .float-note{left:0;bottom:0}.baa-company-page .intro-grid,.baa-company-page .section-head,.baa-company-page .approach,.baa-company-page .faq-grid{grid-template-columns:1fr;gap:13px}.baa-company-page .value-grid{grid-template-columns:1fr}.baa-company-page .deliverable-grid{grid-template-columns:1fr}.baa-company-page .section{padding:58px 22px}}
+@media(max-width:480px){.baa-company-page .hero{padding:48px 18px 36px}.baa-company-page .hero h1{font-size:clamp(2.65rem,11vw,3.5rem)}.baa-company-page .hero-visual{min-height:310px}.baa-company-page .profile-mock{min-height:310px;padding:23px}.baa-company-page .actions{align-items:stretch;flex-direction:column}.baa-company-page .btn{width:100%}.baa-company-page .audience-grid{grid-template-columns:1fr}.baa-company-page .approach-panel{padding:27px 23px}.baa-company-page .cta{margin-inline:12px}}
+@media(prefers-reduced-motion:reduce){.baa-company-page *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* === Digital Marketing-level full-width and interaction refinement === */
+body.page-id-1458 .baa-company-page{
+ width:100vw!important;max-width:none!important;position:relative!important;
+ left:50%!important;margin-left:-50vw!important;
+}
+body.page-id-1458 .baa-company-page .hero{
+ min-height:680px;grid-template-columns:minmax(0,1.02fr) minmax(420px,.98fr);
+ gap:clamp(42px,6vw,90px);
+ padding:clamp(76px,8vw,112px) max(6vw,calc((100vw - 1160px)/2));
+ border-radius:0;box-shadow:none;
+}
+body.page-id-1458 .baa-company-page .hero-copy{max-width:610px}
+body.page-id-1458 .baa-company-page .hero h1{max-width:650px;font-size:clamp(3.25rem,5.4vw,5.15rem)}
+body.page-id-1458 .baa-company-page .hero-visual{min-height:470px;perspective:1200px}
+body.page-id-1458 .baa-company-page .profile-mock{
+ width:min(100%,470px);min-height:390px;padding:32px 34px;border-radius:18px;
+ transform:rotate(-5deg);box-shadow:0 42px 90px #06172c75,0 12px 28px #06172c35,inset 0 1px 0 #fff;
+}
+body.page-id-1458 .baa-company-page .hero-visual:hover .profile-mock{
+ transform:rotate(0) translateY(-10px) scale(1.025);
+ box-shadow:0 55px 105px #06172c80,0 18px 35px #06172c40;
+}
+body.page-id-1458 .baa-company-page .float-note{left:-28px;bottom:28px;padding:16px 20px;box-shadow:0 22px 50px #06172c38}
+body.page-id-1458 .baa-company-page .section{padding:clamp(72px,7.5vw,108px) max(6vw,calc((100vw - 1160px)/2))}
+body.page-id-1458 .baa-company-page .intro-grid,
+body.page-id-1458 .baa-company-page .section-head,
+body.page-id-1458 .baa-company-page .value-grid,
+body.page-id-1458 .baa-company-page .deliverable-grid,
+body.page-id-1458 .baa-company-page .approach,
+body.page-id-1458 .baa-company-page .audience-grid,
+body.page-id-1458 .baa-company-page .faq-grid{max-width:1160px;margin-left:auto;margin-right:auto}
+body.page-id-1458 .baa-company-page .intro-grid,
+body.page-id-1458 .baa-company-page .section-head{align-items:end;gap:clamp(28px,5vw,72px);margin-bottom:48px}
+body.page-id-1458 .baa-company-page .eyebrow{
+ display:inline-flex;align-items:center;gap:9px;width:max-content;max-width:100%;
+ padding:7px 11px;border:1px solid #d7aa3545;border-radius:3px;
+ background:linear-gradient(110deg,#d7aa351c,#d7aa3508);
+ color:#98721a;font-size:.66rem;letter-spacing:.17em;line-height:1.3;
+}
+body.page-id-1458 .baa-company-page .hero .eyebrow{
+ background:#d7aa3514;border-color:#d7aa3550;color:#e4bd55;
+}
+body.page-id-1458 .baa-company-page .value-card,
+body.page-id-1458 .baa-company-page .deliverable,
+body.page-id-1458 .baa-company-page .audience-card{
+ position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s,background .3s;
+}
+body.page-id-1458 .baa-company-page .value-card:before,
+body.page-id-1458 .baa-company-page .deliverable:before,
+body.page-id-1458 .baa-company-page .audience-card:before{
+ content:"";position:absolute;left:0;top:0;width:100%;height:3px;
+ background:linear-gradient(90deg,#d7aa35,#f0d98f);transform:scaleX(.18);
+ transform-origin:left;transition:transform .35s;
+}
+body.page-id-1458 .baa-company-page .value-card:hover,
+body.page-id-1458 .baa-company-page .deliverable:hover,
+body.page-id-1458 .baa-company-page .audience-card:hover{
+ transform:translateY(-7px);border-color:#d7aa35a8;
+ box-shadow:0 22px 42px #10274418;background:linear-gradient(145deg,#fff,#fffdf7);
+}
+body.page-id-1458 .baa-company-page .value-card:hover:before,
+body.page-id-1458 .baa-company-page .deliverable:hover:before,
+body.page-id-1458 .baa-company-page .audience-card:hover:before{transform:scaleX(1)}
+body.page-id-1458 .baa-company-page .deliverable-icon{transition:transform .3s,background .3s,color .3s}
+body.page-id-1458 .baa-company-page .deliverable:hover .deliverable-icon{transform:translateY(-3px);background:#f2e5bd;color:#7f5d0e}
+body.page-id-1458 .baa-company-page .audience-card{padding:25px 21px;border-top:1px solid #d7aa35}
+body.page-id-1458 .baa-company-page .audience-card strong{font-size:1.02rem}
+body.page-id-1458 .baa-company-page .faq{background:linear-gradient(180deg,#f5f7fa,#eef2f6)}
+body.page-id-1458 .baa-company-page .faq-grid{align-items:start}
+body.page-id-1458 .baa-company-page .faq-list details{
+ display:block;overflow:hidden;padding:0 20px;margin:0 0 10px;
+ border:1px solid #e0e6ed;border-radius:7px;background:#fff;
+ box-shadow:0 5px 18px #10274406;
+ transition:border-color .28s,box-shadow .28s,background .28s,transform .28s;
+}
+body.page-id-1458 .baa-company-page .faq-list details:hover{
+ border-color:#d7aa3580;transform:translateY(-2px);box-shadow:0 12px 26px #10274410;
+}
+body.page-id-1458 .baa-company-page .faq-list details[open]{
+ border-color:#d7aa35a8;box-shadow:0 14px 30px #10274412;
+ background:linear-gradient(145deg,#fff,#fffdf8);
+}
+body.page-id-1458 .baa-company-page .faq-list summary{
+ padding:19px 34px 19px 0;transition:color .25s;
+}
+body.page-id-1458 .baa-company-page .faq-list summary:after{transition:transform .28s,color .25s}
+body.page-id-1458 .baa-company-page .faq-list details[open] summary{color:#98721a}
+body.page-id-1458 .baa-company-page .faq-list details[open] summary:after{transform:rotate(180deg)}
+body.page-id-1458 .baa-company-page .faq-list details p{margin:0 25px 19px 0;line-height:1.8;animation:baaCompanyFaq .32s ease both}
+@keyframes baaCompanyFaq{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
+body.page-id-1458 .baa-company-page .cta{
+ max-width:1160px;margin:0 auto clamp(48px,6vw,82px);
+ padding:clamp(65px,7vw,90px) 24px;border-radius:14px;
+ box-shadow:0 24px 65px #10274425;
+}
+body.page-id-1458 .baa-company-page .cta .btn{margin-top:5px}
+@media(max-width:900px){
+ body.page-id-1458 .baa-company-page .hero{grid-template-columns:1fr 1fr;gap:25px;padding-left:5vw;padding-right:5vw;min-height:600px}
+ body.page-id-1458 .baa-company-page .hero h1{font-size:clamp(2.8rem,5.5vw,4rem)}
+ body.page-id-1458 .baa-company-page .profile-mock{padding:24px}
+ body.page-id-1458 .baa-company-page .section{padding-left:5vw;padding-right:5vw}
+}
+@media(max-width:720px){
+ body.page-id-1458 .baa-company-page .hero{grid-template-columns:1fr;min-height:0;padding:64px 22px 48px;gap:12px}
+ body.page-id-1458 .baa-company-page .hero h1{font-size:clamp(2.8rem,10vw,4rem)}
+ body.page-id-1458 .baa-company-page .hero-visual{min-height:350px;margin-top:4px}
+ body.page-id-1458 .baa-company-page .profile-mock{width:min(88%,440px);transform:rotate(-2deg)}
+ body.page-id-1458 .baa-company-page .float-note{left:0;bottom:4px}
+ body.page-id-1458 .baa-company-page .intro-grid,
+ body.page-id-1458 .baa-company-page .section-head,
+ body.page-id-1458 .baa-company-page .approach,
+ body.page-id-1458 .baa-company-page .faq-grid{grid-template-columns:1fr;gap:14px}
+ body.page-id-1458 .baa-company-page .value-grid,
+ body.page-id-1458 .baa-company-page .deliverable-grid{grid-template-columns:1fr}
+ body.page-id-1458 .baa-company-page .audience-grid{grid-template-columns:repeat(2,1fr)}
+ body.page-id-1458 .baa-company-page .section{padding:60px 22px}
+ body.page-id-1458 .baa-company-page .cta{margin-left:16px;margin-right:16px}
+}
+@media(max-width:540px){
+ body.page-id-1458 .baa-company-page .hero{padding:55px 18px 42px}
+ body.page-id-1458 .baa-company-page .hero-visual{min-height:310px}
+ body.page-id-1458 .baa-company-page .profile-mock{padding:20px 18px;min-height:320px}
+ body.page-id-1458 .baa-company-page .float-note{max-width:85%;font-size:.72rem}
+ body.page-id-1458 .baa-company-page .audience-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1458 .baa-company-page *{transition:none!important;animation:none!important}
+ body.page-id-1458 .baa-company-page .value-card:hover,
+ body.page-id-1458 .baa-company-page .deliverable:hover,
+ body.page-id-1458 .baa-company-page .audience-card:hover{transform:none}
+ body.page-id-1458 .baa-company-page .faq-list details p{animation:none!important}
+}
+
+/* === Premium CTA buttons — consistent hierarchy, contrast and motion === */
+body.page-id-1458 .baa-company-page .actions{gap:14px}
+body.page-id-1458 .baa-company-page a.btn,
+body.page-id-1458 .baa-company-page .cta a.btn{
+ position:relative;isolation:isolate;overflow:hidden;
+ display:inline-flex;align-items:center;justify-content:center;gap:10px;
+ min-height:54px;padding:15px 25px;border-radius:6px;
+ font:800 .88rem/1.2 Inter,Arial,sans-serif;letter-spacing:.005em;
+ text-align:center;text-decoration:none!important;
+ transition:transform .28s cubic-bezier(.2,.75,.25,1),box-shadow .28s,border-color .28s,background .28s,color .28s;
+}
+body.page-id-1458 .baa-company-page a.btn:before,
+body.page-id-1458 .baa-company-page .cta a.btn:before{
+ content:"";position:absolute;z-index:-1;inset:0;
+ background:linear-gradient(110deg,transparent 20%,#ffffff45 48%,transparent 72%);
+ transform:translateX(-130%);transition:transform .65s cubic-bezier(.2,.75,.25,1);
+}
+body.page-id-1458 .baa-company-page a.btn:hover:before,
+body.page-id-1458 .baa-company-page .cta a.btn:hover:before{transform:translateX(130%)}
+body.page-id-1458 .baa-company-page a.btn-gold,
+body.page-id-1458 .baa-company-page .cta a.btn-gold{
+ color:#102744!important;background:linear-gradient(115deg,#f0d98f 0%,#dfb94f 36%,#c99524 100%)!important;
+ border:1px solid #f3d987!important;
+ box-shadow:0 8px 0 #946d19,0 13px 27px #d7aa3540,inset 0 1px 0 #fff8!important;
+ text-shadow:none!important;
+}
+body.page-id-1458 .baa-company-page a.btn-gold:hover,
+body.page-id-1458 .baa-company-page .cta a.btn-gold:hover{
+ color:#081a30!important;transform:translateY(-4px);
+ box-shadow:0 8px 0 #946d19,0 20px 36px #d7aa3555,inset 0 1px 0 #fff!important;
+}
+body.page-id-1458 .baa-company-page a.btn-gold:active,
+body.page-id-1458 .baa-company-page .cta a.btn-gold:active{
+ transform:translateY(2px);box-shadow:0 3px 0 #946d19,0 7px 15px #d7aa3535!important;
+}
+body.page-id-1458 .baa-company-page a.btn-outline{
+ color:#fff!important;background:linear-gradient(135deg,#ffffff12,#ffffff05)!important;
+ border:1px solid #ffffff80!important;box-shadow:inset 0 1px 0 #ffffff1c,0 7px 18px #06172c20!important;
+ backdrop-filter:blur(8px);
+}
+body.page-id-1458 .baa-company-page a.btn-outline:hover{
+ color:#f3d987!important;background:#ffffff16!important;border-color:#e6c56b!important;
+ transform:translateY(-4px);box-shadow:0 14px 28px #06172c38!important;
+}
+body.page-id-1458 .baa-company-page a.btn:focus-visible,
+body.page-id-1458 .baa-company-page .cta a.btn:focus-visible{
+ outline:3px solid #6aa8d8!important;outline-offset:4px;
+}
+body.page-id-1458 .baa-company-page .faq-grid>div>.btn{margin-top:15px}
+@media(max-width:720px){
+ body.page-id-1458 .baa-company-page .actions{align-items:stretch;gap:12px}
+ body.page-id-1458 .baa-company-page a.btn{width:100%;min-height:53px;padding:15px 18px}
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1458 .baa-company-page a.btn,
+ body.page-id-1458 .baa-company-page a.btn:before{transition:none!important}
+}
+
+
+/* Button reset: match Digital Marketing & SEO — flat, restrained CTA */
+body.page-id-1458 .baa-company-page a.btn,
+body.page-id-1458 .baa-company-page .cta a.btn{
+ display:inline-flex;align-items:center;justify-content:center;
+ min-height:43px;padding:12px 19px;border-radius:3px;
+ font:700 .78rem/1.2 Inter,Arial,sans-serif;letter-spacing:0;
+ text-decoration:none!important;text-shadow:none!important;
+ box-shadow:none!important;backdrop-filter:none!important;
+ transform:none;overflow:visible;
+ transition:background .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease,transform .2s ease;
+}
+body.page-id-1458 .baa-company-page a.btn:before,
+body.page-id-1458 .baa-company-page .cta a.btn:before{display:none!important;content:none!important}
+body.page-id-1458 .baa-company-page a.btn-gold,
+body.page-id-1458 .baa-company-page .cta a.btn-gold{
+ color:#102744!important;background:#d9ad37!important;
+ border:1px solid #d9ad37!important;
+ box-shadow:0 3px 8px #10274418!important;
+}
+body.page-id-1458 .baa-company-page a.btn-gold:hover,
+body.page-id-1458 .baa-company-page .cta a.btn-gold:hover{
+ color:#102744!important;background:#e5bf58!important;border-color:#e5bf58!important;
+ box-shadow:0 5px 12px #10274420!important;transform:translateY(-2px);
+}
+body.page-id-1458 .baa-company-page a.btn-gold:active,
+body.page-id-1458 .baa-company-page .cta a.btn-gold:active{
+ transform:translateY(0);box-shadow:0 2px 5px #10274418!important;
+}
+body.page-id-1458 .baa-company-page a.btn-outline{
+ color:#fff!important;background:transparent!important;
+ border:1px solid #ffffff65!important;box-shadow:none!important;
+}
+body.page-id-1458 .baa-company-page a.btn-outline:hover{
+ color:#fff!important;background:#ffffff12!important;
+ border-color:#ffffffb0!important;box-shadow:none!important;transform:translateY(-2px);
+}
+body.page-id-1458 .baa-company-page a.btn:focus-visible,
+body.page-id-1458 .baa-company-page .cta a.btn:focus-visible{
+ outline:2px solid #d9ad37!important;outline-offset:3px;
+}
+@media(max-width:720px){
+ body.page-id-1458 .baa-company-page a.btn{width:100%;min-height:45px;padding:13px 16px}
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1458 .baa-company-page a.btn,
+ body.page-id-1458 .baa-company-page a.btn:before{transition:none!important}
+}
+
+
+/* Refined hover for the three business-value cards: calm, stable and consistent */
+body.page-id-1458 .baa-company-page .value-card{
+ position:relative;overflow:hidden;
+ border:1px solid #e2e8f0!important;border-top:2px solid #d7aa35!important;
+ background:#fff!important;
+ box-shadow:0 6px 18px #10274408!important;
+ transform:none!important;
+ transition:border-color .22s ease,box-shadow .22s ease,background-color .22s ease!important;
+}
+body.page-id-1458 .baa-company-page .value-card:before{display:none!important;content:none!important}
+body.page-id-1458 .baa-company-page .value-card:hover{
+ transform:none!important;
+ border-color:#d7aa3580!important;border-top-color:#c79520!important;
+ background:#fffdf8!important;
+ box-shadow:0 10px 24px #10274410!important;
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1458 .baa-company-page .value-card{transition:none!important}
+}
+
+
+/* Match Digital Marketing & SEO benefit-card hover interaction */
+body.page-id-1458 .baa-company-page .value-card{
+ position:relative;isolation:isolate;overflow:hidden;
+ border:1px solid #e2e8f0!important;border-top:2px solid #d7aa35!important;
+ border-radius:0 0 11px 11px!important;
+ background:#fff!important;
+ box-shadow:0 8px 24px #10274408!important;
+ transform:translateY(0);
+ transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease,background .3s ease!important;
+}
+body.page-id-1458 .baa-company-page .value-card:before{display:none!important;content:none!important}
+body.page-id-1458 .baa-company-page .value-card:after{
+ content:"";position:absolute;right:-55px;bottom:-72px;width:130px;height:130px;
+ border:1px solid #d7aa3540;border-radius:50%;
+ box-shadow:0 0 0 18px #d7aa3509,0 0 0 36px #d7aa3505;
+ pointer-events:none;z-index:-1;
+ transition:transform .4s ease;
+}
+body.page-id-1458 .baa-company-page .value-card:hover{
+ transform:translateY(-7px)!important;
+ border-color:#d9c58e!important;border-top-color:#d7aa35!important;
+ background:#fff!important;
+ box-shadow:0 20px 40px #10274416!important;
+}
+body.page-id-1458 .baa-company-page .value-card:hover:after{transform:scale(1.2)}
+body.page-id-1458 .baa-company-page .value-card .index,
+body.page-id-1458 .baa-company-page .value-card h3{
+ position:relative;z-index:1;transition:color .3s ease;
+}
+body.page-id-1458 .baa-company-page .value-card:hover h3{color:#98721a}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1458 .baa-company-page .value-card,
+ body.page-id-1458 .baa-company-page .value-card:after,
+ body.page-id-1458 .baa-company-page .value-card h3{transition:none!important}
+ body.page-id-1458 .baa-company-page .value-card:hover{transform:none!important}
+}
+
+
+/* Final CTA correction: reproduce Digital Marketing & SEO button styling */
+body.page-id-1458 .baa-company-page .btn,
+body.page-id-1458 .baa-company-page a.btn,
+body.page-id-1458 .baa-company-page .cta .btn{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ min-height:50px!important;padding:14px 23px!important;border-radius:5px!important;
+ font:800 .9rem/1.2 Inter,Arial,sans-serif!important;
+ text-decoration:none!important;text-shadow:none!important;
+ transition:transform .22s ease,box-shadow .22s ease,background .22s ease,border-color .22s ease,color .22s ease!important;
+}
+body.page-id-1458 .baa-company-page .btn:hover,
+body.page-id-1458 .baa-company-page a.btn:hover,
+body.page-id-1458 .baa-company-page .cta .btn:hover{
+ transform:translateY(-3px)!important;box-shadow:0 13px 28px #0003!important;
+}
+body.page-id-1458 .baa-company-page .btn-gold,
+body.page-id-1458 .baa-company-page a.btn-gold,
+body.page-id-1458 .baa-company-page .cta .btn-gold{
+ color:#102744!important;
+ background:linear-gradient(135deg,#e4bd55,#d7aa35 58%,#c99720)!important;
+ border:1px solid #f4d98a!important;
+ box-shadow:0 8px 20px #d7aa3535!important;
+}
+body.page-id-1458 .baa-company-page .btn-gold:hover,
+body.page-id-1458 .baa-company-page a.btn-gold:hover,
+body.page-id-1458 .baa-company-page .cta .btn-gold:hover{
+ color:#102744!important;
+ background:linear-gradient(135deg,#f4d982,#e6bd56)!important;
+ border-color:#f7e3aa!important;
+ transform:translateY(-3px)!important;
+ box-shadow:0 14px 30px #d7aa3555!important;
+}
+body.page-id-1458 .baa-company-page .btn-outline,
+body.page-id-1458 .baa-company-page a.btn-outline{
+ color:#fff!important;background:#ffffff0d!important;
+ border:1px solid #ffffff70!important;box-shadow:none!important;
+}
+body.page-id-1458 .baa-company-page .btn-outline:hover,
+body.page-id-1458 .baa-company-page a.btn-outline:hover{
+ color:#102744!important;background:#fff!important;border-color:#fff!important;
+ box-shadow:0 12px 26px #0003!important;transform:translateY(-3px)!important;
+}
+body.page-id-1458 .baa-company-page .btn:focus-visible,
+body.page-id-1458 .baa-company-page a.btn:focus-visible{
+ outline:2px solid #d7aa35!important;outline-offset:3px;
+}
+@media(max-width:720px){
+ body.page-id-1458 .baa-company-page .btn,
+ body.page-id-1458 .baa-company-page a.btn{width:auto!important;max-width:100%;min-height:48px!important;padding:13px 18px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1458 .baa-company-page .btn,
+ body.page-id-1458 .baa-company-page a.btn{transition:none!important}
+ body.page-id-1458 .baa-company-page .btn:hover,
+ body.page-id-1458 .baa-company-page a.btn:hover{transform:none!important}
+}
+
+
+/* Process section alignment and hierarchy refinement */
+body.page-id-1458 .baa-company-page .baa-process-section{
+ padding-top:clamp(62px,6.5vw,88px);
+ padding-bottom:clamp(72px,7vw,96px);
+}
+body.page-id-1458 .baa-company-page .baa-process-section .section-head{
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.82fr);
+ align-items:start;gap:clamp(36px,6vw,84px);
+ max-width:1160px;margin:0 auto 46px;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .section-head>div{
+ display:flex;flex-direction:column;align-items:flex-start;min-width:0;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .section-head .eyebrow{
+ display:inline-flex!important;align-items:center;align-self:flex-start;
+ width:max-content;max-width:100%;margin:0 0 18px!important;
+ padding:7px 11px!important;border:1px solid #d7aa3555!important;
+ border-radius:3px!important;background:#d7aa3512!important;
+ color:#98721a!important;font-size:.66rem!important;font-weight:850!important;
+ line-height:1.25!important;letter-spacing:.17em!important;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .section-head h2{
+ max-width:650px;margin:0!important;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .section-head>p{
+ align-self:start;max-width:500px;margin:35px 0 0!important;
+ padding-left:22px;border-left:2px solid #d7aa35;
+ color:#64748b;font-size:.96rem;line-height:1.85;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .approach{
+ max-width:1160px;margin:0 auto;
+ grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+ gap:clamp(36px,6vw,82px);align-items:center;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .approach-panel{
+ padding:clamp(30px,3vw,40px);border-radius:12px;
+ box-shadow:0 20px 48px #1027441c;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .panel-label{
+ display:inline-flex;align-items:center;width:max-content;
+ margin:0 0 3px;padding:6px 9px;
+ border:1px solid #d7aa3550;border-radius:3px;
+ background:#d7aa3518;color:#e5c15f;
+ font-size:.65rem;line-height:1.2;letter-spacing:.16em;font-weight:850;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .approach-panel h3{
+ margin:16px 0 13px;max-width:420px;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .approach-list{
+ gap:21px;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .approach-item{
+ grid-template-columns:38px minmax(0,1fr);gap:15px;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .approach-item>span{
+ width:36px;height:36px;border:1px solid #e8d8aa;
+ background:#faf5e8;color:#98721a;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .approach-item h3{
+ margin:2px 0 6px;font-size:1.02rem;
+}
+body.page-id-1458 .baa-company-page .baa-process-section .approach-item p{
+ max-width:590px;line-height:1.75;
+}
+@media(max-width:760px){
+ body.page-id-1458 .baa-company-page .baa-process-section .section-head{
+  grid-template-columns:1fr;gap:14px;margin-bottom:32px;
+ }
+ body.page-id-1458 .baa-company-page .baa-process-section .section-head>p{
+  margin:0!important;padding-left:15px;
+ }
+ body.page-id-1458 .baa-company-page .baa-process-section .approach{
+  grid-template-columns:1fr;gap:30px;
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ body.page-id-1458 .baa-company-page .baa-process-section *{scroll-behavior:auto}
+}
+
+/* Remove the theme's top content spacing so the service hero sits directly below the header */
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .site-content,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .content-wrapper,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) #content,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) #primary,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .content-area,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .post-wrap,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .hentry,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .entry-content {
+  margin-top:0!important;
+  padding-top:0!important;
+}
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .site-content > .container,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .site-content .container {
+  margin-top:0!important;
+  padding-top:0!important;
+}
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .entry-content > :first-child,
+body:is(.page-id-1454,.page-id-1456,.page-id-1458,.page-id-1460) .entry-content > :first-child > :first-child {
+  margin-top:0!important;
+}
+
+
+/* COMPANY PROFILE — FINAL CTA VERTICAL CENTRING */
+
+body.page-id-1458 .baa-company-page .cta-section {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+    min-height: 740px !important;
+    height: auto !important;
+
+    padding: 48px 24px !important;
+    box-sizing: border-box !important;
+}
+
+/* Preserve the existing card design and width */
+body.page-id-1458 .baa-company-page .cta-section > .cta {
+    margin: 0 auto !important;
+    flex: 0 1 1160px !important;
+}
+
+/* Mobile */
+@media (max-width: 720px) {
+    body.page-id-1458 .baa-company-page .cta-section {
+        min-height: 0 !important;
+        padding: 48px 18px !important;
+    }
+}

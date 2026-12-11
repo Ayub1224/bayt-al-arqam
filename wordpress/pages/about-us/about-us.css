@@ -1,0 +1,3008 @@
+/* ==========================================================
+   BAYT AL ARQAM — ABOUT US PAGE V2
+   COMPLETE CONSOLIDATED STYLESHEET
+   Hero / Meaning / Purpose / Philosophy
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   01. PAGE FOUNDATION
+   ---------------------------------------------------------- */
+
+.baav2-about {
+    --navy: #102744;
+    --navy-deep: #081A32;
+    --navy-light: #17365D;
+    --gold: #D9A928;
+    --gold-dark: #B58A20;
+    --white: #FFFFFF;
+    --background: #F5F7FA;
+    --text: #172B4D;
+    --muted: #64748B;
+    --border: #E2E8F0;
+
+    /*
+       Full-bleed breakout from the Sydney content container.
+       Inner content remains constrained by .baav2-container.
+    */
+    width: 100vw;
+    max-width: 100vw;
+    position: relative;
+    left: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    isolation: isolate;
+    overflow: clip;
+
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+.baav2-about *,
+.baav2-about *::before,
+.baav2-about *::after {
+    box-sizing: border-box;
+}
+
+.baav2-about h1,
+.baav2-about h2,
+.baav2-about h3,
+.baav2-about p {
+    margin-top: 0;
+}
+
+.baav2-about h1,
+.baav2-about h2,
+.baav2-about h3 {
+    font-family: 'Manrope', sans-serif;
+}
+
+.baav2-about a {
+    text-decoration: none;
+}
+
+.baav2-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* ----------------------------------------------------------
+   SHARED EYEBROW
+   ---------------------------------------------------------- */
+
+.baav2-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 27px;
+
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.baav2-eyebrow > span {
+    width: 34px;
+    height: 1px;
+    flex: 0 0 34px;
+    background: var(--gold);
+}
+
+.baav2-eyebrow-dark {
+    color: var(--navy-light);
+}
+
+
+/* ----------------------------------------------------------
+   02. HERO
+   ---------------------------------------------------------- */
+
+.baav2-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    min-height: min(850px, 92svh);
+    padding: 120px 7.5% 125px;
+
+    background-color: var(--navy);
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(10, 28, 49, 0.95) 0%,
+            rgba(16, 39, 68, 0.83) 45%,
+            rgba(16, 39, 68, 0.36) 100%
+        ),
+        url('http://baytalarqam.com/wp-content/uploads/2026/12/Dubai-Skyline-at-Dawn-Reflections.png');
+
+    background-position: center, center 48%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Hero content */
+
+.baav2-hero-inner {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.baav2-hero-inner > * {
+    max-width: 780px;
+}
+
+.baav2-hero h1 {
+    color: var(--white);
+    font-size: clamp(44px, 5.5vw, 76px);
+    line-height: 1.12;
+    font-weight: 700;
+    letter-spacing: -2.8px;
+    margin-bottom: 26px;
+}
+
+.baav2-hero h1 span {
+    color: var(--gold);
+}
+
+.baav2-hero-lead,
+.baav2-hero-description {
+    max-width: 620px;
+    color: rgba(255,255,255,0.86);
+    font-size: 15px;
+    line-height: 1.85;
+    margin-bottom: 14px;
+}
+
+.baav2-hero-description {
+    color: rgba(255,255,255,0.68);
+    font-size: 13px;
+}
+
+.baav2-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 34px;
+}
+
+.baav2-button {
+    min-height: 53px;
+    padding: 0 23px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    transition: all .3s ease;
+}
+
+.baav2-button-gold {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.baav2-button-gold:hover {
+    background: #E8BC4A;
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
+.baav2-button-outline {
+    border: 1px solid rgba(255,255,255,.55);
+    color: var(--white);
+    background: transparent;
+}
+
+.baav2-button-outline:hover {
+    background: var(--white);
+    color: var(--navy);
+}
+
+.baav2-hero-index {
+    position: absolute;
+    z-index: 2;
+    right: 7.5%;
+    bottom: 90px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    color: rgba(255,255,255,.72);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.baav2-hero-index strong {
+    color: var(--gold);
+    font-size: 28px;
+    font-family: 'Manrope', sans-serif;
+}
+
+.baav2-hero-index > span {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+}
+
+.baav2-scroll {
+    position: absolute;
+    z-index: 2;
+    bottom: 30px;
+    left: 7.5%;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    color: rgba(255,255,255,.65);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.baav2-scroll span {
+    width: 45px;
+    height: 1px;
+    background: var(--gold);
+}
+
+/* Semi-circle is confined to Hero */
+
+.baav2-hero-circle {
+    position: absolute;
+    z-index: 1;
+    right: -170px;
+    top: 50%;
+
+    width: 650px;
+    height: 650px;
+
+    transform: translateY(-50%);
+    border: 1px solid rgba(217,169,40,.25);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.baav2-hero-circle::before,
+.baav2-hero-circle::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.11);
+    border-radius: 50%;
+}
+
+.baav2-hero-circle::before {
+    inset: 45px;
+}
+
+.baav2-hero-circle::after {
+    inset: 95px;
+}
+
+
+/* ----------------------------------------------------------
+   03. MEANING
+   ---------------------------------------------------------- */
+
+.baav2-meaning {
+    position: relative;
+    isolation: isolate;
+
+    padding: 120px 7.5% 35px;
+    background: var(--background);
+}
+
+.baav2-meaning-grid {
+    display: grid;
+    grid-template-columns: .92fr 1.08fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.baav2-brand-visual {
+    position: relative;
+    padding-top: 34px;
+}
+
+.baav2-section-index {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.baav2-brand-artwork {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 410px;
+    padding: 55px 35px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    background: var(--navy);
+    color: var(--white);
+}
+
+.baav2-brand-circle {
+    position: absolute;
+    z-index: -1;
+    width: 390px;
+    height: 390px;
+    right: -160px;
+    top: -115px;
+
+    border: 1px solid rgba(217,169,40,.38);
+    border-radius: 50%;
+}
+
+.baav2-brand-circle::after {
+    content: "";
+    position: absolute;
+    inset: 45px;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 50%;
+}
+
+.baav2-arabic {
+    color: var(--white);
+    font-family: serif;
+    font-size: 58px;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.baav2-brand-divider {
+    width: 65px;
+    height: 2px;
+    background: var(--gold);
+    margin-bottom: 23px;
+}
+
+.baav2-brand-artwork > strong {
+    color: var(--white);
+    font-family: 'Manrope', sans-serif;
+    font-size: 27px;
+    letter-spacing: 1.5px;
+}
+
+.baav2-brand-translation {
+    color: var(--gold);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.baav2-number-grid {
+    position: absolute;
+    right: 25px;
+    bottom: 24px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 28px);
+    gap: 8px;
+    opacity: .27;
+}
+
+.baav2-number-grid span {
+    width: 28px;
+    height: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,.5);
+    color: var(--white);
+    font-size: 8px;
+}
+
+.baav2-artwork-caption {
+    display: block;
+    margin-top: 16px;
+
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.baav2-meaning-content h2 {
+    color: var(--navy);
+    font-size: clamp(36px, 4vw, 52px);
+    line-height: 1.18;
+    letter-spacing: -1.7px;
+    margin-bottom: 25px;
+}
+
+.baav2-meaning-content h2 span {
+    display: block;
+    color: var(--gold-dark);
+}
+
+.baav2-meaning-content h3 {
+    color: var(--navy);
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.baav2-meaning-content > p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.95;
+    margin-bottom: 15px;
+}
+
+.baav2-quote {
+    margin: 27px 0 0;
+    padding: 20px 23px;
+    background: var(--white);
+    border-left: 3px solid var(--gold);
+}
+
+.baav2-quote > span {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 36px;
+    line-height: 1;
+}
+
+.baav2-quote p {
+    color: var(--navy);
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.8;
+    margin: 8px 0 0;
+}
+
+.baav2-meaning-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-top: 85px;
+    padding: 23px 0;
+
+    border-top: 1px solid var(--border);
+
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+
+/* ----------------------------------------------------------
+   04. PURPOSE
+   ---------------------------------------------------------- */
+
+.baav2-purpose {
+    position: relative;
+    isolation: isolate;
+
+    padding: 100px 7.5%;
+    background: var(--navy);
+    color: var(--white);
+}
+
+.baav2-purpose-grid {
+    display: grid;
+    grid-template-columns: 1fr .95fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.baav2-purpose-content {
+    min-width: 0;
+}
+
+.baav2-purpose-content h2 {
+    color: var(--white);
+    font-size: clamp(38px, 4vw, 53px);
+    line-height: 1.19;
+    letter-spacing: -1.7px;
+    margin-bottom: 25px;
+}
+
+.baav2-purpose-content h2 span {
+    color: var(--gold);
+}
+
+.baav2-purpose-content > p {
+    color: rgba(255,255,255,.76);
+    font-size: 13px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+    max-width: 530px;
+}
+
+.baav2-principles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 14px;
+
+    margin-top: 30px;
+    padding: 22px 0;
+
+    border-top: 1px solid rgba(255,255,255,.17);
+    border-bottom: 1px solid rgba(255,255,255,.17);
+}
+
+.baav2-principles > div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.baav2-principles > div > span {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.baav2-principles strong {
+    color: var(--white);
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+}
+
+.baav2-principles small {
+    color: rgba(255,255,255,.62);
+    font-size: 9px;
+    line-height: 1.65;
+}
+
+.baav2-purpose-link {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+
+    margin-top: 28px;
+    padding-bottom: 8px;
+
+    border-bottom: 1px solid rgba(217,169,40,.6);
+    color: var(--gold);
+
+    font-size: 11px;
+    font-weight: 700;
+    transition: gap .3s ease;
+}
+
+.baav2-purpose-link:hover {
+    color: var(--white);
+    gap: 20px;
+}
+
+/* Purpose image */
+
+.baav2-purpose-visual {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 470px;
+    background: var(--navy-light);
+}
+
+.baav2-purpose-visual img {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform .8s ease;
+}
+
+.baav2-purpose-visual:hover img {
+    transform: scale(1.035);
+}
+
+.baav2-purpose-image-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+
+    background: linear-gradient(
+        0deg,
+        rgba(8,26,50,.65) 0%,
+        transparent 45%
+    );
+}
+
+.baav2-purpose-circle {
+    position: absolute;
+    z-index: 2;
+
+    width: 520px;
+    height: 520px;
+    top: 50%;
+    right: -260px;
+
+    transform: translateY(-50%);
+
+    border: 1px solid rgba(217,169,40,.45);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.baav2-purpose-circle::after {
+    content: "";
+    position: absolute;
+    inset: 45px;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 50%;
+}
+
+.baav2-purpose-caption {
+    position: absolute;
+    z-index: 3;
+    bottom: 22px;
+    left: 22px;
+    right: 22px;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    color: var(--white);
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+
+/* ----------------------------------------------------------
+   05. PHILOSOPHY
+   ---------------------------------------------------------- */
+
+.baav2-philosophy {
+    position: relative;
+    isolation: isolate;
+
+    padding: 105px 7.5% 35px;
+    background: var(--background);
+}
+
+.baav2-philosophy-heading {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 70px;
+    align-items: end;
+
+    margin-bottom: 50px;
+}
+
+.baav2-philosophy-heading h2 {
+    color: var(--navy);
+    font-size: clamp(36px, 4vw, 49px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    margin: 0;
+}
+
+.baav2-philosophy-heading h2 span {
+    display: block;
+    color: var(--gold-dark);
+}
+
+.baav2-philosophy-heading > p {
+    max-width: 440px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.baav2-philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: 16px;
+}
+
+.baav2-card {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 260px;
+    padding: 26px 22px 32px;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.baav2-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(217,169,40,.6);
+    box-shadow: 0 15px 35px rgba(16,39,68,.08);
+}
+
+.baav2-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 38px;
+}
+
+.baav2-card-top > span:first-child {
+    color: #94A3B8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.baav2-card-icon {
+    color: var(--gold-dark);
+    font-size: 34px;
+    line-height: 1;
+}
+
+.baav2-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.baav2-card p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.85;
+    margin-bottom: 0;
+}
+
+.baav2-card-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: var(--gold);
+    transition: width .4s ease;
+}
+
+.baav2-card:hover .baav2-card-line {
+    width: 100%;
+}
+
+.baav2-philosophy-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-top: 65px;
+    padding: 23px 0;
+
+    border-top: 1px solid var(--border);
+
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+
+/* ----------------------------------------------------------
+   06. TABLET
+   ---------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+
+    .baav2-meaning-grid {
+        gap: 45px;
+    }
+
+    .baav2-purpose-grid {
+        gap: 40px;
+    }
+
+    .baav2-philosophy-heading {
+        gap: 35px;
+    }
+
+    .baav2-philosophy-grid {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+
+}
+
+
+/* ----------------------------------------------------------
+   07. MOBILE
+   ---------------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .baav2-hero {
+        min-height: 760px;
+        min-height: 90svh;
+        padding: 100px 24px 115px;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(10,28,49,.94),
+                rgba(16,39,68,.70)
+            ),
+            url('https://baytalarqam.com/wp-content/uploads/2026/12/Dubai-Skyline-at-Dawn_VEVENT.png');
+
+        background-position: center, 60% center;
+    }
+
+    .baav2-hero h1 {
+        font-size: clamp(39px, 10vw, 52px);
+        letter-spacing: -1.8px;
+    }
+
+    .baav2-hero-lead {
+        font-size: 14px;
+    }
+
+    .baav2-hero-description {
+        font-size: 12px;
+    }
+
+    .baav2-actions {
+        flex-direction: column;
+    }
+
+    .baav2-button {
+        width: 100%;
+    }
+
+    .baav2-hero-index {
+        right: 24px;
+        bottom: 65px;
+    }
+
+    .baav2-scroll {
+        left: 24px;
+        bottom: 27px;
+        font-size: 8px;
+    }
+
+    .baav2-hero-circle {
+        width: 400px;
+        height: 400px;
+        right: -280px;
+    }
+
+
+    /* Meaning */
+
+    .baav2-meaning {
+        padding: 80px 24px 25px;
+    }
+
+    .baav2-meaning-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .baav2-brand-artwork {
+        min-height: 350px;
+        padding: 40px 25px;
+    }
+
+    .baav2-arabic {
+        font-size: 48px;
+    }
+
+    .baav2-brand-artwork > strong {
+        font-size: 23px;
+    }
+
+    .baav2-meaning-content h2 {
+        font-size: 38px;
+    }
+
+    .baav2-meaning-footer {
+        flex-direction: column;
+        margin-top: 55px;
+        font-size: 8px;
+    }
+
+
+    /* Purpose */
+
+    .baav2-purpose {
+        padding: 75px 24px;
+    }
+
+    .baav2-purpose-grid {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .baav2-purpose-content h2 {
+        font-size: 37px;
+    }
+
+    .baav2-purpose-content > p {
+        font-size: 13px;
+    }
+
+    .baav2-principles {
+        gap: 9px;
+    }
+
+    .baav2-principles strong {
+        font-size: 12px;
+    }
+
+    .baav2-principles small {
+        font-size: 9px;
+    }
+
+    .baav2-purpose-visual {
+        min-height: 340px;
+    }
+
+
+    /* Philosophy */
+
+    .baav2-philosophy {
+        padding: 75px 24px 25px;
+    }
+
+    .baav2-philosophy-heading {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 35px;
+    }
+
+    .baav2-philosophy-heading h2 {
+        font-size: 36px;
+    }
+
+    .baav2-philosophy-heading > p {
+        font-size: 13px;
+    }
+
+    .baav2-philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .baav2-card {
+        min-height: 220px;
+        padding: 24px;
+    }
+
+    .baav2-card-top {
+        margin-bottom: 25px;
+    }
+
+    .baav2-philosophy-footer {
+        flex-direction: column;
+        margin-top: 40px;
+        font-size: 8px;
+        line-height: 1.8;
+    }
+
+}
+
+
+/* ----------------------------------------------------------
+   08. REDUCED MOTION
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .baav2-about *,
+    .baav2-about *::before,
+    .baav2-about *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+
+/* ==========================================================
+   BAYT AL ARQAM — SECTION 05
+   WHAT WE DO | SERVICES OVERVIEW
+   ========================================================== */
+
+
+/* SECTION FOUNDATION */
+
+.baav2-services {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    padding: 105px 7.5% 35px;
+
+    background: #FFFFFF;
+    overflow: hidden;
+}
+
+.baav2-services .baav2-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* ----------------------------------------------------------
+   SECTION HEADING
+   ---------------------------------------------------------- */
+
+.baav2-services-heading {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: end;
+    gap: 70px;
+
+    margin-bottom: 55px;
+}
+
+.baav2-services-heading-main {
+    min-width: 0;
+}
+
+.baav2-services-heading h2 {
+    color: #102744;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(38px, 4.2vw, 52px);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -1.8px;
+
+    margin: 0;
+}
+
+.baav2-services-heading h2 span {
+    display: block;
+    color: #B58A20;
+}
+
+
+/* INTRODUCTION */
+
+.baav2-services-intro {
+    max-width: 455px;
+    padding-bottom: 5px;
+}
+
+.baav2-services-intro p {
+    color: #64748B;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    line-height: 1.95;
+
+    margin: 0 0 20px;
+}
+
+
+/* EXPLORE ALL SERVICES */
+
+.baav2-services-all-link {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 12px;
+
+    padding-bottom: 8px;
+
+    color: #B58A20 !important;
+    background: transparent !important;
+    border-bottom: 1px solid rgba(181,138,32,.55);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    text-decoration: none !important;
+
+    transition: gap .3s ease, color .3s ease;
+}
+
+.baav2-services-all-link:hover {
+    color: #102744 !important;
+    gap: 19px;
+}
+
+
+/* ----------------------------------------------------------
+   SERVICES GRID
+   ---------------------------------------------------------- */
+
+.baav2-services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+
+    width: 100%;
+    align-items: stretch;
+}
+
+
+/* ----------------------------------------------------------
+   SERVICE CARD
+   ---------------------------------------------------------- */
+
+.baav2-service-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    min-height: 340px;
+
+    padding: 27px 23px 32px;
+
+    background: #F5F7FA;
+    border: 1px solid #E2E8F0;
+    border-radius: 0;
+
+    overflow: hidden;
+
+    transition:
+        transform .35s ease,
+        background .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+}
+
+
+/* HOVER EFFECT */
+
+.baav2-service-card:hover {
+    transform: translateY(-7px);
+
+    background: #FFFFFF;
+    border-color: rgba(217,169,40,.6);
+
+    box-shadow: 0 16px 35px rgba(16,39,68,.08);
+}
+
+
+/* CARD TOP */
+
+.baav2-service-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    margin-bottom: 48px;
+}
+
+
+/* SERVICE NUMBER */
+
+.baav2-service-number {
+    color: #94A3B8;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+
+/* CUSTOM SVG ICON */
+
+.baav2-service-card-top svg {
+    display: block;
+
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+
+    color: #C39424;
+
+    transition:
+        transform .35s ease,
+        color .35s ease;
+}
+
+.baav2-service-card:hover .baav2-service-card-top svg {
+    transform: translateY(-4px);
+    color: #D9A928;
+}
+
+
+/* CARD TITLE */
+
+.baav2-service-card h3 {
+    color: #102744;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -.3px;
+
+    margin: 0 0 15px;
+}
+
+
+/* CARD DESCRIPTION */
+
+.baav2-service-card p {
+    color: #64748B;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+}
+
+
+/* CARD CTA */
+
+.baav2-service-link {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 10px;
+
+    width: fit-content;
+    margin-top: auto;
+    padding-bottom: 7px;
+
+    color: #B58A20 !important;
+    background: transparent !important;
+    border-bottom: 1px solid rgba(181,138,32,.5);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-decoration: none !important;
+
+    transition:
+        gap .3s ease,
+        color .3s ease;
+}
+
+.baav2-service-link:hover {
+    color: #102744 !important;
+    gap: 17px;
+}
+
+
+/* CARD BOTTOM GOLD ANIMATION */
+
+.baav2-service-card-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: #D9A928;
+
+    transition: width .4s ease;
+}
+
+.baav2-service-card:hover .baav2-service-card-line {
+    width: 100%;
+}
+
+
+/* ----------------------------------------------------------
+   SECTION FOOTER
+   ---------------------------------------------------------- */
+
+.baav2-services-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    margin-top: 55px;
+    padding: 23px 0;
+
+    border-top: 1px solid #E2E8F0;
+
+    color: #64748B;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.baav2-services-footer a {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 10px;
+
+    color: #B58A20 !important;
+    font-size: 9px;
+    text-decoration: none !important;
+
+    transition: gap .3s ease;
+}
+
+.baav2-services-footer a:hover {
+    gap: 17px;
+}
+
+
+/* ----------------------------------------------------------
+   TABLET
+   ---------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+
+    .baav2-services-heading {
+        gap: 35px;
+    }
+
+    .baav2-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .baav2-service-card {
+        min-height: 310px;
+    }
+
+}
+
+
+/* ----------------------------------------------------------
+   MOBILE
+   ---------------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .baav2-services {
+        padding: 75px 24px 25px;
+    }
+
+    .baav2-services-heading {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-bottom: 35px;
+    }
+
+    .baav2-services-heading h2 {
+        font-size: 37px;
+        letter-spacing: -1.2px;
+    }
+
+    .baav2-services-intro p {
+        font-size: 13px;
+    }
+
+    .baav2-services-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .baav2-service-card {
+        min-height: 280px;
+        padding: 25px 23px 30px;
+    }
+
+    .baav2-service-card-top {
+        margin-bottom: 30px;
+    }
+
+    .baav2-service-card h3 {
+        font-size: 19px;
+    }
+
+    .baav2-service-card p {
+        font-size: 12px;
+    }
+
+    .baav2-services-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+        margin-top: 40px;
+        line-height: 1.8;
+    }
+
+}
+
+
+/* ----------------------------------------------------------
+   REDUCED MOTION
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .baav2-services *,
+    .baav2-services *::before,
+    .baav2-services *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+
+
+/* ==========================================================
+   09. PHILOSOPHY CARDS — RESTORED ORIGINAL SVG VERSION
+   Matches .baa-philosophy-* HTML classes
+   ========================================================== */
+
+.baav2-about .baa-philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    align-items: stretch;
+}
+
+.baav2-about .baa-philosophy-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 270px;
+    padding: 28px 23px 34px;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 0;
+    overflow: hidden;
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.baav2-about .baa-philosophy-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(217,169,40,.65);
+    box-shadow: 0 16px 35px rgba(16,39,68,.09);
+}
+
+.baav2-about .baa-philosophy-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 38px;
+}
+
+.baav2-about .baa-philosophy-number {
+    color: #94A3B8;
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.baav2-about .baa-philosophy-card-top svg {
+    display: block;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    color: #C39424;
+    transition: transform .35s ease, color .35s ease;
+}
+
+.baav2-about .baa-philosophy-card:hover .baa-philosophy-card-top svg {
+    transform: scale(1.1);
+    color: #D9A928;
+}
+
+.baav2-about .baa-philosophy-card h3 {
+    color: #102744;
+    font-family: 'Manrope', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 13px;
+}
+
+.baav2-about .baa-philosophy-card p {
+    color: #64748B;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.baav2-about .baa-philosophy-card-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: #D9A928;
+    transition: width .4s ease;
+}
+
+.baav2-about .baa-philosophy-card:hover .baa-philosophy-card-line {
+    width: 100%;
+}
+
+
+/* ==========================================================
+   10. RESPONSIVE PHILOSOPHY CARDS
+   ========================================================== */
+
+@media (max-width: 1024px) {
+    .baav2-about .baa-philosophy-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .baav2-about .baa-philosophy-card {
+        min-height: 250px;
+    }
+}
+
+@media (max-width: 600px) {
+    .baav2-about .baa-philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .baav2-about .baa-philosophy-card {
+        min-height: 220px;
+        padding: 25px 23px 32px;
+    }
+
+    .baav2-about .baa-philosophy-card-top {
+        margin-bottom: 25px;
+    }
+
+    .baav2-about .baa-philosophy-card h3 {
+        font-size: 19px;
+    }
+
+    .baav2-about .baa-philosophy-card p {
+        font-size: 12px;
+    }
+}
+
+
+/* ==========================================================
+   11. ABOUT PAGE REDUCED-MOTION SUPPORT
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .baav2-about .baa-philosophy-card,
+    .baav2-about .baa-philosophy-card-top svg,
+    .baav2-about .baa-philosophy-card-line {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+
+
+/* ==========================================================
+   BAYT AL ARQAM — SECTION 06
+   WHO WE STAND BESIDE
+   ========================================================== */
+
+.baav2-about .baav2-audience {
+    --audience-navy: #102744;
+    --audience-deep: #081A32;
+    --audience-gold: #D9A928;
+    --audience-muted: rgba(255,255,255,.68);
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    width: 100%;
+    padding: 110px 7.5% 45px;
+
+    background: var(--audience-navy);
+    color: #FFFFFF;
+}
+
+.baav2-about .baav2-audience .baav2-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* BACKGROUND ARCHITECTURAL CIRCLE */
+
+.baav2-audience-circle {
+    position: absolute;
+    z-index: 0;
+    top: -300px;
+    right: -250px;
+
+    width: 680px;
+    height: 680px;
+
+    border: 1px solid rgba(217,169,40,.17);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.baav2-audience-circle::before,
+.baav2-audience-circle::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 50%;
+}
+
+.baav2-audience-circle::before {
+    inset: 45px;
+}
+
+.baav2-audience-circle::after {
+    inset: 95px;
+}
+
+
+/* SECTION HEADER */
+
+.baav2-audience-header {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: end;
+    gap: 75px;
+
+    margin-bottom: 65px;
+}
+
+.baav2-audience-heading {
+    min-width: 0;
+}
+
+.baav2-audience-heading h2 {
+    color: #FFFFFF;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(37px, 4.1vw, 53px);
+    font-weight: 700;
+    line-height: 1.19;
+    letter-spacing: -1.8px;
+
+    margin: 0;
+}
+
+.baav2-audience-heading h2 span {
+    display: block;
+    color: var(--audience-gold);
+}
+
+.baav2-audience-intro {
+    max-width: 440px;
+    padding-bottom: 5px;
+}
+
+.baav2-audience-intro p {
+    color: var(--audience-muted);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    line-height: 1.95;
+
+    margin: 0 0 15px;
+}
+
+
+/* AUDIENCE GRID */
+
+.baav2-audience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: stretch;
+}
+
+
+/* AUDIENCE CARD */
+
+.baav2-audience-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    min-height: 390px;
+    padding: 30px 27px 25px;
+
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(255,255,255,.15);
+
+    overflow: hidden;
+
+    transition:
+        transform .35s ease,
+        background .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+}
+
+.baav2-audience-card:hover {
+    transform: translateY(-7px);
+
+    background: rgba(255,255,255,.085);
+    border-color: rgba(217,169,40,.65);
+
+    box-shadow: 0 18px 40px rgba(0,0,0,.12);
+}
+
+
+/* CARD TOP */
+
+.baav2-audience-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 43px;
+}
+
+.baav2-audience-number {
+    color: rgba(255,255,255,.48);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.baav2-audience-card-top svg {
+    display: block;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+
+    color: var(--audience-gold);
+
+    transition: transform .35s ease;
+}
+
+.baav2-audience-card:hover .baav2-audience-card-top svg {
+    transform: translateY(-5px);
+}
+
+
+/* CARD EYEBROW */
+
+.baav2-audience-label {
+    display: block;
+    color: var(--audience-gold);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+
+    margin-bottom: 13px;
+}
+
+
+/* CARD TITLE */
+
+.baav2-audience-card h3 {
+    color: #FFFFFF;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -.5px;
+
+    margin: 0 0 16px;
+}
+
+
+/* CARD DESCRIPTION */
+
+.baav2-audience-card p {
+    color: var(--audience-muted);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.95;
+
+    margin: 0 0 30px;
+}
+
+
+/* CARD FOOTER */
+
+.baav2-audience-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: auto;
+    padding-top: 19px;
+
+    border-top: 1px solid rgba(255,255,255,.14);
+}
+
+.baav2-audience-card-footer > span:first-child {
+    color: rgba(255,255,255,.7);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+.baav2-audience-arrow {
+    color: var(--audience-gold);
+    font-size: 17px;
+
+    transition: transform .3s ease;
+}
+
+.baav2-audience-card:hover .baav2-audience-arrow {
+    transform: translate(4px, -4px);
+}
+
+
+/* GOLD BOTTOM ACCENT */
+
+.baav2-audience-card-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: var(--audience-gold);
+
+    transition: width .4s ease;
+}
+
+.baav2-audience-card:hover .baav2-audience-card-line {
+    width: 100%;
+}
+
+
+/* SECTION CLOSING STATEMENT */
+
+.baav2-audience-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    margin-top: 65px;
+    padding: 27px 0 0;
+
+    border-top: 1px solid rgba(255,255,255,.17);
+}
+
+.baav2-audience-footer-mark {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.baav2-audience-footer-mark span {
+    display: block;
+    width: 4px;
+    height: 4px;
+
+    background: var(--audience-gold);
+    border-radius: 50%;
+}
+
+.baav2-audience-footer p {
+    flex: 1;
+
+    color: rgba(255,255,255,.65);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+.baav2-audience-footer p strong {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.baav2-audience-footer > a {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 12px;
+
+    flex-shrink: 0;
+
+    color: var(--audience-gold) !important;
+    background: transparent !important;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-decoration: none !important;
+
+    transition: gap .3s ease;
+}
+
+.baav2-audience-footer > a:hover {
+    gap: 19px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+    .baav2-about .baav2-audience-header {
+        gap: 35px;
+    }
+
+    .baav2-audience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .baav2-audience-card {
+        min-height: 350px;
+    }
+
+    .baav2-audience-card:last-child {
+        grid-column: 1 / -1;
+        min-height: 310px;
+    }
+
+    .baav2-audience-footer {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .baav2-about .baav2-audience {
+        padding: 78px 24px 30px;
+    }
+
+    .baav2-about .baav2-audience-header {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-bottom: 38px;
+    }
+
+    .baav2-audience-heading h2 {
+        font-size: 36px;
+        letter-spacing: -1.2px;
+    }
+
+    .baav2-audience-intro p {
+        font-size: 12px;
+    }
+
+    .baav2-audience-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .baav2-audience-card,
+    .baav2-audience-card:last-child {
+        grid-column: auto;
+        min-height: 330px;
+        padding: 26px 23px 25px;
+    }
+
+    .baav2-audience-card-top {
+        margin-bottom: 32px;
+    }
+
+    .baav2-audience-card h3 {
+        font-size: 20px;
+    }
+
+    .baav2-audience-card p {
+        font-size: 12px;
+    }
+
+    .baav2-audience-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+        margin-top: 40px;
+    }
+
+    .baav2-audience-footer p {
+        font-size: 12px;
+    }
+
+    .baav2-audience-circle {
+        width: 400px;
+        height: 400px;
+        right: -300px;
+        top: -130px;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .baav2-about .baav2-audience *,
+    .baav2-about .baav2-audience *::before,
+    .baav2-about .baav2-audience *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+
+
+/* ==========================================================
+   BAYT AL ARQAM — SECTION 07
+   OUR APPROACH
+   ========================================================== */
+
+.baav2-about .baav2-approach {
+    --approach-navy: #102744;
+    --approach-gold: #B58A20;
+    --approach-gold-light: #D9A928;
+    --approach-muted: #64748B;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    width: 100%;
+    padding: 110px 7.5% 40px;
+
+    background: #F5F7FA;
+    color: var(--approach-navy);
+}
+
+.baav2-about .baav2-approach .baav2-container {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+}
+
+
+/* ----------------------------------------------------------
+   BACKGROUND ARCHITECTURAL DETAIL
+   ---------------------------------------------------------- */
+
+.baav2-approach-circle {
+    position: absolute;
+    z-index: 0;
+
+    width: 650px;
+    height: 650px;
+
+    top: -350px;
+    right: -300px;
+
+    border: 1px solid rgba(16,39,68,.07);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.baav2-approach-circle::before,
+.baav2-approach-circle::after {
+    content: "";
+    position: absolute;
+
+    border: 1px solid rgba(181,138,32,.12);
+    border-radius: 50%;
+}
+
+.baav2-approach-circle::before {
+    inset: 45px;
+}
+
+.baav2-approach-circle::after {
+    inset: 95px;
+}
+
+
+/* ----------------------------------------------------------
+   HEADER
+   ---------------------------------------------------------- */
+
+.baav2-approach-header {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: end;
+
+    gap: 75px;
+    margin-bottom: 70px;
+}
+
+.baav2-approach-heading {
+    min-width: 0;
+}
+
+.baav2-approach-heading h2 {
+    color: var(--approach-navy);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(38px, 4.2vw, 53px);
+    font-weight: 700;
+
+    line-height: 1.19;
+    letter-spacing: -1.8px;
+
+    margin: 0;
+}
+
+.baav2-approach-heading h2 span {
+    display: block;
+    color: var(--approach-gold);
+}
+
+.baav2-approach-intro {
+    max-width: 440px;
+    padding-bottom: 5px;
+}
+
+.baav2-approach-intro p {
+    color: var(--approach-muted);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    line-height: 1.95;
+
+    margin: 0 0 15px;
+}
+
+
+/* ----------------------------------------------------------
+   APPROACH GRID
+   ---------------------------------------------------------- */
+
+.baav2-approach-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+    align-items: stretch;
+}
+
+
+/* ----------------------------------------------------------
+   APPROACH STEP
+   ---------------------------------------------------------- */
+
+.baav2-approach-step {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    min-height: 320px;
+
+    padding: 26px 21px 24px;
+
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+
+    overflow: hidden;
+
+    transition:
+        transform .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+}
+
+.baav2-approach-step:hover {
+    transform: translateY(-6px);
+
+    border-color: rgba(181,138,32,.6);
+
+    box-shadow:
+        0 16px 35px rgba(16,39,68,.07);
+}
+
+
+/* STEP TOP */
+
+.baav2-approach-step-top {
+    position: relative;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 37px;
+}
+
+
+/* STEP NUMBER */
+
+.baav2-approach-number {
+    color: #94A3B8;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* STEP ICON */
+
+.baav2-approach-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    color: var(--approach-gold);
+
+    background: rgba(217,169,40,.09);
+    border: 1px solid rgba(217,169,40,.18);
+
+    transition:
+        transform .35s ease,
+        background .35s ease;
+}
+
+.baav2-approach-icon svg {
+    display: block;
+
+    width: 29px;
+    height: 29px;
+
+    color: currentColor;
+}
+
+.baav2-approach-step:hover .baav2-approach-icon {
+    transform: translateY(-4px);
+
+    background: rgba(217,169,40,.17);
+}
+
+
+/* CONNECTING LINE */
+
+.baav2-approach-connector {
+    position: absolute;
+
+    top: 50%;
+    left: 50px;
+    right: -22px;
+
+    height: 1px;
+
+    background: #E2E8F0;
+
+    pointer-events: none;
+}
+
+
+/* STEP LABEL */
+
+.baav2-approach-label {
+    color: var(--approach-gold);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 8px;
+    font-weight: 700;
+
+    letter-spacing: 1.4px;
+
+    margin-bottom: 12px;
+}
+
+
+/* STEP HEADING */
+
+.baav2-approach-step h3 {
+    color: var(--approach-navy);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+
+    line-height: 1.35;
+
+    margin: 0 0 14px;
+}
+
+
+/* STEP DESCRIPTION */
+
+.baav2-approach-step p {
+    color: var(--approach-muted);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+}
+
+
+/* STEP FOOTER */
+
+.baav2-approach-step-footer {
+    display: block;
+
+    margin-top: auto;
+    padding-top: 17px;
+
+    border-top: 1px solid #E2E8F0;
+
+    color: #94A3B8;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 8px;
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+}
+
+
+/* ----------------------------------------------------------
+   FOOTER
+   ---------------------------------------------------------- */
+
+.baav2-approach-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    margin-top: 65px;
+    padding: 26px 0 0;
+
+    border-top: 1px solid #E2E8F0;
+}
+
+.baav2-approach-footer-content > span {
+    display: block;
+
+    color: #94A3B8;
+
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+
+    margin-bottom: 8px;
+}
+
+.baav2-approach-footer-content p {
+    color: var(--approach-muted);
+
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+.baav2-approach-footer-content p strong {
+    color: var(--approach-navy);
+    font-weight: 700;
+}
+
+
+/* CTA */
+
+.baav2-approach-cta {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    min-height: 48px;
+    padding: 0 19px;
+
+    background: var(--approach-navy) !important;
+    border: 1px solid var(--approach-navy) !important;
+
+    color: #FFFFFF !important;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+    text-decoration: none !important;
+
+    transition:
+        background .3s ease,
+        color .3s ease,
+        transform .3s ease;
+}
+
+.baav2-approach-cta:hover {
+    background: var(--approach-gold-light) !important;
+    border-color: var(--approach-gold-light) !important;
+
+    color: var(--approach-navy) !important;
+
+    transform: translateY(-3px);
+}
+
+
+/* ----------------------------------------------------------
+   TABLET
+   ---------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+
+    .baav2-approach-header {
+        gap: 35px;
+    }
+
+    .baav2-approach-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .baav2-approach-step {
+        min-height: 300px;
+    }
+
+    .baav2-approach-connector {
+        display: none;
+    }
+
+}
+
+
+/* ----------------------------------------------------------
+   MOBILE
+   ---------------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+    .baav2-about .baav2-approach {
+        padding: 78px 24px 30px;
+    }
+
+    .baav2-approach-header {
+        grid-template-columns: 1fr;
+        gap: 22px;
+
+        margin-bottom: 38px;
+    }
+
+    .baav2-approach-heading h2 {
+        font-size: 36px;
+        letter-spacing: -1.2px;
+    }
+
+    .baav2-approach-intro p {
+        font-size: 12px;
+    }
+
+    .baav2-approach-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .baav2-approach-step {
+        min-height: 275px;
+        padding: 25px 23px 24px;
+    }
+
+    .baav2-approach-step-top {
+        margin-bottom: 29px;
+    }
+
+    .baav2-approach-step h3 {
+        font-size: 20px;
+    }
+
+    .baav2-approach-step p {
+        font-size: 12px;
+    }
+
+    .baav2-approach-footer {
+        align-items: flex-start;
+        flex-direction: column;
+
+        gap: 20px;
+        margin-top: 42px;
+    }
+
+    .baav2-approach-cta {
+        width: 100%;
+    }
+
+    .baav2-approach-circle {
+        width: 400px;
+        height: 400px;
+
+        top: -200px;
+        right: -300px;
+    }
+
+}
+
+
+/* ----------------------------------------------------------
+   REDUCED MOTION
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .baav2-about .baav2-approach *,
+    .baav2-about .baav2-approach *::before,
+    .baav2-about .baav2-approach *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+
+/* ABOUT — APPROACH: REMOVE HORIZONTAL CONNECTOR LINES */
+.baav2-approach .baav2-approach-card-top::before,
+.baav2-approach .baav2-approach-card-top::after,
+.baav2-approach .baav2-approach-card-line {
+    display: none !important;
+    content: none !important;
+}
+
+
+
+/* ==========================================================
+   BAYT AL ARQAM — ABOUT PAGE
+   SECTION 08: CLOSING CTA
+   ========================================================== */
+
+.baav2-about .baav2-cta {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 112px 32px;
+    background: #102744;
+    color: #ffffff;
+}
+
+.baav2-about .baav2-cta-inner {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.baav2-about .baav2-cta-eyebrow {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: #D9A928;
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.8px;
+}
+
+.baav2-about .baav2-cta h2 {
+    max-width: 900px;
+    margin: 0 auto;
+    color: #ffffff;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(34px, 4.2vw, 54px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1.8px;
+}
+
+.baav2-about .baav2-cta h2 span {
+    color: #D9A928;
+}
+
+.baav2-about .baav2-cta-description {
+    max-width: 650px;
+    margin: 25px auto 0;
+    color: rgba(255, 255, 255, 0.75);
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.baav2-about .baav2-cta-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 38px;
+}
+
+.baav2-about .baav2-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 56px;
+    padding: 0 28px;
+    border: 1px solid #D9A928;
+    border-radius: 3px;
+    background: #D9A928;
+    color: #102744;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    text-decoration: none;
+    transition: background 0.25s ease,
+                color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.baav2-about .baav2-cta-button span {
+    font-size: 19px;
+    transition: transform 0.25s ease;
+}
+
+.baav2-about .baav2-cta-button:hover {
+    background: transparent;
+    color: #D9A928;
+    transform: translateY(-2px);
+}
+
+.baav2-about .baav2-cta-button:hover span {
+    transform: translateX(4px);
+}
+
+.baav2-about .baav2-cta-note {
+    color: rgba(255, 255, 255, 0.55);
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.6px;
+}
+
+/* Subtle decorative circle */
+.baav2-about .baav2-cta-decoration {
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 50%;
+    width: 580px;
+    height: 580px;
+    border: 1px solid rgba(217, 169, 40, 0.12);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.baav2-about .baav2-cta-decoration::before {
+    position: absolute;
+    inset: 35px;
+    border: 1px solid rgba(255, 255, 255, 0.045);
+    border-radius: 50%;
+    content: "";
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .baav2-about .baav2-cta {
+        padding: 88px 25px;
+    }
+
+    .baav2-about .baav2-cta h2 {
+        font-size: clamp(32px, 6vw, 43px);
+        letter-spacing: -1px;
+    }
+
+    .baav2-about .baav2-cta-description {
+        font-size: 14px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .baav2-about .baav2-cta {
+        padding: 72px 20px;
+    }
+
+    .baav2-about .baav2-cta h2 {
+        font-size: 31px;
+        line-height: 1.3;
+    }
+
+    .baav2-about .baav2-cta-description {
+        margin-top: 20px;
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .baav2-about .baav2-cta-button {
+        width: 100%;
+        max-width: 300px;
+        padding: 0 16px;
+        font-size: 12px;
+    }
+
+    .baav2-about .baav2-cta-note {
+        max-width: 280px;
+        line-height: 1.7;
+    }
+
+    .baav2-about .baav2-cta-decoration {
+        width: 360px;
+        height: 360px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .baav2-about .baav2-cta-button,
+    .baav2-about .baav2-cta-button span {
+        transition: none;
+    }
+}
+
+
+
+
+
+/* ==========================================================
+   ABOUT PAGE — REMOVE GAP BEFORE THE THEME FOOTER
+   ========================================================== */
+
+.baav2-about {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.baav2-about > :last-child {
+    margin-bottom: 0 !important;
+}
+
+.baav2-about .baav2-cta {
+    margin-bottom: 0 !important;
+}
+
+/* Remove Gutenberg HTML block spacing around this page */
+.entry-content .wp-block-html:has(.baav2-about) {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+
+/* ==========================================================
+   BAYT AL ARQAM — ABOUT US
+   BUTTON COLOUR & APPEARANCE REFINEMENT
+   ========================================================== */
+
+/* -----------------------------------------
+   01. HERO BUTTONS — BASE
+----------------------------------------- */
+
+body:has(.baav2-about) .baav2-about .baav2-actions .baav2-button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+
+    min-height: 53px !important;
+    padding: 0 25px !important;
+
+    border-radius: 5px !important;
+
+    font-family: Inter, Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+
+    text-decoration: none !important;
+    text-transform: none !important;
+    text-shadow: none !important;
+
+    opacity: 1 !important;
+
+    transition: all .25s ease !important;
+}
+
+/* -----------------------------------------
+   02. GOLD PRIMARY BUTTON
+----------------------------------------- */
+
+body:has(.baav2-about) .baav2-about .baav2-button-gold,
+body:has(.baav2-about) .baav2-about .baav2-button-gold:visited {
+    color: #102744 !important;
+
+    background: linear-gradient(
+        135deg,
+        #E8C66B 0%,
+        #D7AA35 58%,
+        #C99720 100%
+    ) !important;
+
+    border: 1px solid #F4D98A !important;
+
+    box-shadow: 0 9px 23px rgba(215,170,53,.30) !important;
+}
+
+body:has(.baav2-about) .baav2-about .baav2-button-gold:hover {
+    color: #102744 !important;
+
+    background: linear-gradient(
+        135deg,
+        #F4D982,
+        #E6BD56
+    ) !important;
+
+    border-color: #F7E3AA !important;
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 14px 30px rgba(215,170,53,.38) !important;
+}
+
+/* -----------------------------------------
+   03. OUTLINE SECONDARY BUTTON
+----------------------------------------- */
+
+body:has(.baav2-about) .baav2-about .baav2-button-outline,
+body:has(.baav2-about) .baav2-about .baav2-button-outline:visited {
+    color: #FFFFFF !important;
+
+    background: rgba(255,255,255,.05) !important;
+    border: 1px solid rgba(255,255,255,.45) !important;
+
+    box-shadow: none !important;
+}
+
+body:has(.baav2-about) .baav2-about .baav2-button-outline:hover {
+    color: #102744 !important;
+
+    background: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+
+    transform: translateY(-3px) !important;
+    box-shadow: 0 12px 26px rgba(0,0,0,.20) !important;
+}
+
+/* -----------------------------------------
+   04. CLOSING CTA BUTTON
+----------------------------------------- */
+
+body:has(.baav2-about) .baav2-about .baav2-cta-button,
+body:has(.baav2-about) .baav2-about .baav2-cta-button:visited {
+    color: #102744 !important;
+
+    background: linear-gradient(
+        135deg,
+        #E8C66B,
+        #D7AA35 58%,
+        #C99720
+    ) !important;
+
+    border: 1px solid #F4D98A !important;
+    border-radius: 5px !important;
+
+    font-family: Inter, Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+
+    box-shadow: 0 9px 23px rgba(215,170,53,.25) !important;
+}
+
+body:has(.baav2-about) .baav2-about .baav2-cta-button:hover {
+    color: #FFFFFF !important;
+    background: transparent !important;
+
+    border-color: #D9A928 !important;
+    transform: translateY(-3px) !important;
+}
+
+body:has(.baav2-about) .baav2-about .baav2-cta-button span {
+    color: inherit !important;
+}
+
+/* -----------------------------------------
+   05. OUR APPROACH CTA
+----------------------------------------- */
+
+body:has(.baav2-about) .baav2-about .baav2-approach-cta,
+body:has(.baav2-about) .baav2-about .baav2-approach-cta:visited {
+    color: #FFFFFF !important;
+    background: #102744 !important;
+
+    border: 1px solid #102744 !important;
+    border-radius: 5px !important;
+
+    font-family: Inter, Arial, sans-serif !important;
+    font-weight: 700 !important;
+
+    text-decoration: none !important;
+}
+
+body:has(.baav2-about) .baav2-about .baav2-approach-cta:hover {
+    color: #102744 !important;
+    background: #D9A928 !important;
+
+    border-color: #D9A928 !important;
+    transform: translateY(-3px) !important;
+}
+
+/* -----------------------------------------
+   06. MOBILE BUTTONS
+----------------------------------------- */
+
+@media (max-width: 767px) {
+
+    body:has(.baav2-about) .baav2-about .baav2-actions .baav2-button {
+        width: 100% !important;
+        min-height: 52px !important;
+    }
+
+}
+
+/* -----------------------------------------
+   07. ACCESSIBILITY
+----------------------------------------- */
+
+body:has(.baav2-about) .baav2-about a:focus-visible {
+    outline: 3px solid #3987C3 !important;
+    outline-offset: 4px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body:has(.baav2-about) .baav2-about .baav2-button,
+    body:has(.baav2-about) .baav2-about .baav2-cta-button,
+    body:has(.baav2-about) .baav2-about .baav2-approach-cta {
+        transition: none !important;
+    }
+}
